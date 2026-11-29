@@ -26,7 +26,7 @@ export default function Navbar() {
   const c = useContent()
   return (
     <nav className="absolute top-0 left-1/2 -translate-x-1/2 z-20">
-      <div className="flex flex-col items-center gap-1.5 bg-[#2E3A33] rounded-b-2xl md:rounded-b-3xl px-6 md:px-10 pt-2.5 pb-2">
+      <div className="flex flex-col items-center gap-1.5 bg-[#2E3A33] rounded-b-2xl md:rounded-b-3xl px-4 sm:px-6 md:px-10 pt-2.5 pb-2">
         {/* Wordmark */}
         <Link
           to={l('/')}
@@ -35,7 +35,7 @@ export default function Navbar() {
           Brandt
         </Link>
         {/* Links */}
-        <div className="flex items-center gap-5 sm:gap-6 md:gap-7">
+        <div className="flex items-center gap-3.5 min-[400px]:gap-5 sm:gap-6 md:gap-7">
           {NAV.map((n) => (
             <span key={n.to} className="text-xs sm:text-sm font-light">
               <NavLink label={c.nav[n.key]} to={l(n.to)} />

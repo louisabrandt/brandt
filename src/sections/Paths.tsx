@@ -65,6 +65,26 @@ export default function Paths() {
             </Reveal>
           ))}
         </div>
+
+        {/* Compact teaser for the RELA app */}
+        <Reveal index={2} className="mt-4 md:mt-5">
+          <Link
+            to={l('/rela')}
+            className="group rounded-2xl border border-primary/15 hover:bg-[#324039] transition-colors p-6 md:px-8 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-8"
+          >
+            <span className="text-primary/60 text-xs uppercase tracking-[0.16em] sm:w-48 shrink-0">
+              {c.paths.app.label}
+            </span>
+            <p className="text-primary/70 text-sm sm:text-base leading-[1.6] flex-1">{c.paths.app.text}</p>
+            <span className="inline-flex items-center gap-1.5 text-sm text-primary/70 group-hover:text-primary transition-colors shrink-0">
+              {c.paths.app.cta}
+              <ArrowUpRight
+                className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                strokeWidth={1.5}
+              />
+            </span>
+          </Link>
+        </Reveal>
       </div>
     </section>
   )

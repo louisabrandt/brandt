@@ -57,6 +57,10 @@ const META = {
       title: 'Themenkurse — Beziehungs-Psychoedukation | Brandt',
       desc: 'Fokussierte, evidenzbasierte Kurse zu den Mustern, die Beziehungen prägen. Mach das kurze Quiz und finde deinen Themenkurs. Für Einzelne oder Paare, online.',
     },
+    '/rela': {
+      title: 'RELA by Brandt — die App für deine Beziehung',
+      desc: 'RELA ist die App zu meiner Arbeit: kurze Fragebögen und kleine Übungen, angelehnt an die Gottman-Forschung. Für Einzelne und Paare, kostenlos starten, im Browser oder als App auf dem Handy.',
+    },
     '/contact': {
       title: 'Kontakt & Buchung — Paartherapie Zypern | Brandt',
       desc: 'Buche ein Erstgespräch mit Louisa Brandt. Unverbindlich, vertraulich ab der ersten Nachricht. Weltweit online oder persönlich in Paphos (Zypern), auf Deutsch und Englisch.',
@@ -79,6 +83,10 @@ const META = {
     '/courses': {
       title: 'Themed Courses — relationship psychoeducation | Brandt',
       desc: 'Focused, evidence-based courses on the patterns that shape relationships. Take the short quiz to find your fit. For individuals or couples, online.',
+    },
+    '/rela': {
+      title: 'RELA by Brandt — the app for your relationship',
+      desc: 'RELA is the app that goes with my work: short questionnaires and small exercises drawing on the Gottman research. For individuals and couples, free to start, in your browser or as an app on your phone.',
     },
     '/contact': {
       title: 'Contact & booking — Couples Therapy Cyprus | Brandt',
@@ -122,7 +130,7 @@ const writePage = (routePath, html) => {
   console.log(`Prerendered ${routePath}`)
 }
 
-const PAGE_BASES = ['/', '/about', '/coaching', '/courses', '/contact']
+const PAGE_BASES = ['/', '/about', '/coaching', '/courses', '/rela', '/contact']
 const urls = []
 
 for (const lang of LANGS) {

@@ -41,7 +41,7 @@ export default function StickyHeader() {
               Brandt
             </Link>
 
-            <nav className="hidden md:flex items-center gap-7 text-sm text-primary/70">
+            <nav className="hidden lg:flex items-center gap-7 text-sm whitespace-nowrap text-primary/70">
               {NAV.map((n) => (
                 <NavLink
                   key={n.to}
@@ -69,7 +69,7 @@ export default function StickyHeader() {
 
               <button
                 onClick={() => setOpen((v) => !v)}
-                className="md:hidden flex items-center justify-center h-10 w-10 -mr-1 rounded-full text-primary/80 hover:text-primary"
+                className="lg:hidden flex items-center justify-center h-10 w-10 -mr-1 rounded-full text-primary/80 hover:text-primary"
                 aria-label={open ? 'Menü schließen' : 'Menü öffnen'}
                 aria-expanded={open}
               >
@@ -79,7 +79,7 @@ export default function StickyHeader() {
           </div>
 
           {open && (
-            <div className="md:hidden border-t border-primary/10 bg-[#2E3A33] px-4 sm:px-6 py-3">
+            <div className="lg:hidden border-t border-primary/10 bg-[#2E3A33] px-4 sm:px-6 py-3">
               <nav className="flex flex-col">
                 {NAV.map((n) => (
                   <NavLink

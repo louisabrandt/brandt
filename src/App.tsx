@@ -9,6 +9,7 @@ import Coaching from './pages/Coaching'
 import CoursesPage from './pages/CoursesPage'
 import ContactPage from './pages/ContactPage'
 import CourseDetail from './pages/CourseDetail'
+import RelaPage from './pages/RelaPage'
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="/coaching" element={<Coaching />} />
           <Route path="/courses" element={<CoursesPage />} />
           <Route path="/courses/:slug" element={<CourseDetail />} />
+          <Route path="/rela" element={<RelaPage />} />
           <Route path="/contact" element={<ContactPage />} />
           {/* English */}
           <Route path="/en" element={<Home />} />
@@ -31,6 +33,7 @@ export default function App() {
           <Route path="/en/coaching" element={<Coaching />} />
           <Route path="/en/courses" element={<CoursesPage />} />
           <Route path="/en/courses/:slug" element={<CourseDetail />} />
+          <Route path="/en/rela" element={<RelaPage />} />
           <Route path="/en/contact" element={<ContactPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

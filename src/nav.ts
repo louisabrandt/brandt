@@ -4,6 +4,7 @@ export const NAV = [
   { key: 'about', to: '/about' },
   { key: 'coaching', to: '/coaching' },
   { key: 'courses', to: '/courses' },
+  { key: 'rela', to: '/rela' },
   { key: 'contact', to: '/contact' },
 ] as const
 

@@ -11,6 +11,8 @@ interface PrimaryCTAProps {
   /** Route to link to (localized). Ignored when a Cal.com intro URL is set. */
   to?: string
   className?: string
+  /** External URL (e.g. the RELA app). Takes precedence over booking/route. */
+  href?: string
 }
 
 /**
@@ -18,7 +20,7 @@ interface PrimaryCTAProps {
  * intro. If a Cal.com intro URL is configured it opens that; otherwise it
  * falls back to the contact form.
  */
-export default function PrimaryCTA({ label, to = BOOK_TO, className = '' }: PrimaryCTAProps) {
+export default function PrimaryCTA({ label, to = BOOK_TO, className = '', href }: PrimaryCTAProps) {
   const { l } = useLang()
   const c = useContent()
   const external = hasUrl(BOOKING.intro)
@@ -31,6 +33,13 @@ export default function PrimaryCTA({ label, to = BOOK_TO, className = '' }: Prim
       </span>
     </>
   )
+  if (href) {
+    return (
+      <a href={href} rel="noopener" className={cls}>
+        {inner}
+      </a>
+    )
+  }
   return external ? (
     <a
       href={BOOKING.intro}

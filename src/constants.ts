@@ -31,3 +31,19 @@ export const ACCENT_DEEP = '#8F4021'
 /** Warm paper reading-room tokens (matches About + course detail pages). */
 export const PAPER = '#F4F2EC'
 export const INK = '#1D211E'
+
+/**
+ * RELA by Brandt — the companion web app. Change this ONE line when the app
+ * moves to its own domain (planned: https://rela.louisabrandt.com).
+ */
+export const RELA_APP_URL = 'https://rela-brandt.netlify.app'
+
+/** Entry points inside the app, per site language (the app is DE/EN too). */
+export const RELA_PATHS = {
+  de: { register: '/konto?neu', login: '/konto', invite: '/einladung' },
+  en: { register: '/en/account?neu', login: '/en/account', invite: '/en/invite' },
+} as const
+
+/** Absolute app URL for one entry point in the given language. */
+export const relaUrl = (lang: 'de' | 'en', key: keyof (typeof RELA_PATHS)['de']) =>
+  `${RELA_APP_URL}${RELA_PATHS[lang][key]}`
