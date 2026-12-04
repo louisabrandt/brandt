@@ -406,13 +406,13 @@ export const en = {
     contact: 'Contact',
   },
   rela: {
-    eyebrow: 'RELA by Brandt · the app',
+    eyebrow: 'RELA by Brandt · coming soon',
     heading: 'Understand your relationship.',
     headingItalic: 'And grow it, step by step.',
     sub: 'RELA is the app that goes with my work. Short questionnaires and small exercises show you where your strengths in relationships lie and what you can work on. It draws on the relationship research of John and Julie Gottman and is made for individuals and for couples.',
-    register: 'Sign up for free',
+    register: 'Create your account',
     login: 'Log in',
-    note: 'Free to start · in your browser or as an app on your phone',
+    note: 'RELA opens shortly. Create your account now and you will hear from us as soon as it starts. With an invitation from me you can begin right away.',
     modes: {
       eyebrow: 'On your own or together',
       heading: 'Just for you.',
@@ -927,13 +927,13 @@ export const de: Content = {
     contact: 'Kontakt',
   },
   rela: {
-    eyebrow: 'RELA by Brandt · die App',
+    eyebrow: 'RELA by Brandt · bald verfügbar',
     heading: 'Deine Beziehung verstehen.',
     headingItalic: 'Und daran wachsen, Schritt für Schritt.',
     sub: 'RELA ist die App zu meiner Arbeit. Mit kurzen Fragebögen und kleinen Übungen siehst du, wo deine Stärken in Beziehungen liegen und woran du arbeiten kannst. Sie stützt sich auf die Beziehungsforschung von John und Julie Gottman und ist für Einzelne und für Paare gemacht.',
-    register: 'Kostenlos registrieren',
+    register: 'Konto anlegen',
     login: 'Anmelden',
-    note: 'Kostenlos starten · im Browser oder als App auf dem Handy',
+    note: 'RELA startet in Kürze. Leg dir jetzt schon ein Konto an, du bekommst Bescheid, sobald es losgeht. Mit einer Einladung von mir kannst du sofort starten.',
     modes: {
       eyebrow: 'Allein oder zu zweit',
       heading: 'Für dich allein.',

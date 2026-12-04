@@ -32,11 +32,10 @@ export const ACCENT_DEEP = '#8F4021'
 export const PAPER = '#F4F2EC'
 export const INK = '#1D211E'
 
-/**
- * RELA by Brandt — the companion web app. Change this ONE line when the app
- * moves to its own domain (planned: https://rela.louisabrandt.com).
- */
-export const RELA_APP_URL = 'https://rela-brandt.netlify.app'
+/** RELA by Brandt — the companion web app, live on its own subdomain since 30.11.2026. */
+export const RELA_APP_URL = 'https://rela.louisabrandt.com'
+/** Before the public launch the app shows "coming soon" and the prices stay hidden (4.12.2026). */
+export const RELA_LAUNCHED = false
 
 /** Entry points inside the app, per site language (the app is DE/EN too). */
 export const RELA_PATHS = {
