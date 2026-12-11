@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+  @page{size:148mm 210mm;margin:0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:874px;height:1240px;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-family:'Hanken Grotesk',sans-serif;background:#2E3A33;color:#F1EFE7;display:flex;flex-direction:column}
+  .top{padding:60px 64px 34px}
+  .brand{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:40px}
+  .eyebrow{margin-top:36px;font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:rgba(241,239,231,.62)}
+  h1{margin-top:16px;font-weight:400;font-size:52px;line-height:1.05;letter-spacing:-.01em}
+  h1 em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:58px}
+  .sub{margin-top:20px;font-size:20px;line-height:1.5;color:rgba(241,239,231,.8);max-width:700px}
+  .art{background:#FEF2C6;display:grid;place-items:center;height:360px;overflow:hidden}
+  .art img{height:350px;-webkit-mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent),linear-gradient(to bottom,transparent,#000 6%,#000 96%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent),linear-gradient(to bottom,transparent,#000 6%,#000 96%,transparent);mask-composite:intersect}
+  .topics{background:#F4F2EC;color:#1D211E;padding:34px 64px 30px;flex:1}
+  .topics h2{font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:rgba(29,33,30,.6);font-weight:500}
+  .topics ul{margin-top:16px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px}
+  .topics li{font-size:18px;line-height:1.4;padding-left:22px;position:relative;color:rgba(29,33,30,.85)}
+  .topics li::before{content:'✓';position:absolute;left:0;color:#5e6b4a;font-weight:600}
+  .bottom{background:#2E3A33;padding:30px 64px 40px;display:flex;align-items:center;gap:30px}
+  .cta{display:inline-flex;align-items:center;gap:12px;background:#A74F2B;border-radius:999px;padding:13px 13px 13px 26px;font-size:21px;font-weight:500}
+  .cta i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#7C3A1E;font-style:normal}
+  .small{margin-top:12px;font-size:16px;color:rgba(241,239,231,.7);line-height:1.55}
+  .qr{margin-left:auto;background:#F4F2EC;border-radius:16px;padding:14px;text-align:center;color:#1D211E}
+  .qr img{width:150px;height:150px;display:block}
+  .qr p{margin-top:8px;font-size:13px;font-weight:600}
+</style></head>
+<body>
+  <div class="top">
+    <div class="brand">Brandt</div>
+    <div class="eyebrow">Paphos · online auf ganz Zypern</div>
+    <h1>Paartherapie und Beziehungscoaching. <em>Auf Deutsch.</em></h1>
+    <p class="sub">Für Paare und Einzelne, die auf Zypern leben und ihre Beziehung verstehen und stärken möchten. Nach der Gottman-Methode, mit Ansätzen aus der Sexualtherapie.</p>
+  </div>
+  <div class="art"><img src="forwhom-distance.webp" alt=""></div>
+  <div class="topics">
+    <h2>Wobei ich begleite</h2>
+    <ul>
+      <li>Beziehung nach dem Auswandern</li>
+      <li>Streit, der sich wiederholt</li>
+      <li>Zwei Kulturen, ein Zuhause</li>
+      <li>Distanz und weniger Nähe</li>
+      <li>Familie weit weg</li>
+      <li>Vertrauen wieder aufbauen</li>
+    </ul>
+  </div>
+  <div class="bottom">
+    <div>
+      <span class="cta">Kostenloses Kennenlernen <i>→</i></span>
+      <p class="small">30 Min · online · unverbindlich<br>WhatsApp +49 170 8809105<br>Louisa Brandt, M.Sc. Psychologie</p>
+    </div>
+    <div class="qr"><img src="qr.svg" alt="QR-Code"><p>louisabrandt.com/zypern</p></div>
+  </div>
+</body></html>
