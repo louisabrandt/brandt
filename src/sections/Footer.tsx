@@ -57,7 +57,10 @@ export default function Footer() {
             <p className="text-primary/60 text-xs uppercase tracking-[0.22em] mb-4">{c.footer.sessions}</p>
             <ul className="space-y-2.5 text-sm text-primary/75">
               {c.footer.sessionsItems.map((s) => (
-                <li key={s}>{s}</li>
+                <li key={s}>
+                  {/* Paphos links to the Cyprus page: an internal link from every page helps local search. */}
+                  {s.includes('Paphos') ? <Link to={l('/zypern')} className="hover:text-primary transition-colors underline-offset-4 hover:underline">{s}</Link> : s}
+                </li>
               ))}
             </ul>
           </div>

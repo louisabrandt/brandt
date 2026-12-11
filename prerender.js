@@ -61,6 +61,10 @@ const META = {
       title: 'RELA by Brandt — die App für deine Beziehung',
       desc: 'RELA ist die App zu meiner Arbeit: kurze Fragebögen und kleine Übungen, angelehnt an die Gottman-Forschung. Für Einzelne und Paare, kostenlos starten, im Browser oder als App auf dem Handy.',
     },
+    '/zypern': {
+      title: 'Paartherapie auf Deutsch in Zypern | Paphos, Limassol & online | Brandt',
+      desc: 'Deutschsprachige Paartherapie und Beziehungscoaching auf Zypern mit Louisa Brandt, M.Sc. Psychologie. Persönlich in Paphos, online für Limassol, Larnaka, Nikosia und die ganze Insel. Kostenloses Kennenlernen.',
+    },
     '/contact': {
       title: 'Kontakt & Buchung — Paartherapie Zypern | Brandt',
       desc: 'Buche ein Erstgespräch mit Louisa Brandt. Unverbindlich, vertraulich ab der ersten Nachricht. Weltweit online oder persönlich in Paphos (Zypern), auf Deutsch und Englisch.',
@@ -87,6 +91,10 @@ const META = {
     '/rela': {
       title: 'RELA by Brandt — the app for your relationship',
       desc: 'RELA is the app that goes with my work: short questionnaires and small exercises drawing on the Gottman research. For individuals and couples, free to start, in your browser or as an app on your phone.',
+    },
+    '/zypern': {
+      title: 'Couples Therapy in Cyprus in English & German | Paphos, Limassol & online | Brandt',
+      desc: 'English- and German-speaking couples therapy and relationship coaching in Cyprus with Louisa Brandt, M.Sc. Psychology. In person in Paphos, online for Limassol, Larnaca, Nicosia and the whole island. Free intro call.',
     },
     '/contact': {
       title: 'Contact & booking — Couples Therapy Cyprus | Brandt',
@@ -130,7 +138,7 @@ const writePage = (routePath, html) => {
   console.log(`Prerendered ${routePath}`)
 }
 
-const PAGE_BASES = ['/', '/about', '/coaching', '/courses', '/rela', '/contact']
+const PAGE_BASES = ['/', '/about', '/coaching', '/courses', '/rela', '/zypern', '/contact']
 const urls = []
 
 for (const lang of LANGS) {

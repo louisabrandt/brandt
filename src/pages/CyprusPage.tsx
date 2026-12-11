@@ -1,0 +1,120 @@
+import { Link } from 'react-router-dom'
+import { Check, MapPin, MessageCircle, Plus } from 'lucide-react'
+import SiteHeader from '../components/SiteHeader'
+import SectionLabel from '../components/SectionLabel'
+import PrimaryCTA from '../components/PrimaryCTA'
+import Reveal from '../components/Reveal'
+import CtaBand from '../sections/CtaBand'
+import Footer from '../sections/Footer'
+import { useLang } from '../i18n/lang'
+import { CYPRUS } from '../i18n/cyprus'
+
+/**
+ * /zypern · /en/cyprus — for German- and English-speaking couples and individuals living in Cyprus.
+ * Local search (Paphos, Limassol, Larnaca, Nicosia) and AI answers: clear facts, a FAQ with its own
+ * FAQPage JSON-LD (rendered into the prerendered HTML).
+ */
+const PAD = 'px-4 sm:px-6 md:px-10 lg:px-14'
+const WA = '491708809105'
+
+export default function CyprusPage() {
+  const { lang, l } = useLang()
+  const c = CYPRUS[lang]
+  const faqLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: lang,
+    mainEntity: c.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  })
+  return (
+    <>
+      <SiteHeader />
+      <main className="bg-[#2E3A33] overflow-x-hidden">
+        {/* Hero */}
+        <section className={`bg-[#2E3A33] ${PAD} pt-12 pb-14 sm:pt-20 sm:pb-24 md:pt-24 md:pb-28`}>
+          <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-[1.15fr_1fr] gap-10 md:gap-14 items-center">
+            <div>
+              <SectionLabel align="start" className="mb-5 sm:mb-6">{c.eyebrow}</SectionLabel>
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-normal text-primary leading-[1.05]">
+                {c.heading} <span className="font-serif italic">{c.headingItalic}</span>
+              </h1>
+              <p className="mt-6 max-w-xl text-primary/70 text-sm md:text-base leading-[1.7]">{c.sub}</p>
+              <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
+                <PrimaryCTA className="self-start" />
+                <a
+                  href={`https://wa.me/${WA}?text=${encodeURIComponent(c.whatsappPrefill)}`}
+                  rel="noopener"
+                  className="self-start inline-flex items-center gap-2 rounded-full border border-primary/30 px-5 py-3 text-sm sm:text-base text-primary hover:bg-primary/10 transition-colors"
+                >
+                  <MessageCircle className="h-4 w-4" strokeWidth={1.5} /> {c.whatsapp}
+                </a>
+              </div>
+              <p className="mt-4 text-primary/60 text-xs">{c.ctaNote}</p>
+              <p className="mt-6 flex items-start gap-2 text-primary/70 text-sm leading-[1.6]">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.5} /> {c.places}
+              </p>
+            </div>
+            <div className="relative aspect-square md:aspect-[4/5] rounded-2xl overflow-hidden" style={{ backgroundColor: '#78744a' }}>
+              <img src="/illustrations/forwhom-distance.webp" alt="" className="absolute inset-0 h-full w-full object-cover" />
+            </div>
+          </div>
+        </section>
+
+        {/* Topics */}
+        <section className={`bg-[#F4F2EC] ${PAD} py-14 sm:py-24 md:py-28`}>
+          <div className="max-w-6xl mx-auto">
+            <SectionLabel tone="ink" align="start" className="mb-5 sm:mb-6">{c.topicsEyebrow}</SectionLabel>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal text-[#1D211E] max-w-3xl leading-[1.05] mb-12">{c.topicsHeading}</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+              {c.topics.map((t, i) => (
+                <Reveal key={t.title} index={i} className="rounded-2xl bg-[#ECEAE2] border border-[#1D211E]/8 p-6 md:p-7">
+                  <h3 className="text-lg font-medium text-[#1D211E]">{t.title}</h3>
+                  <p className="mt-3 text-[#1D211E]/75 text-sm md:text-base leading-[1.6]">{t.text}</p>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* How I work */}
+        <section className={`bg-[#FBFAF6] ${PAD} py-14 sm:py-24`}>
+          <div className="max-w-3xl mx-auto">
+            <SectionLabel tone="ink" align="start" className="mb-5 sm:mb-6">{c.howEyebrow}</SectionLabel>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal text-[#1D211E] leading-[1.1]">{c.howHeading}</h2>
+            <ul className="mt-8 space-y-4">
+              {c.how.map((h) => (
+                <li key={h} className="flex gap-3 text-[#1D211E]/80 text-sm md:text-base leading-[1.7]">
+                  <Check className="mt-1 h-4 w-4 shrink-0 text-[#5e6b4a]" strokeWidth={2} /> {h}
+                </li>
+              ))}
+            </ul>
+            <Link to={l('/coaching')} className="mt-8 inline-block text-sm md:text-base font-medium text-[#A74F2B] underline underline-offset-4 hover:text-[#7C3A1E]">{c.howLink} →</Link>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section className={`bg-[#F4F2EC] ${PAD} py-14 sm:py-24`}>
+          <div className="max-w-3xl mx-auto">
+            <SectionLabel tone="ink" align="start" className="mb-5 sm:mb-6">{c.faqEyebrow}</SectionLabel>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal text-[#1D211E] leading-[1.1] mb-8">{c.faqHeading}</h2>
+            <div className="divide-y divide-[#1D211E]/10 border-y border-[#1D211E]/10">
+              {c.faq.map((f) => (
+                <details key={f.q} className="group py-5">
+                  <summary className="flex cursor-pointer list-none items-start justify-between gap-4 text-[#1D211E] text-base md:text-lg font-medium">
+                    {f.q}
+                    <Plus className="mt-1 h-5 w-5 shrink-0 transition-transform duration-300 group-open:rotate-45" strokeWidth={1.5} />
+                  </summary>
+                  <p className="mt-3 text-[#1D211E]/75 text-sm md:text-base leading-[1.7]">{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqLd }} />
+        </section>
+
+        <CtaBand tone="dark" secondary="coaching" />
+        <Footer />
+      </main>
+    </>
+  )
+}
