@@ -34,7 +34,7 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.8, ease: EASE }}
-          className="mt-10 sm:mt-14 w-full rounded-2xl object-cover ring-1 ring-[#1D211E]/10"
+          className="mt-10 sm:mt-14 mx-auto w-full max-w-[15rem] sm:max-w-xs rounded-2xl object-cover ring-1 ring-[#1D211E]/10"
         />
 
         {/* Lead — clean fade-in; full contrast so it stays readable on mobile */}
