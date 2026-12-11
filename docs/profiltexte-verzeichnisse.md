@@ -55,3 +55,14 @@ It all starts with a free, 30-minute online intro call, with no obligation.
 - Google: „Eheberater“ / Marriage counselor (Hauptkategorie), dazu „Lebensberater“ / Life coach, ggf. „Familienberater“. **Nicht** „Psychologe“.
 - It's Complicated: Titel „Coach“.
 - WhatClinic: Counselling / Couples Therapy, ehrlich als Coaching beschreiben.
+
+## Google-Profil: Stand 11.12.2026
+- Kategorien: Paarberater (primär), Familienberater („Eheberater“/„Lebensberater“ gibt es in DE nicht)
+- Beschreibung neu (ohne „psychologist“, mit M.Sc. Klinische Psychologie/Psychotherapie)
+- Einzugsgebiet: Paphos-Orte, Limassol, Larnaka, Nikosia, Polis (Deutschland entfernt)
+- Termin erforderlich: Ja · Buchungslink: cal.com/louisabrandt/kennenlernen
+- Rezensionslink: https://g.page/r/Cd2omF7j2M0DEBM/review (im Profil unter „Um Rezensionen bitten“ kopierbar)
+
+## Bitte um eine Bewertung (zum Verschicken)
+**Deutsch:** Liebe/r …, danke für dein Vertrauen und unsere gemeinsame Arbeit. Wenn du magst, würde mir eine kurze Google-Bewertung sehr helfen, damit auch andere auf Zypern den Weg zu mir finden. Ein, zwei Sätze reichen, gern auch nur mit Vornamen oder Initialen: https://g.page/r/Cd2omF7j2M0DEBM/review Danke dir! Louisa
+**English:** Dear …, thank you for your trust and for our work together. If you feel like it, a short Google review would help me a lot, so others in Cyprus can find their way to me too. One or two sentences are plenty, first name or initials are fine: https://g.page/r/Cd2omF7j2M0DEBM/review Thank you! Louisa
