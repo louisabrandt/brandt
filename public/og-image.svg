@@ -4,10 +4,9 @@
 
   <!-- Wordmark -->
   <text x="80" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="150" font-weight="500" fill="#E1E0CC" letter-spacing="-6">Brandt</text>
-  <text x="615" y="160" font-family="Georgia, serif" font-size="46" fill="#E1E0CC" fill-opacity="0.8">*</text>
 
   <!-- Tagline -->
-  <text x="84" y="345" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#E1E0CC" fill-opacity="0.92">Couples &amp; Relationship Coaching</text>
+  <text x="84" y="345" font-family="Helvetica, Arial, sans-serif" font-size="40" fill="#E1E0CC" fill-opacity="0.92">Couples Therapy &amp; Relationship Coaching</text>
 
   <!-- Sub -->
   <text x="84" y="405" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#E1E0CC" fill-opacity="0.7">Gottman Method, integrated with sex therapy</text>
