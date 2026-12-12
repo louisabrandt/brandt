@@ -1,18 +1,13 @@
 import { Link } from 'react-router-dom'
-import { useLang, localize, langFromPath } from '../i18n/lang'
+import { useLang, localize, basePath } from '../i18n/lang'
 import { useLocation } from 'react-router-dom'
 
 /** Compact DE / EN toggle that links to the same page in the other language. */
 export default function LangSwitch({ tone = 'dark' }: { tone?: 'dark' | 'ink' }) {
   const { lang } = useLang()
   const { pathname } = useLocation()
-  // Language-neutral base path (strip any /en prefix).
-  const base =
-    langFromPath(pathname) === 'en'
-      ? pathname === '/en'
-        ? '/'
-        : pathname.slice(3)
-      : pathname
+  // Language-neutral base path (strip any /en prefix, map English slugs back to German ones).
+  const base = basePath(pathname)
 
   const activeCls = tone === 'ink' ? 'text-[#1D211E]' : 'text-primary'
   const idleCls =

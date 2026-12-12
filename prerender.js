@@ -7,7 +7,7 @@ const BASE = 'https://louisabrandt.com'
 const LANGS = ['de', 'en']
 
 const serverEntry = new URL('./dist-server/entry-server.js', import.meta.url)
-const { render, COURSES } = await import(serverEntry.href)
+const { render, COURSES, EN_SLUGS } = await import(serverEntry.href)
 
 const indexPath = new URL('./dist/index.html', import.meta.url)
 const template = readFileSync(indexPath, 'utf8')
@@ -30,7 +30,7 @@ const swap = (html, regex, replacement) => html.replace(regex, () => replacement
 
 /** Localize a language-neutral base path: DE at root, EN under /en. */
 const localize = (base, lang) =>
-  lang === 'de' ? base : base === '/' ? '/en' : `/en${base}`
+  lang === 'de' ? base : base === '/' ? '/en' : `/en${EN_SLUGS[base] ?? base}`
 
 /** Canonical URL (with trailing slash, except the root). */
 const canonicalFor = (base, lang) => {
@@ -61,9 +61,13 @@ const META = {
       title: 'RELA by Brandt — die App für deine Beziehung',
       desc: 'RELA ist die App zu meiner Arbeit: kurze Fragebögen und kleine Übungen, angelehnt an die Gottman-Forschung. Für Einzelne und Paare, kostenlos starten, im Browser oder als App auf dem Handy.',
     },
-    '/zypern': {
-      title: 'Paartherapie auf Deutsch in Zypern | Paphos, Limassol & online | Brandt',
-      desc: 'Deutschsprachige Paartherapie und Beziehungscoaching auf Zypern mit Louisa Brandt, M.Sc. Psychologie. Persönlich in Paphos, online für Limassol, Larnaka, Nikosia und die ganze Insel. Kostenloses Kennenlernen.',
+    '/paartherapie-zypern': {
+      title: 'Paartherapie in Paphos, Zypern | auf Deutsch & Englisch | Brandt',
+      desc: 'Paartherapie und Paarberatung in Paphos auf Deutsch und Englisch, mit Louisa Brandt, M.Sc. Psychologie. Persönlich in Paphos (Peyia, Coral Bay, Polis), online für ganz Zypern. Preise, Ablauf, kostenloses Kennenlernen.',
+    },
+    '/paartherapie-online': {
+      title: 'Paartherapie online auf Deutsch | per Video, weltweit | Brandt',
+      desc: 'Paartherapie online auf Deutsch: Paarberatung per Video für Paare und Einzelne in Deutschland, Österreich, der Schweiz und weltweit. Gottman-Methode und Sexualtherapie, ohne Wartezeit. Kostenloses Kennenlernen.',
     },
     '/contact': {
       title: 'Kontakt & Buchung — Paartherapie Zypern | Brandt',
@@ -92,9 +96,13 @@ const META = {
       title: 'RELA by Brandt — the app for your relationship',
       desc: 'RELA is the app that goes with my work: short questionnaires and small exercises drawing on the Gottman research. For individuals and couples, free to start, in your browser or as an app on your phone.',
     },
-    '/zypern': {
-      title: 'Couples Therapy in Cyprus in English & German | Paphos, Limassol & online | Brandt',
-      desc: 'English- and German-speaking couples therapy and relationship coaching in Cyprus with Louisa Brandt, M.Sc. Psychology. In person in Paphos, online for Limassol, Larnaca, Nicosia and the whole island. Free intro call.',
+    '/paartherapie-zypern': {
+      title: 'Couples Therapy & Marriage Counselling in Paphos, Cyprus | English & German | Brandt',
+      desc: 'Couples therapy and marriage counselling in Paphos in English and German, with Louisa Brandt, M.Sc. Psychology. In person in Paphos (Peyia, Coral Bay, Polis), online across Cyprus. Prices, process, free intro call.',
+    },
+    '/paartherapie-online': {
+      title: 'Online Couples Therapy in English & German | by video, worldwide | Brandt',
+      desc: 'Online couples therapy and counselling by video, in English and German, for couples and individuals worldwide, especially expats and binational couples. Gottman Method and sex therapy. Free intro call.',
     },
     '/contact': {
       title: 'Contact & booking — Couples Therapy Cyprus | Brandt',
@@ -127,6 +135,17 @@ const withHead = (html, { base, lang, title, desc }) => {
   return h
 }
 
+/** The home page FAQ (FAQPage in the template's @graph) belongs on the home page only. */
+const withoutHomeFaq = (html, base) => {
+  if (base === '/') return html
+  return html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/, (whole, json) => {
+    const data = JSON.parse(json)
+    if (!Array.isArray(data['@graph'])) return whole
+    data['@graph'] = data['@graph'].filter((n) => n['@type'] !== 'FAQPage')
+    return `<script type="application/ld+json">${JSON.stringify(data)}</script>`
+  })
+}
+
 const writePage = (routePath, html) => {
   if (routePath === '/') {
     writeFileSync(indexPath, html)
@@ -138,7 +157,8 @@ const writePage = (routePath, html) => {
   console.log(`Prerendered ${routePath}`)
 }
 
-const PAGE_BASES = ['/', '/about', '/coaching', '/courses', '/rela', '/zypern', '/contact']
+const PAGE_BASES = ['/', '/paartherapie-online', '/paartherapie-zypern', '/about', '/coaching', '/courses', '/rela', '/contact']
+const LANDING_BASES = ['/paartherapie-online', '/paartherapie-zypern']
 const urls = []
 
 for (const lang of LANGS) {
@@ -146,7 +166,7 @@ for (const lang of LANGS) {
   for (const base of PAGE_BASES) {
     const routePath = localize(base, lang)
     const meta = META[lang][base]
-    let html = inject(withHead(template, { base, lang, title: meta.title, desc: meta.desc }), render(routePath))
+    let html = inject(withHead(withoutHomeFaq(template, base), { base, lang, title: meta.title, desc: meta.desc }), render(routePath))
     // Only the home page shows the hero: preload its poster so it carries the LCP.
     if (base === '/') {
       html = html.replace(
@@ -155,7 +175,7 @@ for (const lang of LANGS) {
       )
     }
     writePage(routePath, html)
-    urls.push({ loc: canonicalFor(base, lang), priority: base === '/' ? '1.0' : '0.9' })
+    urls.push({ loc: canonicalFor(base, lang), priority: base === '/' || LANDING_BASES.includes(base) ? '1.0' : '0.8' })
   }
 
   // Course detail pages.

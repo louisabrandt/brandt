@@ -28,18 +28,23 @@ export default function Hero() {
         {/* Hero content, bottom-aligned */}
         <div className="absolute bottom-0 left-0 right-0 z-10 p-5 sm:p-8 md:p-10 lg:p-12">
           <div className="flex flex-col items-start gap-4 sm:gap-5 max-w-3xl">
-            {/* Eyebrow — what I do */}
-            <m.div
+            {/* Eyebrow = the page's H1 (what I do, with the search terms); the big line below is visual. */}
+            <m.h1
               initial={{ y: 20, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.32, ease: EASE }}
               className="uppercase tracking-[0.24em] text-xs text-primary/80"
             >
-              {c.hero.eyebrow}
-            </m.div>
+              {/* Break only between the segments, never inside one ("in / Paphos"). */}
+              {c.hero.eyebrow.split(' · ').map((part, i, all) => (
+                <span key={part}>
+                  <span className="whitespace-nowrap">{part}{i < all.length - 1 ? ' ·' : ''}</span>{' '}
+                </span>
+              ))}
+            </m.h1>
 
             {/* Headline — Cormorant, one voice with the wordmark */}
-            <m.h1
+            <m.p
               initial={{ y: 20, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.4, ease: EASE }}
@@ -48,7 +53,7 @@ export default function Hero() {
             >
               {c.hero.headline}{' '}
               <span className="italic">{c.hero.headlineItalic}</span>
-            </m.h1>
+            </m.p>
 
             {/* Single supporting line */}
             <m.p

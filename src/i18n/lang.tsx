@@ -13,11 +13,24 @@ interface LangCtx {
 
 const Ctx = createContext<LangCtx>({ lang: 'de', l: (p) => p, other: { lang: 'en', path: '/en' } })
 
-/** Strip a leading '/en' from a pathname, returning the language-neutral base. */
-function basePath(pathname: string): string {
+/**
+ * Pages whose English URL differs from the German one (keyword in the URL for each language).
+ * Base paths are the German paths; English = '/en' + EN_SLUGS[base] (or '/en' + base if absent).
+ */
+export const EN_SLUGS: Record<string, string> = {
+  '/paartherapie-zypern': '/couples-therapy-paphos',
+  '/paartherapie-online': '/online-couples-therapy',
+}
+const DE_FROM_EN: Record<string, string> = Object.fromEntries(Object.entries(EN_SLUGS).map(([de, en]) => [en, de]))
+
+/** Strip a leading '/en' from a pathname, returning the language-neutral (German) base. */
+export function basePath(pathname: string): string {
   if (pathname === '/en') return '/'
-  if (pathname.startsWith('/en/')) return pathname.slice(3)
-  return pathname
+  if (pathname.startsWith('/en/')) {
+    const rest = pathname.slice(3).replace(/\/$/, '')
+    return DE_FROM_EN[rest] ?? rest
+  }
+  return pathname.replace(/(.)\/$/, '$1')
 }
 
 export function langFromPath(pathname: string): Lang {
@@ -28,7 +41,7 @@ export function langFromPath(pathname: string): Lang {
 export function localize(path: string, lang: Lang): string {
   if (lang === 'de') return path
   if (path === '/') return '/en'
-  return `/en${path}`
+  return `/en${EN_SLUGS[path] ?? path}`
 }
 
 export function LanguageProvider({ children }: { children: ReactNode }) {

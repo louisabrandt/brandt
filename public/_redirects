@@ -1,3 +1,11 @@
 # Prerendered pages and static files are served first; anything else falls
 # back to the app shell so client-side routing can resolve it.
+# Old Cyprus URLs (Dec 2026) -> keyword URLs. Keep: flyers, LinkedIn and the Google profile may use them.
+/zypern       /paartherapie-zypern/        301
+/zypern/      /paartherapie-zypern/        301
+/en/zypern    /en/couples-therapy-paphos/  301
+/en/zypern/   /en/couples-therapy-paphos/  301
+/en/cyprus    /en/couples-therapy-paphos/  301
+/en/cyprus/   /en/couples-therapy-paphos/  301
+
 /*    /index.html   200

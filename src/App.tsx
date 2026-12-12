@@ -10,7 +10,7 @@ import CoursesPage from './pages/CoursesPage'
 import ContactPage from './pages/ContactPage'
 import CourseDetail from './pages/CourseDetail'
 import RelaPage from './pages/RelaPage'
-import CyprusPage from './pages/CyprusPage'
+import LandingPage from './pages/LandingPage'
 
 export default function App() {
   return (
@@ -27,7 +27,9 @@ export default function App() {
           <Route path="/courses" element={<CoursesPage />} />
           <Route path="/courses/:slug" element={<CourseDetail />} />
           <Route path="/rela" element={<RelaPage />} />
-          <Route path="/zypern" element={<CyprusPage />} />
+          <Route path="/paartherapie-zypern" element={<LandingPage which="zypern" />} />
+          <Route path="/paartherapie-online" element={<LandingPage which="online" />} />
+          <Route path="/zypern" element={<Navigate to="/paartherapie-zypern" replace />} />
           <Route path="/contact" element={<ContactPage />} />
           {/* English */}
           <Route path="/en" element={<Home />} />
@@ -36,7 +38,9 @@ export default function App() {
           <Route path="/en/courses" element={<CoursesPage />} />
           <Route path="/en/courses/:slug" element={<CourseDetail />} />
           <Route path="/en/rela" element={<RelaPage />} />
-          <Route path="/en/zypern" element={<CyprusPage />} />
+          <Route path="/en/couples-therapy-paphos" element={<LandingPage which="zypern" />} />
+          <Route path="/en/online-couples-therapy" element={<LandingPage which="online" />} />
+          <Route path="/en/zypern" element={<Navigate to="/en/couples-therapy-paphos" replace />} />
           <Route path="/en/contact" element={<ContactPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

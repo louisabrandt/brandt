@@ -7,24 +7,42 @@ import Reveal from '../components/Reveal'
 import CtaBand from '../sections/CtaBand'
 import Footer from '../sections/Footer'
 import { useLang } from '../i18n/lang'
-import { CYPRUS } from '../i18n/cyprus'
+import { LANDINGS, type LandingKey } from '../i18n/landings'
 
 /**
- * /zypern · /en/cyprus — for German- and English-speaking couples and individuals living in Cyprus.
- * Local search (Paphos, Limassol, Larnaca, Nicosia) and AI answers: clear facts, a FAQ with its own
- * FAQPage JSON-LD (rendered into the prerendered HTML).
+ * Landing pages for the two acquisition channels (see src/i18n/landings.ts):
+ *   zypern  -> /paartherapie-zypern · /en/couples-therapy-paphos (in person, Paphos)
+ *   online  -> /paartherapie-online · /en/online-couples-therapy (online, worldwide)
+ * Search + AI answers: clear facts, prices, a FAQ with its own FAQPage JSON-LD and a Service
+ * JSON-LD (both rendered into the prerendered HTML).
  */
 const PAD = 'px-4 sm:px-6 md:px-10 lg:px-14'
 const WA = '491708809105'
 
-export default function CyprusPage() {
+export default function LandingPage({ which }: { which: LandingKey }) {
   const { lang, l } = useLang()
-  const c = CYPRUS[lang]
+  const c = LANDINGS[which][lang]
   const faqLd = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     inLanguage: lang,
     mainEntity: c.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  })
+  const serviceLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: c.service.name,
+    serviceType: c.service.serviceType,
+    description: c.service.description,
+    inLanguage: lang,
+    availableLanguage: ['de', 'en'],
+    areaServed: c.service.areaServed.map((name) => ({ '@type': 'Place', name })),
+    provider: { '@id': 'https://louisabrandt.com/#practice' },
+    offers: [
+      { '@type': 'Offer', name: c.prices[0].label, price: '0', priceCurrency: 'EUR' },
+      { '@type': 'Offer', name: c.prices[1].label, price: '140', priceCurrency: 'EUR' },
+      { '@type': 'Offer', name: c.prices[2].label, price: '180', priceCurrency: 'EUR' },
+    ],
   })
   return (
     <>
@@ -55,7 +73,7 @@ export default function CyprusPage() {
               </p>
             </div>
             <div className="relative aspect-square md:aspect-[4/5] rounded-2xl overflow-hidden" style={{ backgroundColor: '#78744a' }}>
-              <img src="/illustrations/forwhom-distance.webp" alt="" className="absolute inset-0 h-full w-full object-cover" />
+              <img src={c.image} alt="" className="absolute inset-0 h-full w-full object-cover" />
             </div>
           </div>
         </section>
@@ -88,6 +106,17 @@ export default function CyprusPage() {
                 </li>
               ))}
             </ul>
+            {/* Prices: qualifies enquiries and answers the most common search question directly. */}
+            <h3 className="mt-12 text-lg md:text-xl font-medium text-[#1D211E]">{c.pricesHeading}</h3>
+            <dl className="mt-4 divide-y divide-[#1D211E]/10 border-y border-[#1D211E]/10">
+              {c.prices.map((p) => (
+                <div key={p.label} className="flex items-baseline justify-between gap-4 py-3 text-sm md:text-base">
+                  <dt className="text-[#1D211E]/80">{p.label}</dt>
+                  <dd className="text-[#1D211E] font-medium whitespace-nowrap">{p.value}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-3 text-[#1D211E]/60 text-xs leading-[1.6]">{c.pricesNote}</p>
             <Link to={l('/coaching')} className="mt-8 inline-block text-sm md:text-base font-medium text-[#A74F2B] underline underline-offset-4 hover:text-[#7C3A1E]">{c.howLink} →</Link>
           </div>
         </section>
@@ -110,6 +139,7 @@ export default function CyprusPage() {
             </div>
           </div>
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqLd }} />
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serviceLd }} />
         </section>
 
         <CtaBand tone="dark" secondary="coaching" />
