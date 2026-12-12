@@ -7,7 +7,7 @@ const BASE = 'https://louisabrandt.com'
 const LANGS = ['de', 'en']
 
 const serverEntry = new URL('./dist-server/entry-server.js', import.meta.url)
-const { render, COURSES, EN_SLUGS } = await import(serverEntry.href)
+const { render, COURSES, EN_SLUGS, ARTICLES, GUIDE_INDEX } = await import(serverEntry.href)
 
 const indexPath = new URL('./dist/index.html', import.meta.url)
 const template = readFileSync(indexPath, 'utf8')
@@ -201,6 +201,24 @@ for (const lang of LANGS) {
     html = inject(html, render(routePath))
     writePage(routePath, html)
     urls.push({ loc: canonical, priority: '0.7' })
+  }
+}
+
+// Ratgeber / guide: overview + articles (Article/FAQPage/BreadcrumbList JSON-LD come from the page).
+for (const lang of LANGS) {
+  const g = GUIDE_INDEX[lang]
+  const indexPath = localize('/ratgeber', lang)
+  writePage(indexPath, inject(withHead(withoutHomeFaq(template, '/ratgeber'), { base: '/ratgeber', lang, title: g.metaTitle, desc: g.metaDesc }), render(indexPath)))
+  urls.push({ loc: canonicalFor('/ratgeber', lang), priority: '0.7' })
+  for (const article of ARTICLES) {
+    const base = `/ratgeber/${article.slug}`
+    const routePath = localize(base, lang)
+    const a = article[lang]
+    let html = withHead(withoutHomeFaq(template, base), { base, lang, title: a.metaTitle, desc: a.metaDesc })
+    html = swap(html, /<meta\s+property="og:type"[^>]*>/, '<meta property="og:type" content="article" />')
+    html = html.replace('</head>', `<meta property="article:published_time" content="${article.published}" /><meta property="article:modified_time" content="${article.updated}" /></head>`)
+    writePage(routePath, inject(html, render(routePath)))
+    urls.push({ loc: canonicalFor(base, lang), priority: '0.8' })
   }
 }
 

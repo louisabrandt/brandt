@@ -5,7 +5,7 @@ import { useContent } from '../i18n/content'
 import NewsletterSignup from '../components/NewsletterSignup'
 
 export default function Footer() {
-  const { l } = useLang()
+  const { lang, l } = useLang()
   const c = useContent()
   return (
     <footer className="bg-[#2E3A33] border-t border-white/10 px-4 sm:px-6 md:px-10 lg:px-14 py-14 sm:py-16">
@@ -49,6 +49,11 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link to={l('/ratgeber')} className="text-primary/75 hover:text-primary transition-colors text-sm">
+                  {lang === 'de' ? 'Ratgeber' : 'Guide'}
+                </Link>
+              </li>
             </ul>
           </div>
 

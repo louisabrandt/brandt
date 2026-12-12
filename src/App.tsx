@@ -11,6 +11,8 @@ import ContactPage from './pages/ContactPage'
 import CourseDetail from './pages/CourseDetail'
 import RelaPage from './pages/RelaPage'
 import LandingPage from './pages/LandingPage'
+import GuidePage from './pages/GuidePage'
+import ArticlePage from './pages/ArticlePage'
 
 export default function App() {
   return (
@@ -29,6 +31,8 @@ export default function App() {
           <Route path="/rela" element={<RelaPage />} />
           <Route path="/paartherapie-zypern" element={<LandingPage which="zypern" />} />
           <Route path="/paartherapie-online" element={<LandingPage which="online" />} />
+          <Route path="/ratgeber" element={<GuidePage />} />
+          <Route path="/ratgeber/:slug" element={<ArticlePage />} />
           <Route path="/zypern" element={<Navigate to="/paartherapie-zypern" replace />} />
           <Route path="/contact" element={<ContactPage />} />
           {/* English */}
@@ -40,6 +44,8 @@ export default function App() {
           <Route path="/en/rela" element={<RelaPage />} />
           <Route path="/en/couples-therapy-paphos" element={<LandingPage which="zypern" />} />
           <Route path="/en/online-couples-therapy" element={<LandingPage which="online" />} />
+          <Route path="/en/guide" element={<GuidePage />} />
+          <Route path="/en/guide/:slug" element={<ArticlePage />} />
           <Route path="/en/zypern" element={<Navigate to="/en/couples-therapy-paphos" replace />} />
           <Route path="/en/contact" element={<ContactPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />

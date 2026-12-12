@@ -1,5 +1,6 @@
 import { createContext, useContext, type ReactNode } from 'react'
 import { useLocation } from 'react-router-dom'
+import { ARTICLES } from './articles'
 
 export type Lang = 'de' | 'en'
 
@@ -20,6 +21,8 @@ const Ctx = createContext<LangCtx>({ lang: 'de', l: (p) => p, other: { lang: 'en
 export const EN_SLUGS: Record<string, string> = {
   '/paartherapie-zypern': '/couples-therapy-paphos',
   '/paartherapie-online': '/online-couples-therapy',
+  '/ratgeber': '/guide',
+  ...Object.fromEntries(ARTICLES.map((a) => [`/ratgeber/${a.slug}`, `/guide/${a.enSlug}`])),
 }
 const DE_FROM_EN: Record<string, string> = Object.fromEntries(Object.entries(EN_SLUGS).map(([de, en]) => [en, de]))
 
