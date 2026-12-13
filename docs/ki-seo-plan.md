@@ -144,7 +144,7 @@ Jede neue Seite und jeder neue Artikel erscheint auf Deutsch und Englisch, begin
 | 6 | Englische Paphos-Seite ausbauen: German-speaking, Orte im Einzugsgebiet, „relationship coach“ | relationship coach Paphos, German speaking Cyprus |
 | 7–12 | 2 Artikel pro Monat aus der Liste in `seo-plan-paartherapie.md` (Streit, vier Muster, Vertrauen) | Ratgeber-Themen |
 
-**Abendtermine: ja (Louisa, 13.12.).** Stehen auf allen drei Landingpages (FAQ), im Gottman- und ChatGPT-Text und in `llms.txt`. Offen: Hinweis im Google-Profil (Beschreibung) ergänzen.
+**Abendtermine: ja (Louisa, 13.12.).** Stehen auf allen drei Landingpages (FAQ), im Gottman- und ChatGPT-Text und in `llms.txt`. Google-Profil-Beschreibung ergänzt (13.12., in Prüfung).
 
 ---
 
