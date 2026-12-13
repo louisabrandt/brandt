@@ -64,6 +64,11 @@ export default function Footer() {
                   {lang === 'de' ? 'Lust & Sexualität' : 'Desire & sex'}
                 </Link>
               </li>
+              <li>
+                <a href="https://g.page/r/Cd2omF7j2M0DEBM" target="_blank" rel="noopener" className="text-primary/75 hover:text-primary transition-colors text-sm">
+                  {lang === 'de' ? 'Google-Bewertungen' : 'Google reviews'}
+                </a>
+              </li>
             </ul>
           </div>
 
