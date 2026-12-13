@@ -135,8 +135,8 @@ Jede neue Seite und jeder neue Artikel erscheint auf Deutsch und Englisch, begin
 | Woche | Inhalt | Ziel-Suchbegriffe |
 |---|---|---|
 | 0 (13.12., **fertig, wartet auf Deploy**) | Ratgeber: „Was kostet Paartherapie?“, „Auswandern als Paar: Paartherapie für Expats und binationale Paare“, „Beziehungscoaching oder Paartherapie?“ | Kosten, Expats/binational, Coaching vs. Therapie, relationship coach |
-| 1 | Landingpage „Paartherapie nach Gottman, online auf Deutsch“ / „Gottman Method couples therapy online“ | Gottman-Methode Paartherapie |
-| 1 | Artikel „Beziehungsprobleme mit ChatGPT besprechen: was KI kann und wo sie aufhört“ | neuer Suchtrend, KI-nah |
+| 1 (**fertig 13.12.**) | Landingpage `/paartherapie-gottman-methode/` / `/en/gottman-method-couples-therapy/` | Gottman-Methode Paartherapie |
+| 1 (**fertig 13.12.**) | Artikel „Beziehungsprobleme mit ChatGPT besprechen“ | neuer Suchtrend, KI-nah |
 | 2 | Artikel „Wann ist es für Paartherapie zu spät?“ | zu spät, keinen Sinn mehr |
 | 3 | Landingpage oder Artikel „Wenn die Lust fehlt: Sexualtherapie-Ansätze für Paare online“ | Sexualtherapie Paare online |
 | 4 | Artikel „Paartherapie oder Trennung?“ | Paartherapie oder Trennung |
@@ -144,7 +144,7 @@ Jede neue Seite und jeder neue Artikel erscheint auf Deutsch und Englisch, begin
 | 6 | Englische Paphos-Seite ausbauen: German-speaking, Orte im Einzugsgebiet, „relationship coach“ | relationship coach Paphos, German speaking Cyprus |
 | 7–12 | 2 Artikel pro Monat aus der Liste in `seo-plan-paartherapie.md` (Streit, vier Muster, Vertrauen) | Ratgeber-Themen |
 
-Erst nach Louisas Entscheidung: Abendtermine. Wenn es sie gibt, kommen sie auf die Landingpages, ins Google-Profil und in die Faktenliste.
+**Abendtermine: ja (Louisa, 13.12.).** Stehen auf allen drei Landingpages (FAQ), im Gottman- und ChatGPT-Text und in `llms.txt`. Offen: Hinweis im Google-Profil (Beschreibung) ergänzen.
 
 ---
 

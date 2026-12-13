@@ -69,6 +69,10 @@ const META = {
       title: 'Paartherapie online auf Deutsch | per Video, weltweit | Brandt',
       desc: 'Paartherapie online auf Deutsch: Paarberatung per Video für Paare und Einzelne in Deutschland, Österreich, der Schweiz und weltweit. Gottman-Methode und Sexualtherapie, ohne Wartezeit. Kostenloses Kennenlernen.',
     },
+    '/paartherapie-gottman-methode': {
+      title: 'Paartherapie nach der Gottman-Methode | online auf Deutsch & Paphos | Brandt',
+      desc: 'Paartherapie und Paarberatung mit der Gottman-Methode, online per Video auf Deutsch (auch abends) und persönlich in Paphos, Zypern. Vier Muster, Reparatur, Dauerthemen: so arbeite ich. Kostenloses Kennenlernen.',
+    },
     '/contact': {
       title: 'Kontakt & Buchung — Paartherapie Zypern | Brandt',
       desc: 'Buche ein Erstgespräch mit Louisa Brandt. Unverbindlich, vertraulich ab der ersten Nachricht. Weltweit online oder persönlich in Paphos (Zypern), auf Deutsch und Englisch.',
@@ -103,6 +107,10 @@ const META = {
     '/paartherapie-online': {
       title: 'Online Couples Therapy in English & German | by video, worldwide | Brandt',
       desc: 'Online couples therapy and counselling by video, in English and German, for couples and individuals worldwide, especially expats and binational couples. Gottman Method and sex therapy. Free intro call.',
+    },
+    '/paartherapie-gottman-methode': {
+      title: 'Gottman Method Couples Therapy | Online in English & German, Paphos | Brandt',
+      desc: 'Couples therapy and counselling with the Gottman Method, online by video in English and German (evenings included) and in person in Paphos, Cyprus. Four Horsemen, repair, perpetual problems: how I work. Free intro call.',
     },
     '/contact': {
       title: 'Contact & booking — Couples Therapy Cyprus | Brandt',
@@ -157,8 +165,8 @@ const writePage = (routePath, html) => {
   console.log(`Prerendered ${routePath}`)
 }
 
-const PAGE_BASES = ['/', '/paartherapie-online', '/paartherapie-zypern', '/about', '/coaching', '/courses', '/rela', '/contact']
-const LANDING_BASES = ['/paartherapie-online', '/paartherapie-zypern']
+const PAGE_BASES = ['/', '/paartherapie-online', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/about', '/coaching', '/courses', '/rela', '/contact']
+const LANDING_BASES = ['/paartherapie-online', '/paartherapie-zypern', '/paartherapie-gottman-methode']
 const urls = []
 
 for (const lang of LANGS) {

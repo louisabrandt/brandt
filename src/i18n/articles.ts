@@ -791,6 +791,160 @@ export const ARTICLES: Article[] = [
       },
     },
   },
+  /* ------------------------------------------------------------------ 6. Relationship problems and ChatGPT */
+  {
+    slug: 'beziehungsprobleme-mit-chatgpt-besprechen',
+    enSlug: 'relationship-problems-chatgpt',
+    published: '2026-12-13',
+    updated: '2026-12-13',
+    image: '/illustrations/say-what-you-need.webp',
+    de: {
+      title: 'Beziehungsprobleme mit ChatGPT besprechen: Was KI kann und wo sie aufhört',
+      metaTitle: 'Beziehungsprobleme mit ChatGPT besprechen? Chancen & Grenzen | Brandt',
+      metaDesc: 'Immer mehr Menschen fragen ChatGPT um Rat bei Beziehungsproblemen. Wobei KI wirklich hilft, wo sie gefährlich einseitig wird und wann ihr echte Unterstützung braucht. Mit Beispiel-Fragen.',
+      lead: 'ChatGPT und andere KI-Assistenten können helfen, Gedanken zu sortieren, ein schwieriges Gespräch vorzubereiten oder Begriffe aus der Paarforschung zu verstehen. Sie hören aber immer nur eine Seite, neigen dazu, euch zuzustimmen, und können kein Gespräch zwischen zwei Menschen begleiten; bei festgefahrenen Mustern, Vertrauensbruch oder Trennungsgedanken ersetzen sie keine Paarberatung.',
+      readMin: 7,
+      sections: [
+        {
+          h: 'Warum so viele Menschen KI um Beziehungsrat fragen',
+          p: [
+            'Es ist drei Uhr nachts, der Streit hallt nach, und niemand ist wach, mit dem du reden könntest. Eine KI antwortet sofort, urteilt nicht und ist kostenlos. Für viele ist es auch leichter, einer Maschine Dinge zu erzählen, die sie Freundinnen oder der Familie nie sagen würden.',
+            'Das ist verständlich und oft auch hilfreich. Entscheidend ist, wofür ihr die KI nutzt und wofür nicht.',
+          ],
+        },
+        {
+          h: 'Wobei ChatGPT wirklich helfen kann',
+          list: [
+            { t: 'Gedanken ordnen', d: 'Wenn du aufschreibst, was passiert ist, und die KI bittest, die Kernpunkte zusammenzufassen, wird oft klarer, worum es dir eigentlich geht.' },
+            { t: 'Ein Gespräch vorbereiten', d: 'Die KI kann dir helfen, einen Vorwurf in eine Bitte zu verwandeln: weg von „Du hörst mir nie zu“, hin zu „Mir ist wichtig, dass wir heute Abend zehn Minuten ohne Handy reden“.' },
+            { t: 'Die andere Seite durchspielen', d: 'Bitte die KI ausdrücklich, die Situation aus der Sicht deines Partners oder deiner Partnerin zu schildern. Das kann Verständnis öffnen, wenn du es ernst meinst.' },
+            { t: 'Wissen nachschlagen', d: 'Was sind Bindungsstile? Was meint die Paarforschung mit Reparaturversuchen? Für solche Erklärungen ist eine KI ein guter Einstieg, solange du wichtige Aussagen gegenprüfst.' },
+          ],
+        },
+        {
+          h: 'Wo KI an ihre Grenzen kommt',
+          list: [
+            { t: 'Sie hört nur dich', d: 'Die KI kennt nur deine Version. Jede Beziehung hat aber mindestens zwei Wahrheiten. Ein Rat, der nur auf einer Seite beruht, kann sich richtig anfühlen und trotzdem in die falsche Richtung führen.' },
+            { t: 'Sie stimmt dir gern zu', d: 'Sprachmodelle neigen dazu, Nutzer*innen recht zu geben. OpenAI hat 2025 sogar ein ChatGPT-Update zurückgenommen, weil das Modell zu sehr nach dem Mund redete. Bei Beziehungsfragen ist das heikel: Wer Bestätigung sucht, bekommt sie, und der Graben zum Partner wird tiefer.' },
+            { t: 'Sie sitzt nicht mit im Raum', d: 'Was zwischen zwei Menschen passiert, zeigt sich im Tonfall, in Pausen, im Blick, im Moment, in dem einer innerlich abschaltet. Eine Paarberaterin sieht das und kann eingreifen. Eine KI kann kein Gespräch zwischen euch beiden begleiten.' },
+            { t: 'Sie trägt keine Verantwortung', d: 'Bei Gewalt, Suchterkrankungen, Suizidgedanken oder einer akuten Krise braucht es Menschen, die handeln können. Im Notfall: 112.' },
+          ],
+        },
+        {
+          h: 'Vorsicht mit privaten Details',
+          p: [
+            'Was du in einen Chat schreibst, wird gespeichert und je nach Einstellung auch zum Training verwendet. Das betrifft nicht nur dich, sondern auch deinen Partner oder deine Partnerin, der oder die davon nichts weiß. Lass Namen, intime Details und alles weg, was du nicht in einer fremden Datenbank sehen möchtest, und prüfe die Datenschutz-Einstellungen.',
+            'Und noch etwas: Ein KI-Urteil als Argument im Streit („Sogar ChatGPT sagt, dass du ...“) eskaliert fast immer. Es verschiebt das Gespräch weg von euch beiden hin zu einer dritten Instanz, die nicht dabei war.',
+          ],
+        },
+        {
+          h: 'So fragt ihr eine KI besser',
+          p: [
+            'Wenn ihr KI nutzt, dann so, dass sie euch zueinander führt statt auseinander. Diese Fragen funktionieren gut:',
+          ],
+          list: [
+            { t: '„Schildere diese Situation aus der Sicht meines Partners, so wohlwollend wie möglich.“', d: 'Zwingt die KI aus der Bestätigungsrolle.' },
+            { t: '„Welche Bedürfnisse könnten hinter meinem Ärger stecken?“', d: 'Lenkt den Blick vom Vorwurf auf das, was du dir eigentlich wünschst.' },
+            { t: '„Hilf mir, meinen Wunsch in drei Sätzen ohne Vorwurf zu formulieren.“', d: 'Gute Vorbereitung für das echte Gespräch.' },
+            { t: '„Was spricht dafür, dass ich mir professionelle Unterstützung hole?“', d: 'Eine ehrliche Frage, die viele sich selbst nicht stellen.' },
+          ],
+        },
+        {
+          h: 'Wann ihr echte Unterstützung braucht',
+          p: [
+            'Wenn ihr euch bei einem Thema seit Monaten im Kreis dreht, wenn Vertrauen verletzt ist, wenn Nähe und Lust eingeschlafen sind oder einer an Trennung denkt, dann reicht ein Chatfenster nicht. Hier hilft ein Gegenüber, das beide Seiten hört, Muster erkennt und euch durch schwierige Gespräche führt.',
+            'Ich begleite Paare und Einzelne auf Deutsch und Englisch, online per Video, auch abends, und persönlich in Paphos auf Zypern. Ich arbeite mit der Gottman-Methode und Ansätzen aus der Sexualtherapie; meine Arbeit ist strukturiertes Beziehungscoaching, ohne Diagnosen und ohne Behandlung psychischer Erkrankungen. Das Kennenlernen ist kostenlos.',
+          ],
+          link: { label: 'Paartherapie nach der Gottman-Methode', to: '/paartherapie-gottman-methode' },
+        },
+      ],
+      faq: [
+        { q: 'Kann ChatGPT eine Paartherapie ersetzen?', a: 'Nein. Eine KI kann Gedanken ordnen und Gespräche vorbereiten, hört aber nur eine Seite, neigt zur Zustimmung und kann kein Gespräch zwischen zwei Menschen begleiten.' },
+        { q: 'Ist es schlimm, mit ChatGPT über meine Beziehung zu reden?', a: 'Nein, solange du es als Werkzeug nutzt, um klarer zu werden, und nicht als Schiedsrichter. Lass private Details und Namen weg und prüfe die Datenschutz-Einstellungen.' },
+        { q: 'Wie frage ich eine KI am besten um Beziehungsrat?', a: 'Bitte sie ausdrücklich, auch die Sicht deines Partners wohlwollend zu schildern, und frag nach den Bedürfnissen hinter deinem Ärger statt nach einem Urteil.' },
+        { q: 'Wann sollten wir uns professionelle Hilfe holen?', a: 'Wenn ihr euch seit Monaten bei einem Thema im Kreis dreht, Vertrauen verletzt ist, Nähe fehlt oder einer an Trennung denkt. Bei Gewalt oder einer akuten Krise wende dich sofort an Hilfsangebote oder den Notruf 112.' },
+      ],
+      cta: {
+        heading: 'Ein Gegenüber, das beide Seiten hört',
+        text: 'Paartherapie online auf Deutsch, auch abends. Oder persönlich in Paphos. Das Kennenlernen ist kostenlos.',
+        to: '/paartherapie-online',
+        label: 'Mehr über Paartherapie online',
+      },
+    },
+    en: {
+      title: 'Talking about relationship problems with ChatGPT: what AI can do and where it stops',
+      metaTitle: 'Relationship Problems and ChatGPT: Benefits and Limits | Brandt',
+      metaDesc: 'More and more people ask ChatGPT for relationship advice. Where AI genuinely helps, where it becomes dangerously one-sided, and when you need real support. With example prompts.',
+      lead: 'ChatGPT and other AI assistants can help you sort your thoughts, prepare a difficult conversation or understand ideas from couples research. But they only ever hear one side, tend to agree with you and cannot guide a conversation between two people; with stuck patterns, broken trust or thoughts of separation they do not replace couples counselling.',
+      readMin: 7,
+      sections: [
+        {
+          h: 'Why so many people ask AI for relationship advice',
+          p: [
+            'It is three in the morning, the argument is still echoing, and nobody is awake to talk to. An AI answers instantly, does not judge and costs nothing. Many people also find it easier to tell a machine things they would never tell friends or family.',
+            'That is understandable and often helpful. What matters is what you use the AI for, and what not.',
+          ],
+        },
+        {
+          h: 'Where ChatGPT can genuinely help',
+          list: [
+            { t: 'Sorting your thoughts', d: 'Write down what happened and ask the AI to summarise the key points. It often becomes clearer what you actually care about.' },
+            { t: 'Preparing a conversation', d: 'AI can help you turn an accusation into a request: away from "You never listen to me", towards "It matters to me that we talk for ten minutes tonight without our phones".' },
+            { t: 'Playing out the other side', d: 'Explicitly ask the AI to describe the situation from your partner\'s point of view. That can open up understanding, if you mean it.' },
+            { t: 'Looking things up', d: 'What are attachment styles? What does couples research mean by repair attempts? AI is a good starting point for explanations like these, as long as you double-check important claims.' },
+          ],
+        },
+        {
+          h: 'Where AI reaches its limits',
+          list: [
+            { t: 'It only hears you', d: 'The AI only knows your version. Every relationship has at least two truths. Advice based on one side can feel right and still lead in the wrong direction.' },
+            { t: 'It likes to agree', d: 'Language models tend to tell users they are right. In 2025 OpenAI even rolled back a ChatGPT update because the model was too eager to please. With relationship questions that is risky: if you look for validation you will get it, and the gap to your partner grows.' },
+            { t: 'It is not in the room', d: 'What happens between two people shows in tone, pauses, a look, the moment one of you shuts down. A couples counsellor sees that and can step in. An AI cannot guide a conversation between the two of you.' },
+            { t: 'It carries no responsibility', d: 'With violence, addiction, suicidal thoughts or an acute crisis, you need people who can act. In an emergency, call your local emergency number (112 in Cyprus and the EU).' },
+          ],
+        },
+        {
+          h: 'Be careful with private details',
+          p: [
+            'What you type into a chat is stored and, depending on your settings, may be used for training. That concerns not only you but also your partner, who knows nothing about it. Leave out names, intimate details and anything you would not want in someone else\'s database, and check your privacy settings.',
+            'One more thing: using an AI verdict as an argument ("Even ChatGPT says you ...") almost always escalates. It moves the conversation away from the two of you towards a third party that was not there.',
+          ],
+        },
+        {
+          h: 'How to ask AI better questions',
+          p: [
+            'If you use AI, use it in a way that brings you closer rather than further apart. These prompts work well:',
+          ],
+          list: [
+            { t: '"Describe this situation from my partner\'s point of view, as generously as possible."', d: 'Pushes the AI out of the validation role.' },
+            { t: '"What needs might be behind my anger?"', d: 'Shifts the focus from blame to what you actually want.' },
+            { t: '"Help me put my wish into three sentences without blame."', d: 'Good preparation for the real conversation.' },
+            { t: '"What speaks for getting professional support?"', d: 'An honest question many people never ask themselves.' },
+          ],
+        },
+        {
+          h: 'When you need real support',
+          p: [
+            'If you have been going round in circles on one issue for months, if trust is broken, if closeness and desire have faded or one of you is thinking about separating, a chat window is not enough. What helps is someone who hears both sides, recognises patterns and guides you through hard conversations.',
+            'I work with couples and individuals in English and German, online by video, evenings included, and in person in Paphos, Cyprus. I use the Gottman Method and approaches from sex therapy; my work is structured relationship coaching, without diagnoses and without treatment of mental illness. The intro call is free.',
+          ],
+          link: { label: 'Gottman Method couples therapy', to: '/paartherapie-gottman-methode' },
+        },
+      ],
+      faq: [
+        { q: 'Can ChatGPT replace couples therapy?', a: 'No. AI can help you sort your thoughts and prepare conversations, but it only hears one side, tends to agree with you and cannot guide a conversation between two people.' },
+        { q: 'Is it bad to talk to ChatGPT about my relationship?', a: 'No, as long as you use it as a tool to get clearer, not as a referee. Leave out private details and names, and check your privacy settings.' },
+        { q: 'How should I ask AI for relationship advice?', a: 'Explicitly ask it to describe your partner\'s view generously too, and ask about the needs behind your anger rather than for a verdict.' },
+        { q: 'When should we get professional help?', a: 'When you have been stuck on one issue for months, trust is broken, closeness is missing or one of you is thinking about separating. With violence or an acute crisis, contact support services or emergency services straight away.' },
+      ],
+      cta: {
+        heading: 'Someone who hears both sides',
+        text: 'Online couples therapy in English or German, evenings included. Or in person in Paphos. The intro call is free.',
+        to: '/paartherapie-online',
+        label: 'More about online couples therapy',
+      },
+    },
+  },
 ]
 
 export const articleBySlug = (slug: string, lang: 'de' | 'en'): Article | undefined =>

@@ -21,6 +21,7 @@ const Ctx = createContext<LangCtx>({ lang: 'de', l: (p) => p, other: { lang: 'en
 export const EN_SLUGS: Record<string, string> = {
   '/paartherapie-zypern': '/couples-therapy-paphos',
   '/paartherapie-online': '/online-couples-therapy',
+  '/paartherapie-gottman-methode': '/gottman-method-couples-therapy',
   '/ratgeber': '/guide',
   ...Object.fromEntries(ARTICLES.map((a) => [`/ratgeber/${a.slug}`, `/guide/${a.enSlug}`])),
 }
