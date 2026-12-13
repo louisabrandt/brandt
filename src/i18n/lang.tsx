@@ -22,6 +22,7 @@ export const EN_SLUGS: Record<string, string> = {
   '/paartherapie-zypern': '/couples-therapy-paphos',
   '/paartherapie-online': '/online-couples-therapy',
   '/paartherapie-gottman-methode': '/gottman-method-couples-therapy',
+  '/paartherapie-lust-sexualitaet': '/couples-counselling-desire-sex',
   '/ratgeber': '/guide',
   ...Object.fromEntries(ARTICLES.map((a) => [`/ratgeber/${a.slug}`, `/guide/${a.enSlug}`])),
 }

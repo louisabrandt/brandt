@@ -73,6 +73,10 @@ const META = {
       title: 'Paartherapie nach der Gottman-Methode | online auf Deutsch & Paphos | Brandt',
       desc: 'Paartherapie und Paarberatung mit der Gottman-Methode, online per Video auf Deutsch (auch abends) und persönlich in Paphos, Zypern. Vier Muster, Reparatur, Dauerthemen: so arbeite ich. Kostenloses Kennenlernen.',
     },
+    '/paartherapie-lust-sexualitaet': {
+      title: 'Lust & Sexualität in der Beziehung: Paarberatung online | Brandt',
+      desc: 'Unterschiedliches Begehren, wenig Lust, Sex als Streitthema? Paarberatung mit Gottman-Methode und Ansätzen aus der Sexualtherapie, online auf Deutsch (auch abends) und in Paphos. Diskret, kostenloses Kennenlernen.',
+    },
     '/contact': {
       title: 'Kontakt & Buchung — Paartherapie Zypern | Brandt',
       desc: 'Buche ein Erstgespräch mit Louisa Brandt. Unverbindlich, vertraulich ab der ersten Nachricht. Weltweit online oder persönlich in Paphos (Zypern), auf Deutsch und Englisch.',
@@ -101,8 +105,8 @@ const META = {
       desc: 'RELA is the app that goes with my work: short questionnaires and small exercises drawing on the Gottman research. For individuals and couples, free to start, in your browser or as an app on your phone.',
     },
     '/paartherapie-zypern': {
-      title: 'Couples Therapy & Marriage Counselling in Paphos, Cyprus | English & German | Brandt',
-      desc: 'Couples therapy and marriage counselling in Paphos in English and German, with Louisa Brandt, M.Sc. Psychology. In person in Paphos (Peyia, Coral Bay, Polis), online across Cyprus. Prices, process, free intro call.',
+      title: 'Couples Therapy & Relationship Coach in Paphos, Cyprus | English & German | Brandt',
+      desc: 'Couples therapy, marriage counselling and relationship coaching in Paphos in English and German. German-speaking relationship coach Louisa Brandt, M.Sc. Psychology. In person in Paphos, online across Cyprus, evenings too. Free intro call.',
     },
     '/paartherapie-online': {
       title: 'Online Couples Therapy in English & German | by video, worldwide | Brandt',
@@ -111,6 +115,10 @@ const META = {
     '/paartherapie-gottman-methode': {
       title: 'Gottman Method Couples Therapy | Online in English & German, Paphos | Brandt',
       desc: 'Couples therapy and counselling with the Gottman Method, online by video in English and German (evenings included) and in person in Paphos, Cyprus. Four Horsemen, repair, perpetual problems: how I work. Free intro call.',
+    },
+    '/paartherapie-lust-sexualitaet': {
+      title: 'Desire & Sex in Relationships: Couples Counselling Online | Brandt',
+      desc: 'Desire differences, low desire, sex as a battleground? Couples counselling with the Gottman Method and sex therapy approaches, online in English and German (evenings too) and in Paphos. Free intro call.',
     },
     '/contact': {
       title: 'Contact & booking — Couples Therapy Cyprus | Brandt',
@@ -165,8 +173,8 @@ const writePage = (routePath, html) => {
   console.log(`Prerendered ${routePath}`)
 }
 
-const PAGE_BASES = ['/', '/paartherapie-online', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/about', '/coaching', '/courses', '/rela', '/contact']
-const LANDING_BASES = ['/paartherapie-online', '/paartherapie-zypern', '/paartherapie-gottman-methode']
+const PAGE_BASES = ['/', '/paartherapie-online', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet', '/about', '/coaching', '/courses', '/rela', '/contact']
+const LANDING_BASES = ['/paartherapie-online', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet']
 const urls = []
 
 for (const lang of LANGS) {

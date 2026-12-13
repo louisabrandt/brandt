@@ -59,6 +59,11 @@ export default function Footer() {
                   {lang === 'de' ? 'Gottman-Methode' : 'Gottman Method'}
                 </Link>
               </li>
+              <li>
+                <Link to={l('/paartherapie-lust-sexualitaet')} className="text-primary/75 hover:text-primary transition-colors text-sm">
+                  {lang === 'de' ? 'Lust & Sexualität' : 'Desire & sex'}
+                </Link>
+              </li>
             </ul>
           </div>
 

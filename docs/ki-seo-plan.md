@@ -137,12 +137,12 @@ Jede neue Seite und jeder neue Artikel erscheint auf Deutsch und Englisch, begin
 | 0 (13.12., **fertig, wartet auf Deploy**) | Ratgeber: „Was kostet Paartherapie?“, „Auswandern als Paar: Paartherapie für Expats und binationale Paare“, „Beziehungscoaching oder Paartherapie?“ | Kosten, Expats/binational, Coaching vs. Therapie, relationship coach |
 | 1 (**fertig 13.12.**) | Landingpage `/paartherapie-gottman-methode/` / `/en/gottman-method-couples-therapy/` | Gottman-Methode Paartherapie |
 | 1 (**fertig 13.12.**) | Artikel „Beziehungsprobleme mit ChatGPT besprechen“ | neuer Suchtrend, KI-nah |
-| 2 | Artikel „Wann ist es für Paartherapie zu spät?“ | zu spät, keinen Sinn mehr |
-| 3 | Landingpage oder Artikel „Wenn die Lust fehlt: Sexualtherapie-Ansätze für Paare online“ | Sexualtherapie Paare online |
-| 4 | Artikel „Paartherapie oder Trennung?“ | Paartherapie oder Trennung |
-| 5 | Artikel „Paartherapie online: wirkt das? Ablauf, Studienlage, Erfahrungen“ | Paartherapie online Erfahrungen |
-| 6 | Englische Paphos-Seite ausbauen: German-speaking, Orte im Einzugsgebiet, „relationship coach“ | relationship coach Paphos, German speaking Cyprus |
-| 7–12 | 2 Artikel pro Monat aus der Liste in `seo-plan-paartherapie.md` (Streit, vier Muster, Vertrauen) | Ratgeber-Themen |
+| 2 (**fertig 13.12.**) | Artikel „Wann ist es für Paartherapie zu spät?“ | zu spät, keinen Sinn mehr |
+| 3 (**fertig 13.12.**) | Landingpage `/paartherapie-lust-sexualitaet/` / `/en/couples-counselling-desire-sex/` | Sexualtherapie Paare online |
+| 4 (**fertig 13.12.**) | Artikel „Paartherapie oder Trennung?“ | Paartherapie oder Trennung |
+| 5 (**fertig 13.12.**, 9 geprüfte Studien) | Artikel „Paartherapie online: wirkt das?“ | Paartherapie online Erfahrungen |
+| 6 (**fertig 13.12.**) | Englische Paphos-Seite ausgebaut: German-speaking, 17 Orte, „relationship coach“, FAQ Psychologe/Ruhestand | relationship coach Paphos, German speaking Cyprus |
+| 7–12 (**vorgezogen, fertig 13.12.**) | „Erste Sitzung“, „Immer derselbe Streit“, „Vier apokalyptische Reiter“, „Vertrauen wieder aufbauen“. Ab Januar: 2 neue Artikel pro Monat plus Aktualisierung bestehender | Ratgeber-Themen |
 
 **Abendtermine: ja (Louisa, 13.12.).** Stehen auf allen drei Landingpages (FAQ), im Gottman- und ChatGPT-Text und in `llms.txt`. Google-Profil-Beschreibung ergänzt (13.12., in Prüfung).
 
@@ -231,3 +231,12 @@ Nicht geeignet: TherapyTribe und Gottman Referral Network, weil beide eine Zulas
 3. Entscheidung zu It's Complicated (Rabatt bis 19.12.).
 4. Konten für ProvenExpert, Bing Places und Apple Business Connect anlegen.
 5. In die Facebook-Gruppe „Deutsche in Zypern“ eintreten.
+
+---
+
+## 11. Stand 13.12.2026 abends
+
+- **Website:** 13 Ratgeber-Artikel, 4 Landingpages (online, Paphos, Gottman, Lust & Sexualität), jeweils DE/EN; Sitemap 72 Adressen.
+- **Neue Begleitdokumente:** `offsite-kit.md` (alle Texte für Profile, Pitches, Posts), `ki-check.md` (Ausgangswert), `wachstumsideen.md` (was über SEO hinaus Buchungen bringt).
+- **Bing „AI Performance“:** bisher 0 Zitate in Copilot (Stand 11.12.); erwartbar, die meisten Seiten sind erst seit 12./13.12. online.
+- **Achtung Cal.com:** Das Kennenlernen zeigt nur Zeiten zwischen 12 und 16:30 Uhr (Zypern-Zeit). Die Website verspricht Abendtermine nach Absprache, also bitte Abendfenster in Cal.com freigeben.
