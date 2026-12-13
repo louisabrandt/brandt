@@ -421,6 +421,376 @@ export const ARTICLES: Article[] = [
       },
     },
   },
+  /* ------------------------------------------------------------------ 3. What does couples therapy cost? */
+  {
+    slug: 'paartherapie-kosten',
+    enSlug: 'couples-therapy-cost',
+    published: '2026-12-13',
+    updated: '2026-12-13',
+    image: '/illustrations/how-01-consultation.webp',
+    de: {
+      title: 'Was kostet Paartherapie? Preise, Krankenkasse und was ihr wirklich braucht',
+      metaTitle: 'Was kostet Paartherapie? Preise, Krankenkasse, Online | Brandt',
+      metaDesc: 'Paartherapie kostet im deutschsprachigen Raum meist 100 bis 250 € pro Sitzung. Was die Krankenkasse zahlt, wie viele Sitzungen üblich sind und was eine Sitzung bei Louisa Brandt kostet.',
+      lead: 'Eine Sitzung Paartherapie oder Paarberatung kostet bei Selbstzahler-Praxen im deutschsprachigen Raum meist zwischen etwa 100 und 250 Euro, je nach Dauer, Ort und Qualifikation. Die gesetzliche Krankenkasse übernimmt Paartherapie in der Regel nicht; kostenlose Angebote gibt es bei kirchlichen und öffentlichen Beratungsstellen, oft mit Wartezeit.',
+      readMin: 6,
+      sections: [
+        {
+          h: 'Was eine Sitzung kostet',
+          p: [
+            'Die Preise hängen vor allem von drei Dingen ab: wie lang eine Sitzung dauert (meist 50 bis 90 Minuten), wo die Praxis liegt (in Großstädten ist es teurer) und welche Ausbildung dahintersteht. Online-Sitzungen kosten bei vielen Anbieter*innen ähnlich viel wie Termine vor Ort, ihr spart aber Anfahrt und Babysitter.',
+            'Achtet beim Vergleichen auf die Dauer: 120 Euro für 50 Minuten sind etwas anderes als 120 Euro für 90 Minuten. Fragt auch nach Ausfallregeln, denn die meisten Praxen berechnen kurzfristig abgesagte Termine.',
+          ],
+        },
+        {
+          h: 'Zahlt die Krankenkasse Paartherapie?',
+          p: [
+            'In Deutschland gehört Paartherapie nicht zu den Leistungen der gesetzlichen Krankenkassen. Die Kassen bezahlen Psychotherapie, wenn eine psychische Erkrankung behandelt wird, nicht aber die Arbeit an der Beziehung selbst. Private Versicherungen erstatten Paarsitzungen nur selten; ein Blick in euren Vertrag lohnt sich trotzdem.',
+            'Auch steuerlich lassen sich die Kosten in der Regel nicht absetzen. Ausnahmen betreffen Behandlungen, die ärztlich verordnet sind, und das trifft auf Paarberatung und Beziehungscoaching normalerweise nicht zu. Im Zweifel fragt eure Steuerberatung.',
+          ],
+        },
+        {
+          h: 'Kostenlose und günstige Alternativen',
+          p: [
+            'Kirchliche und öffentliche Beratungsstellen bieten Paar- und Eheberatung kostenlos oder gegen eine Spende an, in Deutschland zum Beispiel Caritas, Diakonie, pro familia und die Ehe-, Familien- und Lebensberatung, in Österreich die geförderten Familienberatungsstellen, in der Schweiz kantonale Paarberatungsstellen mit einkommensabhängigen Tarifen. Die Beratung dort ist fachlich solide; der Nachteil sind häufig Wartezeiten von mehreren Wochen und weniger Wahl bei Termin und Person.',
+            'Wer im Ausland lebt, hat diese Möglichkeiten meist nicht. Dann bleiben Online-Angebote auf Deutsch, für die ihr selbst zahlt.',
+          ],
+        },
+        {
+          h: 'Wie viele Sitzungen braucht ein Paar?',
+          p: [
+            'Das hängt davon ab, womit ihr kommt. Manche Paare brauchen drei oder vier Sitzungen, um ein festgefahrenes Thema zu sortieren. Bei tieferen Mustern oder nach einem Vertrauensbruch sind es eher acht bis zwölf Sitzungen über einige Monate. Am Anfang sehen wir uns meist alle ein bis zwei Wochen, später seltener.',
+            'Rechnet also realistisch mit einigen Sitzungen, nicht mit einer. Gleichzeitig muss niemand sich vorab auf ein großes Paket festlegen: Nach den ersten Terminen wisst ihr, ob die Arbeit euch weiterbringt.',
+          ],
+        },
+        {
+          h: 'Was Paartherapie bei mir kostet',
+          list: [
+            { t: 'Kennenlernen: kostenlos', d: '30 Minuten online, unverbindlich. Wir klären, worum es euch geht und ob die Zusammenarbeit passt.' },
+            { t: 'Paarsitzung: 180 €', d: '50 Minuten, online per Video auf Deutsch oder Englisch oder persönlich in Paphos auf Zypern.' },
+            { t: 'Einzelsitzung: 140 €', d: '50 Minuten, zum Beispiel wenn dein Partner oder deine Partnerin noch nicht mitkommen möchte.' },
+            { t: 'Pakete: auf Anfrage', d: 'Für eine längere Begleitung biete ich Pakete an. Die Preise nenne ich im Kennenlernen.' },
+          ],
+          after: [
+            'Die Preise sind Endpreise, es wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung nach § 19 UStG). Meine Arbeit ist strukturiertes Beziehungscoaching und Paarberatung: keine Diagnosen, keine Behandlung psychischer Erkrankungen, daher auch keine Abrechnung über die Krankenkasse.',
+          ],
+          link: { label: 'Beziehungscoaching oder Paartherapie: Was ist der Unterschied?', to: '/ratgeber/beziehungscoaching-oder-paartherapie' },
+        },
+      ],
+      faq: [
+        { q: 'Was kostet eine Stunde Paartherapie?', a: 'Im deutschsprachigen Raum meist zwischen etwa 100 und 250 Euro pro Sitzung. Bei mir kostet eine Paarsitzung von 50 Minuten 180 Euro, online oder in Paphos.' },
+        { q: 'Übernimmt die Krankenkasse die Kosten?', a: 'Die gesetzliche Krankenkasse in Deutschland übernimmt Paartherapie in der Regel nicht. Private Versicherungen erstatten Paarsitzungen nur selten.' },
+        { q: 'Gibt es kostenlose Paarberatung?', a: 'Ja, bei kirchlichen und öffentlichen Beratungsstellen wie Caritas, Diakonie oder pro familia, oft mit Wartezeit. Im Ausland stehen diese Angebote meist nicht zur Verfügung.' },
+        { q: 'Ist Paartherapie online günstiger?', a: 'Nicht unbedingt pro Sitzung, aber insgesamt oft schon: Ihr spart Anfahrt, Zeit und Kinderbetreuung und könnt auch dann zusammen teilnehmen, wenn ihr an verschiedenen Orten seid.' },
+      ],
+      cta: {
+        heading: 'Paartherapie online auf Deutsch',
+        text: 'Per Video, wo immer ihr lebt. Das Kennenlernen ist kostenlos.',
+        to: '/paartherapie-online',
+        label: 'Mehr über Paartherapie online',
+      },
+    },
+    en: {
+      title: 'How much does couples therapy cost? Prices, insurance and what you actually need',
+      metaTitle: 'How Much Does Couples Therapy Cost? Prices & Insurance | Brandt',
+      metaDesc: 'A couples therapy session usually costs €100 to €250 in Europe, US prices are often higher. What insurance covers, how many sessions are typical, and what a session with Louisa Brandt costs.',
+      lead: 'A private couples therapy or counselling session usually costs between about €100 and €250 in German-speaking Europe and in Cyprus, depending on length, location and qualification. Public health insurance rarely pays for couples work, so most couples pay themselves; free or low-cost options exist through charities and public counselling centres, often with a waiting list.',
+      readMin: 6,
+      sections: [
+        {
+          h: 'What a session costs',
+          p: [
+            'Prices mainly depend on three things: how long a session lasts (usually 50 to 90 minutes), where the practice is (big cities cost more) and the training behind it. Online sessions often cost about the same as in-person ones, but you save travel time and childcare.',
+            'When comparing, check the length: €120 for 50 minutes is not the same as €120 for 90 minutes. Ask about cancellation policies too, since most practices charge for late cancellations.',
+          ],
+        },
+        {
+          h: 'Does insurance cover couples therapy?',
+          p: [
+            'In most European systems, public insurance covers psychotherapy when a mental illness is treated, but not work on the relationship itself. That is true in Germany, and in Cyprus couples usually pay for relationship counselling privately as well. Private insurers only occasionally reimburse couple sessions, so it is worth checking your policy.',
+            'Relationship coaching is never billed to insurance, because it is not a medical treatment.',
+          ],
+        },
+        {
+          h: 'Free and low-cost alternatives',
+          p: [
+            'Charities and public counselling centres offer couples counselling for free, for a donation or on a sliding scale, for example church-run services in Germany and Austria or cantonal counselling centres in Switzerland. The work there is solid; the downside is often a wait of several weeks and less choice of time and person.',
+            'If you live abroad, these services are usually out of reach, especially if you want to work in your native language. That leaves private online sessions.',
+          ],
+        },
+        {
+          h: 'How many sessions does a couple need?',
+          p: [
+            'It depends on what you bring. Some couples need three or four sessions to sort out one stuck issue. Deeper patterns, or recovering after a breach of trust, usually take eight to twelve sessions over a few months. At first we tend to meet every one or two weeks, later less often.',
+            'So plan for a handful of sessions, not one. At the same time, nobody has to commit to a big package up front: after the first few meetings you will know whether the work is moving you forward.',
+          ],
+        },
+        {
+          h: 'What couples therapy with me costs',
+          list: [
+            { t: 'Intro call: free', d: '30 minutes online, no obligation. We clarify what brings you and whether working together is a good fit.' },
+            { t: 'Couple session: €180', d: '50 minutes, online by video in English or German, or in person in Paphos, Cyprus.' },
+            { t: 'Individual session: €140', d: '50 minutes, for example if your partner is not ready to join yet.' },
+            { t: 'Packages: on request', d: 'For longer support I offer packages. I share the prices in the intro call.' },
+          ],
+          after: [
+            'Prices are final; no VAT is charged (small-business scheme). My work is structured relationship coaching and counselling: no diagnoses, no treatment of mental illness, and therefore no billing through health insurance.',
+          ],
+          link: { label: 'Relationship coaching or couples therapy: what is the difference?', to: '/ratgeber/beziehungscoaching-oder-paartherapie' },
+        },
+      ],
+      faq: [
+        { q: 'How much is one hour of couples therapy?', a: 'Usually between about €100 and €250 per session in German-speaking Europe and Cyprus. With me, a 50-minute couple session costs €180, online or in Paphos.' },
+        { q: 'Does health insurance pay for couples therapy?', a: 'Public health insurance rarely covers couples therapy, because it treats illness rather than relationships. Private insurers only occasionally reimburse couple sessions.' },
+        { q: 'Is there free couples counselling?', a: 'Yes, through charities and public counselling centres in many countries, often with a waiting list. For expats abroad these services are usually not available.' },
+        { q: 'Is online couples therapy cheaper?', a: 'Not necessarily per session, but often overall: you save travel, time and childcare, and you can join together even when you are in different places.' },
+      ],
+      cta: {
+        heading: 'Couples therapy in Paphos and online',
+        text: 'In person in Paphos, Cyprus, or by video wherever you live. In English and German. The intro call is free.',
+        to: '/paartherapie-zypern',
+        label: 'More about couples therapy in Paphos',
+      },
+    },
+  },
+  /* ------------------------------------------------------------------ 4. Expats and binational couples */
+  {
+    slug: 'paartherapie-auswandern-binationale-paare',
+    enSlug: 'couples-therapy-expats-international-couples',
+    published: '2026-12-13',
+    updated: '2026-12-13',
+    image: '/illustrations/the-ground-you-stand-on.webp',
+    de: {
+      title: 'Auswandern als Paar: Paartherapie für Expats und binationale Paare',
+      metaTitle: 'Paartherapie für Auswanderer & binationale Paare, auf Deutsch | Brandt',
+      metaDesc: 'Ein Umzug ins Ausland verschiebt Rollen, Sprache und Nähe in der Beziehung. Typische Konflikte von Expat-Paaren und binationalen Paaren und wie deutschsprachige Paartherapie online hilft.',
+      lead: 'Auswandern stellt eine Beziehung auf die Probe, weil sich auf einen Schlag Rollen, Netzwerk, Sprache und oft auch das Machtgefüge verschieben. Deutschsprachige Paartherapie online hilft Expat-Paaren und binationalen Paaren, diese Verschiebungen zu verstehen und neu auszuhandeln, in der Sprache, in der sie ihre Gefühle am genauesten ausdrücken können.',
+      readMin: 7,
+      sections: [
+        {
+          h: 'Was ein Umzug ins Ausland mit der Beziehung macht',
+          p: [
+            'Oft zieht einer für den Job oder die Familie des anderen mit. Der eine hat sofort Kolleg*innen, Struktur und Bestätigung, der andere sitzt in einer neuen Wohnung, ohne Freundeskreis und manchmal ohne Arbeitserlaubnis. Was am Anfang ein gemeinsames Abenteuer war, fühlt sich nach einigen Monaten für einen von beiden wie ein Opfer an.',
+            'Dazu kommt, dass der Partner oder die Partnerin plötzlich die wichtigste und manchmal einzige enge Bezugsperson ist. Diese Erwartung kann keine Beziehung allein tragen.',
+          ],
+        },
+        {
+          h: 'Typische Konflikte von Expat-Paaren',
+          list: [
+            { t: 'Ungleichgewicht', d: 'Wer ist für wen mitgekommen? Wer verdient, wer hat seine Karriere pausiert? Unausgesprochene Rechnungen dieser Art vergiften viele Streits über scheinbar kleine Dinge.' },
+            { t: 'Einsamkeit und Heimweh', d: 'Einer blüht auf, der andere vermisst Familie und Freunde. Wenn das Heimweh nicht ausgesprochen werden darf, wird es zu Rückzug oder Gereiztheit.' },
+            { t: 'Die Frage nach dem Wohin', d: 'Bleiben, weiterziehen oder zurückgehen? Diese Entscheidung schwebt bei vielen Paaren jahrelang über allem, besonders wenn Kinder oder alternde Eltern dazukommen.' },
+            { t: 'Rollen, die sich verschieben', d: 'Wer bisher selbstständig war, ist auf einmal abhängig, bei Behörden, beim Geld, bei der Sprache. Das rüttelt am Selbstbild und an der Balance zwischen euch.' },
+          ],
+        },
+        {
+          h: 'Binationale Paare: zwei Sprachen, zwei Familienkulturen',
+          p: [
+            'In binationalen Beziehungen spricht oft einer in seiner Muttersprache und der andere nicht. Wer in einer Fremdsprache streitet, ist im Nachteil: Die Worte kommen langsamer, Nuancen fehlen, und Ironie wird schnell missverstanden. Diese Sprach-Hierarchie wird selten benannt, prägt aber viele Konflikte.',
+            'Hinzu kommen unterschiedliche Vorstellungen davon, wie viel Familie dazugehört, wie Konflikte ausgetragen werden, wer was im Haushalt übernimmt oder wie Kinder erzogen werden. Keine dieser Vorstellungen ist falsch. Schwierig wird es, wenn jeder die eigene für normal hält.',
+          ],
+        },
+        {
+          h: 'Warum die Sprache in der Paartherapie zählt',
+          p: [
+            'Gefühle lassen sich in der Muttersprache meist am genauesten benennen. Deshalb suchen viele deutschsprachige Paare im Ausland bewusst Paartherapie auf Deutsch, auch wenn sie im Alltag gut Englisch sprechen. In gemischtsprachigen Paaren arbeite ich auf Deutsch und Englisch und wechsle, wo es hilft, damit beide gleich gut zu Wort kommen.',
+            'Online-Sitzungen per Video machen das ortsunabhängig möglich, ob ihr auf Zypern, in Spanien, in Dubai oder in verschiedenen Ländern lebt. Wichtig sind eine stabile Verbindung und ein Raum, in dem ihr ungestört sprechen könnt.',
+          ],
+          link: { label: 'Wie Paartherapie online abläuft', to: '/paartherapie-online' },
+        },
+        {
+          h: 'Was in der Arbeit konkret passiert',
+          p: [
+            'Wir schauen zuerst, welches Muster sich bei euch wiederholt, zum Beispiel: Einer zieht sich zurück, der andere drängt. Dann geht es darum, die Bedürfnisse hinter den Vorwürfen hörbar zu machen, faire Absprachen zu treffen (etwa über Geld, Zeit und Besuche in der Heimat) und große Entscheidungen wie das Wohin so zu besprechen, dass sich keiner überrollt fühlt.',
+            'Meine Arbeit verbindet die Gottman-Methode mit Ansätzen aus Bindungsforschung und Sexualtherapie. Sie ist strukturiertes Beziehungscoaching: keine Diagnosen, keine Behandlung psychischer Erkrankungen.',
+          ],
+        },
+      ],
+      faq: [
+        { q: 'Gibt es deutschsprachige Paartherapie im Ausland?', a: 'Ja, vor allem online per Video. Louisa Brandt bietet Paartherapie und Beziehungscoaching auf Deutsch und Englisch an, weltweit online und persönlich in Paphos auf Zypern.' },
+        { q: 'Können wir die Sitzungen auf Deutsch und Englisch machen?', a: 'Ja. Gerade bei binationalen Paaren wechsle ich bei Bedarf zwischen beiden Sprachen, damit sich beide gut ausdrücken können.' },
+        { q: 'Was, wenn wir in verschiedenen Ländern leben?', a: 'Dann nehmt ihr jeweils von eurem Ort aus teil. Paartherapie online funktioniert auch über Ländergrenzen und Zeitzonen hinweg.' },
+        { q: 'Was kostet das?', a: 'Eine Paarsitzung von 50 Minuten kostet 180 €, eine Einzelsitzung 140 €. Das Kennenlernen (30 Minuten, online) ist kostenlos.' },
+      ],
+      cta: {
+        heading: 'Paartherapie auf Deutsch, wo immer ihr lebt',
+        text: 'Online per Video oder persönlich in Paphos auf Zypern. Auf Deutsch und Englisch.',
+        to: '/paartherapie-online',
+        label: 'Mehr über Paartherapie online',
+      },
+    },
+    en: {
+      title: 'Moving abroad as a couple: couples therapy for expats and international couples',
+      metaTitle: 'Couples Therapy for Expats & International Couples | Brandt',
+      metaDesc: 'Moving abroad shifts roles, language and closeness in a relationship. Typical conflicts of expat and binational couples, and how online couples therapy in English or German helps.',
+      lead: 'Moving abroad tests a relationship because roles, social networks, language and often the balance of power all shift at once. Couples therapy for expats and international couples helps you understand those shifts and renegotiate them, in the language in which each of you can express feelings most precisely.',
+      readMin: 7,
+      sections: [
+        {
+          h: 'What relocating does to a relationship',
+          p: [
+            'Often one partner moves for the other\'s job or family. One has colleagues, structure and recognition from day one; the other sits in a new flat without friends and sometimes without a work permit. What began as a shared adventure can feel like a sacrifice to one of you a few months later.',
+            'On top of that, your partner suddenly becomes your most important and sometimes only close person. No relationship can carry that expectation on its own.',
+          ],
+        },
+        {
+          h: 'Typical conflicts of expat couples',
+          list: [
+            { t: 'Imbalance', d: 'Who came along for whom? Who earns, who put a career on hold? Unspoken accounts like these poison many arguments about seemingly small things.' },
+            { t: 'Loneliness and homesickness', d: 'One partner thrives, the other misses family and friends. When homesickness cannot be voiced, it turns into withdrawal or irritability.' },
+            { t: 'Where to next', d: 'Stay, move on or go back? For many couples this decision hangs over everything for years, especially once children or ageing parents are involved.' },
+            { t: 'Shifting roles', d: 'Someone who was independent is suddenly dependent: with authorities, money, language. That shakes their self-image and the balance between you.' },
+          ],
+        },
+        {
+          h: 'Binational couples: two languages, two family cultures',
+          p: [
+            'In binational relationships one partner often speaks their native language and the other does not. Arguing in a second language puts you at a disadvantage: words come slower, nuance gets lost, and irony is easily misread. This language hierarchy is rarely named, yet it shapes many conflicts.',
+            'Add different expectations about how involved family should be, how conflict is handled, who does what at home or how children are raised. None of these views is wrong. It gets hard when each of you takes your own for normal.',
+          ],
+        },
+        {
+          h: 'Why language matters in couples therapy',
+          p: [
+            'Most people name feelings most precisely in their native language. That is why many German-speaking couples abroad look for couples therapy in German, even when they speak good English day to day. With mixed-language couples I work in English and German and switch where it helps, so both partners have an equal voice.',
+            'Online sessions by video make this possible wherever you live, in Cyprus, Spain, Dubai or in different countries. All you need is a stable connection and a room where you can talk undisturbed.',
+          ],
+          link: { label: 'How online couples therapy works', to: '/paartherapie-online' },
+        },
+        {
+          h: 'What actually happens in the work',
+          p: [
+            'First we look at which pattern keeps repeating for you, for example one partner withdraws while the other pushes. Then we make the needs behind the accusations audible, agree on fair arrangements (about money, time and visits home) and discuss big decisions such as where to live in a way that leaves neither of you steamrolled.',
+            'My work combines the Gottman Method with approaches from attachment research and sex therapy. It is structured relationship coaching: no diagnoses, no treatment of mental illness.',
+          ],
+        },
+      ],
+      faq: [
+        { q: 'Is there couples therapy for expats in Cyprus?', a: 'Yes. Louisa Brandt offers couples therapy and relationship coaching in English and German, in person in Paphos and online across Cyprus and worldwide.' },
+        { q: 'Can sessions be in both English and German?', a: 'Yes. Especially with binational couples I switch between both languages when needed, so both of you can express yourselves well.' },
+        { q: 'What if we live in different countries?', a: 'Then each of you joins from where you are. Online couples therapy works across borders and time zones.' },
+        { q: 'How much does it cost?', a: 'A 50-minute couple session is €180, an individual session €140. The intro call (30 minutes, online) is free.' },
+      ],
+      cta: {
+        heading: 'Couples therapy for international couples',
+        text: 'Online by video or in person in Paphos, Cyprus. In English and German.',
+        to: '/paartherapie-online',
+        label: 'More about online couples therapy',
+      },
+    },
+  },
+  /* ------------------------------------------------------------------ 5. Relationship coaching vs couples therapy */
+  {
+    slug: 'beziehungscoaching-oder-paartherapie',
+    enSlug: 'relationship-coaching-vs-couples-therapy',
+    published: '2026-12-13',
+    updated: '2026-12-13',
+    image: '/illustrations/how-03-work.webp',
+    de: {
+      title: 'Beziehungscoaching oder Paartherapie: Was ist der Unterschied?',
+      metaTitle: 'Beziehungscoaching oder Paartherapie? Der Unterschied | Brandt',
+      metaDesc: 'Paartherapie, Paarberatung, Beziehungscoaching und Psychotherapie: was die Begriffe bedeuten, was geschützt ist und wann welche Unterstützung passt. Klar erklärt von Louisa Brandt, M.Sc. Psychologie.',
+      lead: 'Beziehungscoaching, Paarberatung und Paartherapie meinen im Alltag oft dasselbe: strukturierte Unterstützung für Paare, die festgefahrene Muster verändern wollen. Der entscheidende Unterschied liegt woanders: Psychotherapie behandelt psychische Erkrankungen und ist geschützten Berufen vorbehalten, Coaching und Paarberatung arbeiten mit der Beziehung von Menschen, die nicht krank sind.',
+      readMin: 6,
+      sections: [
+        {
+          h: 'Die Begriffe kurz erklärt',
+          list: [
+            { t: 'Psychotherapie', d: 'Die Behandlung psychischer Erkrankungen wie Depression, Angststörungen oder Traumafolgen. In Deutschland, Österreich und der Schweiz dürfen das nur Personen mit staatlicher Zulassung. Die Krankenkasse zahlt, wenn eine Diagnose vorliegt.' },
+            { t: 'Paartherapie', d: 'Arbeit mit beiden Partnern an ihrer Beziehung. Der Begriff ist in Deutschland nicht gesetzlich geschützt. Er wird für sehr unterschiedliche Angebote verwendet, von psychotherapeutischen Praxen bis zu Beratungsstellen.' },
+            { t: 'Paarberatung und Eheberatung', d: 'Unterstützung bei Konflikten, Kommunikation und Entscheidungen, klassisch angeboten von Beratungsstellen. Inhaltlich überschneidet sie sich stark mit Paartherapie.' },
+            { t: 'Beziehungscoaching und Paarcoaching', d: 'Lösungs- und zielorientierte Begleitung für Paare oder Einzelne, oft mit konkreten Übungen für den Alltag. Coaching setzt voraus, dass niemand behandlungsbedürftig krank ist.' },
+          ],
+        },
+        {
+          h: 'Wann Coaching oder Paarberatung passt',
+          p: [
+            'Wenn ihr euch in Streitmustern verhakt, euch fremd geworden seid, nach einem Vertrauensbruch einen Weg sucht, unterschiedliche Lust aushandeln müsst oder vor einer großen Entscheidung steht, dann ist strukturierte Paararbeit genau richtig. Hier geht es nicht um Krankheit, sondern um Muster zwischen zwei Menschen und darum, wie ihr sie verändert.',
+            'Gute Paararbeit ist dabei nicht weniger fundiert, nur weil sie Coaching heißt. Entscheidend ist, worauf sie aufbaut: Methoden wie die Gottman-Methode, Bindungsforschung und Erkenntnisse aus der Sexualtherapie sind gut untersucht und lassen sich im Coaching genauso nutzen.',
+          ],
+        },
+        {
+          h: 'Wann Psychotherapie der bessere Weg ist',
+          p: [
+            'Wenn einer von euch an einer Depression, einer Angststörung, einer Sucht oder den Folgen eines Traumas leidet, braucht es zuerst oder zusätzlich eine psychotherapeutische Behandlung. Paararbeit kann parallel sinnvoll sein, ersetzt diese Behandlung aber nicht.',
+            'Wenn es in der Beziehung Gewalt gibt oder jemand Angst vor dem anderen hat, ist Paararbeit nicht der richtige erste Schritt. Dann geht Sicherheit vor. In Deutschland erreichst du das Hilfetelefon Gewalt gegen Frauen unter 116 016, in Österreich die Frauenhelpline unter 0800 222 555, auf Zypern die Hotline 1440. Im Notfall: 112.',
+          ],
+        },
+        {
+          h: 'Wie ich arbeite',
+          p: [
+            'Ich habe einen Master of Science in Psychologie mit Schwerpunkt klinische Psychologie und Psychotherapie. Meine Arbeit mit Paaren und Einzelnen ist strukturiertes Beziehungscoaching und Paarberatung: Ich verbinde die Gottman-Methode mit Ansätzen aus Bindungsforschung und Sexualtherapie. Ich stelle keine Diagnosen und behandle keine psychischen Erkrankungen. Wenn ich merke, dass Psychotherapie für euch oder einen von euch besser passt, sage ich das offen.',
+            'Die Sitzungen finden auf Deutsch oder Englisch statt, online weltweit oder persönlich in Paphos auf Zypern. Eine Paarsitzung von 50 Minuten kostet 180 €, eine Einzelsitzung 140 €, das Kennenlernen ist kostenlos.',
+          ],
+          link: { label: 'Was kostet Paartherapie? Preise und Krankenkasse', to: '/ratgeber/paartherapie-kosten' },
+        },
+      ],
+      faq: [
+        { q: 'Ist Paartherapeut ein geschützter Titel?', a: 'In Deutschland nicht. Geschützt sind Bezeichnungen wie Psychotherapeut*in oder Psychologische*r Psychotherapeut*in. Fragt deshalb nach Ausbildung und Methode.' },
+        { q: 'Ist Beziehungscoaching weniger wirksam als Paartherapie?', a: 'Nicht grundsätzlich. Entscheidend sind Methode, Erfahrung und ob das Angebot zu eurem Anliegen passt. Bei psychischen Erkrankungen braucht es aber Psychotherapie.' },
+        { q: 'Zahlt die Krankenkasse Beziehungscoaching?', a: 'Nein. Coaching und Paarberatung sind keine Kassenleistung. Auch Paartherapie wird von der gesetzlichen Krankenkasse in der Regel nicht übernommen.' },
+        { q: 'Was bietet Louisa Brandt an?', a: 'Strukturiertes Beziehungscoaching und Paarberatung für Paare und Einzelne, auf Deutsch und Englisch, online weltweit und persönlich in Paphos auf Zypern.' },
+      ],
+      cta: {
+        heading: 'Coaching für Paare und Einzelne',
+        text: 'Sitzungen, Pakete und was dich erwartet. Online oder in Paphos, auf Deutsch und Englisch.',
+        to: '/coaching',
+        label: 'Mehr über das Coaching',
+      },
+    },
+    en: {
+      title: 'Relationship coaching vs couples therapy: what is the difference?',
+      metaTitle: 'Relationship Coaching vs Couples Therapy: The Difference | Brandt',
+      metaDesc: 'Couples therapy, couples counselling, relationship coaching and psychotherapy: what the terms mean, what is regulated and when each kind of support fits. Explained by Louisa Brandt, M.Sc. Psychology.',
+      lead: 'In everyday language, relationship coaching, couples counselling and couples therapy often mean the same thing: structured support for couples who want to change stuck patterns. The real difference lies elsewhere: psychotherapy treats mental illness and is reserved for licensed professionals, while coaching and counselling work with the relationship of people who are not ill.',
+      readMin: 6,
+      sections: [
+        {
+          h: 'The terms in brief',
+          list: [
+            { t: 'Psychotherapy', d: 'Treatment of mental illness such as depression, anxiety disorders or the effects of trauma. In most European countries, including Cyprus and Germany, it is reserved for licensed professionals.' },
+            { t: 'Couples therapy', d: 'Work with both partners on their relationship. The term is used for very different offers, from clinical practices to counselling centres, and in some countries it is not protected at all.' },
+            { t: 'Couples or marriage counselling', d: 'Support with conflict, communication and decisions. In content it overlaps strongly with couples therapy.' },
+            { t: 'Relationship coaching', d: 'Solution- and goal-oriented support for couples or individuals, often with concrete exercises for daily life. Coaching assumes that nobody needs treatment for an illness.' },
+          ],
+        },
+        {
+          h: 'When coaching or counselling fits',
+          p: [
+            'If you are caught in conflict cycles, have grown apart, are looking for a way forward after a breach of trust, need to navigate different levels of desire or face a big decision, structured couples work is exactly right. This is not about illness but about patterns between two people and how to change them.',
+            'Good couples work is no less grounded just because it is called coaching. What matters is what it builds on: approaches such as the Gottman Method, attachment research and findings from sex therapy are well studied and can be used in coaching just as well.',
+          ],
+        },
+        {
+          h: 'When psychotherapy is the better path',
+          p: [
+            'If one of you is living with depression, an anxiety disorder, an addiction or the effects of trauma, clinical treatment is needed first or alongside. Couples work can help in parallel but does not replace that treatment.',
+            'If there is violence in the relationship or one of you is afraid of the other, couples work is not the right first step. Safety comes first. In Cyprus you can reach the domestic violence hotline on 1440; in an emergency call 112.',
+          ],
+        },
+        {
+          h: 'How I work',
+          p: [
+            'I hold a Master of Science in Psychology with a focus on clinical psychology and psychotherapy. My work with couples and individuals is structured relationship coaching and counselling: I combine the Gottman Method with approaches from attachment research and sex therapy. I do not diagnose or treat mental illness. If I notice that psychotherapy would serve you or one of you better, I will say so openly.',
+            'Sessions are in English or German, online worldwide or in person in Paphos, Cyprus. A 50-minute couple session costs €180, an individual session €140, and the intro call is free.',
+          ],
+          link: { label: 'How much does couples therapy cost?', to: '/ratgeber/paartherapie-kosten' },
+        },
+      ],
+      faq: [
+        { q: 'Is a relationship coach the same as a therapist?', a: 'No. A therapist in the clinical sense treats mental illness and needs a licence. A relationship coach works with relationship patterns of people who are not ill.' },
+        { q: 'Is relationship coaching less effective than couples therapy?', a: 'Not in principle. What matters is the method, experience and whether the offer fits your concern. Mental illness, however, needs psychotherapy.' },
+        { q: 'Is there a relationship coach in Paphos?', a: 'Yes. Louisa Brandt offers relationship coaching and couples counselling in English and German, in person in Paphos and online worldwide.' },
+        { q: 'Does insurance pay for relationship coaching?', a: 'No. Coaching is not a medical treatment and is paid privately.' },
+      ],
+      cta: {
+        heading: 'Coaching for couples and individuals',
+        text: 'Sessions, packages and what to expect. Online or in Paphos, in English and German.',
+        to: '/coaching',
+        label: 'More about coaching',
+      },
+    },
+  },
 ]
 
 export const articleBySlug = (slug: string, lang: 'de' | 'en'): Article | undefined =>
