@@ -1,4 +1,7 @@
-import { Check } from 'lucide-react'
+import { ArrowRight, Check } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { BOOKING, hasUrl } from '../booking'
+import { useLang } from '../i18n/lang'
 import WordsPullUpMultiStyle, { type Segment } from '../components/WordsPullUpMultiStyle'
 import SectionLabel from '../components/SectionLabel'
 import Reveal from '../components/Reveal'
@@ -43,6 +46,7 @@ function OfferingBody({ offering, tone }: { offering: Offering; tone: 'dark' | '
 
 export default function Services() {
   const c = useContent()
+  const { l } = useLang()
   const header: Segment[] = [
     { text: c.services.head1, className: 'text-[#1D211E]' },
     { text: c.services.head2, className: 'text-[#1D211E]/65' },
@@ -129,7 +133,40 @@ export default function Services() {
           <p className="text-[#1D211E]/65 text-xs">{c.services.pricingNote}</p>
         </div>
 
-        <p className="mt-5 text-[#1D211E]/65 text-sm italic font-serif">{c.services.availability}</p>
+        {/* Rhythm (deliberately non-binding) + "Which fits us?" */}
+        <div className="mt-14 grid grid-cols-1 lg:grid-cols-[1fr_1.15fr] gap-8 lg:gap-12">
+          <div>
+            <h3 className="text-xl md:text-2xl font-normal text-[#1D211E]">{c.services.rhythm.heading}</h3>
+            <p className="mt-4 text-[#1D211E]/75 text-sm md:text-base leading-[1.7]">{c.services.rhythm.text}</p>
+          </div>
+          <div className="rounded-2xl border border-[#1D211E]/10 bg-[#ECEAE2] p-6 md:p-8">
+            <h3 className="text-xl md:text-2xl font-normal text-[#1D211E]">{c.services.fit.heading}</h3>
+            <ul className="mt-5 divide-y divide-[#1D211E]/10">
+              {c.services.fit.items.map((item) => {
+                const label = (
+                  <>
+                    {item.a}
+                    <ArrowRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden />
+                  </>
+                )
+                const cls = 'group mt-1.5 inline-flex items-center gap-2 text-sm md:text-base font-medium text-[#A74F2B] hover:text-[#7C3A1E]'
+                return (
+                  <li key={item.q} className="py-4 first:pt-0 last:pb-0">
+                    <p className="text-[#1D211E]/80 text-base md:text-lg leading-[1.5] font-serif italic">{item.q}</p>
+                    {item.to === 'courses' || !hasUrl(BOOKING.intro) ? (
+                      <Link to={l(item.to === 'courses' ? '/courses' : '/contact')} className={cls}>{label}</Link>
+                    ) : (
+                      <a href={BOOKING.intro} target="_blank" rel="noopener noreferrer" className={cls}>{label}</a>
+                    )}
+                  </li>
+                )
+              })}
+            </ul>
+            <p className="mt-5 text-[#1D211E]/65 text-xs leading-[1.6]">{c.services.fit.giftNote}</p>
+          </div>
+        </div>
+
+        <p className="mt-10 text-[#1D211E]/65 text-sm italic font-serif">{c.services.availability}</p>
       </div>
     </section>
   )

@@ -42,6 +42,7 @@ export default function LandingPage({ which }: { which: LandingKey }) {
       { '@type': 'Offer', name: c.prices[0].label, price: '0', priceCurrency: 'EUR' },
       { '@type': 'Offer', name: c.prices[1].label, price: '140', priceCurrency: 'EUR' },
       { '@type': 'Offer', name: c.prices[2].label, price: '180', priceCurrency: 'EUR' },
+      { '@type': 'Offer', name: c.prices[3].label, price: '820', priceCurrency: 'EUR' },
     ],
   })
   return (

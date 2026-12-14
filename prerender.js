@@ -51,7 +51,7 @@ const META = {
     },
     '/coaching': {
       title: 'Coaching mit Louisa Brandt — Paare & Einzelne',
-      desc: '1:1-Beziehungscoaching: Sitzungen, Pakete und was dich erwartet. Die Gottman-Methode verbunden mit Ansätzen aus der Sexualtherapie. Weltweit online oder persönlich in Paphos auf Zypern.',
+      desc: '1:1-Beziehungscoaching: Sitzungen, Preise, 5er-Karte und was dich erwartet. Die Gottman-Methode verbunden mit Ansätzen aus der Sexualtherapie. Weltweit online oder persönlich in Paphos auf Zypern.',
     },
     '/courses': {
       title: 'Themenkurse — Beziehungs-Psychoedukation | Brandt',
@@ -94,7 +94,7 @@ const META = {
     },
     '/coaching': {
       title: 'Coaching with Louisa Brandt — couples & individuals',
-      desc: 'One-to-one relationship coaching: sessions, packages, and what to expect. The Gottman Method integrated with approaches from sex therapy. Online worldwide, or in person in Paphos, Cyprus.',
+      desc: 'One-to-one relationship coaching: sessions, prices, the 5-session card and what to expect. The Gottman Method integrated with approaches from sex therapy. Online worldwide, or in person in Paphos, Cyprus.',
     },
     '/courses': {
       title: 'Themed Courses — relationship psychoeducation | Brandt',

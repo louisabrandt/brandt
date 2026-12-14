@@ -505,7 +505,7 @@ export const ARTICLES: Article[] = [
             { t: 'Kennenlernen: kostenlos', d: '30 Minuten online, unverbindlich. Wir klären, worum es euch geht und ob die Zusammenarbeit passt.' },
             { t: 'Paarsitzung: 180 €', d: '50 Minuten, online per Video auf Deutsch oder Englisch oder persönlich in Paphos auf Zypern.' },
             { t: 'Einzelsitzung: 140 €', d: '50 Minuten, zum Beispiel wenn dein Partner oder deine Partnerin noch nicht mitkommen möchte.' },
-            { t: 'Pakete: auf Anfrage', d: 'Für eine längere Begleitung biete ich Pakete an. Die Preise nenne ich im Kennenlernen.' },
+            { t: '5er-Karte: 640 € einzeln / 820 € als Paar', d: 'Fünf Sitzungen, flexibel in eurem Rhythmus einlösbar und 12 Monate gültig. Nicht genutzte Sitzungen werden erstattet.' },
           ],
           after: [
             'Die Preise sind Endpreise, es wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung nach § 19 UStG). Meine Arbeit ist strukturiertes Beziehungscoaching und Paarberatung: keine Diagnosen, keine Behandlung psychischer Erkrankungen, daher auch keine Abrechnung über die Krankenkasse.',
@@ -567,7 +567,7 @@ export const ARTICLES: Article[] = [
             { t: 'Intro call: free', d: '30 minutes online, no obligation. We clarify what brings you and whether working together is a good fit.' },
             { t: 'Couple session: €180', d: '50 minutes, online by video in English or German, or in person in Paphos, Cyprus.' },
             { t: 'Individual session: €140', d: '50 minutes, for example if your partner is not ready to join yet.' },
-            { t: 'Packages: on request', d: 'For longer support I offer packages. I share the prices in the intro call.' },
+            { t: '5-session card: €640 individual / €820 couple', d: 'Five sessions to use at your own rhythm, valid for 12 months. Unused sessions are refunded.' },
           ],
           after: [
             'Prices are final; no VAT is charged (small-business scheme). My work is structured relationship coaching and counselling: no diagnoses, no treatment of mental illness, and therefore no billing through health insurance.',
@@ -769,7 +769,7 @@ export const ARTICLES: Article[] = [
       ],
       cta: {
         heading: 'Coaching für Paare und Einzelne',
-        text: 'Sitzungen, Pakete und was dich erwartet. Online oder in Paphos, auf Deutsch und Englisch.',
+        text: 'Sitzungen, Preise und was dich erwartet. Online oder in Paphos, auf Deutsch und Englisch.',
         to: '/coaching',
         label: 'Mehr über das Coaching',
       },
@@ -821,7 +821,7 @@ export const ARTICLES: Article[] = [
       ],
       cta: {
         heading: 'Coaching for couples and individuals',
-        text: 'Sessions, packages and what to expect. Online or in Paphos, in English and German.',
+        text: 'Sessions, prices and what to expect. Online or in Paphos, in English and German.',
         to: '/coaching',
         label: 'More about coaching',
       },
@@ -1393,7 +1393,7 @@ export const ARTICLES: Article[] = [
             'Den ersten Termin zu vereinbaren ist für viele Paare der schwerste Schritt. Wenn ihr ihn geht, habt ihr schon etwas Wichtiges getan: Ihr nehmt eure Beziehung ernst.',
             'Ich begleite Paare und Einzelne auf Deutsch und Englisch, online per Video, auch abends nach Absprache, und persönlich in Paphos auf Zypern. Ich arbeite mit der Gottman-Methode und Ansätzen aus der Sexualtherapie; meine Arbeit ist strukturiertes Beziehungscoaching, ohne Diagnosen und ohne Behandlung psychischer Erkrankungen. Bei Gewalt, Suizidgedanken oder einer akuten Krise braucht es zuerst andere Hilfe, im Notfall den Notruf 112. Das Kennenlernen ist kostenlos.',
           ],
-          link: { label: 'Ablauf und Pakete ansehen', to: '/coaching' },
+          link: { label: 'Ablauf und Preise ansehen', to: '/coaching' },
         },
       ],
       faq: [
@@ -1478,7 +1478,7 @@ export const ARTICLES: Article[] = [
             'Booking the first appointment is the hardest step for many couples. Once you take it, you have already done something important: you are taking your relationship seriously.',
             'I work with couples and individuals in English and German, online by video, evenings by arrangement, and in person in Paphos, Cyprus. I use the Gottman Method and approaches from sex therapy; my work is structured relationship coaching, without diagnoses and without treatment of mental illness. With violence, suicidal thoughts or an acute crisis, other help comes first; in an emergency, call your local emergency number (112 in Cyprus and the EU). The intro call is free.',
           ],
-          link: { label: 'See process and packages', to: '/coaching' },
+          link: { label: 'See process and prices', to: '/coaching' },
         },
       ],
       faq: [
