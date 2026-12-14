@@ -22,6 +22,10 @@ Property: https://louisabrandt.com/ (URL-Präfix)
 - [x] https://louisabrandt.com/en/guide/couples-therapy-or-break-up/
 
 ## Offen (in dieser Reihenfolge)
+- [ ] https://louisabrandt.com/
+- [ ] https://louisabrandt.com/about/
+- [ ] https://louisabrandt.com/en/
+- [ ] https://louisabrandt.com/en/about/
 - [ ] https://louisabrandt.com/en/guide/four-horsemen-relationship/
 - [ ] https://louisabrandt.com/en/guide/same-argument-over-and-over/
 - [ ] https://louisabrandt.com/en/guide/rebuilding-trust-after-betrayal/
