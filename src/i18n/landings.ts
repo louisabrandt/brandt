@@ -57,7 +57,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
   /* ------------------------------------------------------------------ Paphos / Cyprus, in person */
   zypern: {
     de: {
-      eyebrow: 'Paphos · Peyia · Coral Bay · Polis · Limassol · online',
+      eyebrow: 'Paphos · Peyia · Coral Bay · Polis · online in ganz Zypern',
       heading: 'Paartherapie in Paphos.',
       headingItalic: 'Auf Deutsch und Englisch.',
       sub: 'Für Paare und Einzelne, die auf Zypern leben und ihre Beziehung verstehen und stärken möchten. Persönlich in Paphos, für die ganze Region von Polis bis Kouklia, oder online überall auf der Insel. In deiner Sprache, mit fundierten Methoden aus der Paarforschung.',

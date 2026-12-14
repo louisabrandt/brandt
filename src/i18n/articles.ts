@@ -50,6 +50,24 @@ export const GUIDE_INDEX = {
     metaDesc: 'Wann ist Paartherapie sinnvoll? Kann man sie allein machen? Fundierte, verständliche Antworten von Louisa Brandt, M.Sc. Psychologie. Paartherapie online auf Deutsch und in Paphos.',
     read: 'Lesen',
     minutes: 'Min. Lesezeit',
+    intro: [
+      'Hier beantworte ich die Fragen, die mir Paare im Erstgespräch am häufigsten stellen: ob Paartherapie bei euch sinnvoll ist, was in der ersten Sitzung passiert, was sie kostet und ob sie online genauso wirkt. Dazu Artikel zu den Themen, die in fast jeder Beziehung irgendwann auftauchen, vom immer gleichen Streit bis zum Vertrauensbruch.',
+      'Die Antworten beruhen auf der Paarforschung, vor allem auf der Gottman-Methode, und auf meiner Arbeit mit Paaren. Jeder Artikel beantwortet seine Frage gleich am Anfang, damit ihr schnell wisst, woran ihr seid.',
+    ],
+    groups: [
+      { title: 'Ist Paartherapie das Richtige für uns?', text: 'Für Paare, die noch überlegen, ob und wann sich Unterstützung lohnt.', slugs: ['wann-ist-paartherapie-sinnvoll', 'wann-ist-es-fuer-paartherapie-zu-spaet', 'paartherapie-oder-trennung', 'paartherapie-allein', 'beziehungscoaching-oder-paartherapie'] },
+      { title: 'Streit und Vertrauen', text: 'Wenn sich Konflikte wiederholen oder etwas zwischen euch zerbrochen ist.', slugs: ['immer-derselbe-streit', 'vier-apokalyptische-reiter-beziehung', 'vertrauen-wieder-aufbauen'] },
+      { title: 'Ablauf, Kosten und online', text: 'Was euch praktisch erwartet, bevor ihr den ersten Termin bucht.', slugs: ['erste-sitzung-paartherapie', 'paartherapie-kosten', 'paartherapie-online-wirkt-das'] },
+      { title: 'Besondere Situationen', text: 'Leben im Ausland und neue Wege, über Beziehung zu sprechen.', slugs: ['paartherapie-auswandern-binationale-paare', 'beziehungsprobleme-mit-chatgpt-besprechen'] },
+    ],
+    moreHeading: 'Wenn ihr Begleitung möchtet',
+    moreText: 'Ich begleite Paare auf Deutsch und Englisch, online weltweit und persönlich in Paphos auf Zypern. Das kostenlose Erstgespräch dauert 30 Minuten.',
+    more: [
+      { label: 'Paartherapie online auf Deutsch', to: '/paartherapie-online' },
+      { label: 'Paartherapie in Paphos, Zypern', to: '/paartherapie-zypern' },
+      { label: 'Paartherapie nach der Gottman-Methode', to: '/paartherapie-gottman-methode' },
+      { label: 'Paarberatung bei Lust und Sexualität', to: '/paartherapie-lust-sexualitaet' },
+    ],
   },
   en: {
     eyebrow: 'Guide',
@@ -59,6 +77,24 @@ export const GUIDE_INDEX = {
     metaDesc: 'When is couples therapy worth it? Can you do it alone? Clear, well-founded answers from Louisa Brandt, M.Sc. Psychology. Online couples therapy in English and German, and in person in Paphos.',
     read: 'Read',
     minutes: 'min read',
+    intro: [
+      'Here I answer the questions couples ask me most often in the first call: whether couples therapy makes sense for you, what happens in the first session, what it costs and whether it works as well online. Alongside them are articles on the topics that come up in almost every relationship sooner or later, from the same argument on repeat to broken trust.',
+      'The answers draw on relationship research, above all the Gottman Method, and on my work with couples. Every article answers its question right at the start, so you quickly know where you stand.',
+    ],
+    groups: [
+      { title: 'Is couples therapy right for us?', text: 'For couples still weighing whether and when support is worth it.', slugs: ['wann-ist-paartherapie-sinnvoll', 'wann-ist-es-fuer-paartherapie-zu-spaet', 'paartherapie-oder-trennung', 'paartherapie-allein', 'beziehungscoaching-oder-paartherapie'] },
+      { title: 'Conflict and trust', text: 'When arguments keep repeating or something between you has broken.', slugs: ['immer-derselbe-streit', 'vier-apokalyptische-reiter-beziehung', 'vertrauen-wieder-aufbauen'] },
+      { title: 'Process, cost and online sessions', text: 'What to expect in practice before you book a first appointment.', slugs: ['erste-sitzung-paartherapie', 'paartherapie-kosten', 'paartherapie-online-wirkt-das'] },
+      { title: 'Special situations', text: 'Living abroad and new ways of talking about your relationship.', slugs: ['paartherapie-auswandern-binationale-paare', 'beziehungsprobleme-mit-chatgpt-besprechen'] },
+    ],
+    moreHeading: 'If you would like support',
+    moreText: 'I work with couples in English and German, online worldwide and in person in Paphos, Cyprus. The free intro call takes 30 minutes.',
+    more: [
+      { label: 'Online couples therapy', to: '/paartherapie-online' },
+      { label: 'Couples therapy in Paphos, Cyprus', to: '/paartherapie-zypern' },
+      { label: 'Gottman Method couples therapy', to: '/paartherapie-gottman-methode' },
+      { label: 'Couples counselling for desire and sex', to: '/paartherapie-lust-sexualitaet' },
+    ],
   },
 }
 
@@ -1117,7 +1153,7 @@ export const ARTICLES: Article[] = [
     enSlug: 'couples-therapy-or-break-up',
     published: '2026-12-13',
     updated: '2026-12-13',
-    image: '/illustrations/forwhom-distance.webp',
+    image: '/illustrations/boundaries-without-walls.webp',
     de: {
       title: 'Paartherapie oder Trennung? Wie ihr ehrlich entscheidet',
       metaTitle: 'Paartherapie oder Trennung? Ehrlich entscheiden | Brandt',
@@ -1287,7 +1323,7 @@ export const ARTICLES: Article[] = [
     enSlug: 'first-couples-therapy-session',
     published: '2026-12-13',
     updated: '2026-12-13',
-    image: '/illustrations/how-02-patterns.webp',
+    image: '/illustrations/where-it-began.webp',
     de: {
       title: 'Was passiert in der ersten Sitzung Paartherapie? Ablauf, Fragen, Vorbereitung',
       metaTitle: 'Erste Sitzung Paartherapie: Ablauf & Vorbereitung | Brandt',
