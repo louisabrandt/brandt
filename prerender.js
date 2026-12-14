@@ -47,11 +47,11 @@ const META = {
     },
     '/about': {
       title: 'Louisa Brandt: Beziehungscoach & Paarberaterin in Paphos und online',
-      desc: 'Louisa Brandt, M.Sc. Psychologie: wer ich bin und wie ich mit Paaren und Einzelnen arbeite. Bindung, Emotionsregulation, Gottman-Methode und Sexualtherapie, ohne Fachjargon. Weltweit online, persönlich in Paphos auf Zypern.',
+      desc: 'Louisa Brandt, M.Sc. Psychologie: wer ich bin und wie ich mit Paaren und Einzelnen arbeite. Bindung, Emotionsregulation, Gottman-Methode und Ansätze aus der Sexualtherapie, ohne Fachjargon. Weltweit online, persönlich in Paphos auf Zypern.',
     },
     '/coaching': {
       title: 'Coaching mit Louisa Brandt — Paare & Einzelne',
-      desc: '1:1-Beziehungscoaching: Sitzungen, Pakete und was dich erwartet. Die Gottman-Methode verbunden mit Sexualtherapie. Weltweit online oder persönlich in Paphos auf Zypern.',
+      desc: '1:1-Beziehungscoaching: Sitzungen, Pakete und was dich erwartet. Die Gottman-Methode verbunden mit Ansätzen aus der Sexualtherapie. Weltweit online oder persönlich in Paphos auf Zypern.',
     },
     '/courses': {
       title: 'Themenkurse — Beziehungs-Psychoedukation | Brandt',
@@ -67,7 +67,7 @@ const META = {
     },
     '/paartherapie-online': {
       title: 'Paartherapie online auf Deutsch | per Video, weltweit | Brandt',
-      desc: 'Paartherapie online auf Deutsch: Paarberatung per Video für Paare und Einzelne in Deutschland, Österreich, der Schweiz und weltweit. Gottman-Methode und Sexualtherapie, ohne Wartezeit. Kostenloses Kennenlernen.',
+      desc: 'Paartherapie online auf Deutsch: Paarberatung per Video für Paare und Einzelne in Deutschland, Österreich, der Schweiz und weltweit. Gottman-Methode und Ansätze aus der Sexualtherapie, ohne Wartezeit. Kostenloses Kennenlernen.',
     },
     '/paartherapie-gottman-methode': {
       title: 'Paartherapie nach der Gottman-Methode | online auf Deutsch & Paphos | Brandt',
@@ -90,11 +90,11 @@ const META = {
     },
     '/about': {
       title: 'Louisa Brandt: relationship coach & couples counsellor in Paphos and online',
-      desc: 'Louisa Brandt, M.Sc. Psychology: who I am and how I work with couples and individuals. Attachment, emotional regulation, the Gottman Method and sex therapy, without the jargon. Online worldwide, and in person in Paphos, Cyprus.',
+      desc: 'Louisa Brandt, M.Sc. Psychology: who I am and how I work with couples and individuals. Attachment, emotional regulation, the Gottman Method and approaches from sex therapy, without the jargon. Online worldwide, and in person in Paphos, Cyprus.',
     },
     '/coaching': {
       title: 'Coaching with Louisa Brandt — couples & individuals',
-      desc: 'One-to-one relationship coaching: sessions, packages, and what to expect. The Gottman Method integrated with sex therapy. Online worldwide, or in person in Paphos, Cyprus.',
+      desc: 'One-to-one relationship coaching: sessions, packages, and what to expect. The Gottman Method integrated with approaches from sex therapy. Online worldwide, or in person in Paphos, Cyprus.',
     },
     '/courses': {
       title: 'Themed Courses — relationship psychoeducation | Brandt',
@@ -110,7 +110,7 @@ const META = {
     },
     '/paartherapie-online': {
       title: 'Online Couples Therapy in English & German | by video, worldwide | Brandt',
-      desc: 'Online couples therapy and counselling by video, in English and German, for couples and individuals worldwide, especially expats and binational couples. Gottman Method and sex therapy. Free intro call.',
+      desc: 'Online couples therapy and counselling by video, in English and German, for couples and individuals worldwide, especially expats and binational couples. Gottman Method and approaches from sex therapy. Free intro call.',
     },
     '/paartherapie-gottman-methode': {
       title: 'Gottman Method Couples Therapy | Online in English & German, Paphos | Brandt',

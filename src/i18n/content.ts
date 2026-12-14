@@ -27,7 +27,7 @@ export const en = {
     'Gottman Method',
     'Attachment theory',
     'Emotional regulation',
-    'Sex therapy',
+    'Sex therapy approaches',
     'Sensate Focus',
     'Relational systems',
     'M.Sc. Psychology',
@@ -57,7 +57,7 @@ export const en = {
   approachTeaser: {
     eyebrow: 'How I work',
     heading: 'Underneath the same argument, there is usually a pattern.',
-    para: "I don't treat a relationship as a problem to be fixed. We look at how each of you responds when it matters most, and build the capacity to stay present in closeness, in conflict, and in the responsibility that comes with both. As a clinically trained psychologist, I recognise destructive dynamics early, where they begin, and we interrupt them before they set in, which often spares a couple, and any children, a great deal of pain. Grounded in attachment, emotional regulation, the Gottman Method and sex therapy, without the jargon.",
+    para: "I don't treat a relationship as a problem to be fixed. We look at how each of you responds when it matters most, and build the capacity to stay present in closeness, in conflict, and in the responsibility that comes with both. With my clinical training in psychology, I recognise destructive dynamics early, where they begin, and we interrupt them before they set in, which often spares a couple, and any children, a great deal of pain. Grounded in attachment, emotional regulation, the Gottman Method and approaches from sex therapy, without the jargon.",
     cta: 'More about my approach',
   },
   testimonials: {
@@ -383,7 +383,7 @@ export const en = {
     submit: 'Book a first conversation',
     sending: 'Sending…',
     trust: 'The intro call is free, 30 min, online. No obligation, and confidential from the very first message.',
-    successTitle: "Thank you — I've received your message.",
+    successTitle: "Thank you, I've received your message.",
     successText: "I'll get back to you personally. Everything is confidential from the first contact.",
     errName: 'Please add your name and a short message.',
     errEmail: 'Please enter a valid email address.',
@@ -548,7 +548,7 @@ export const de: Content = {
     'Gottman-Methode',
     'Bindungstheorie',
     'Affektregulation',
-    'Sexualtherapie',
+    'Sexualtherapeutische Ansätze',
     'Sensate Focus',
     'Systemische Paararbeit',
     'M.Sc. Psychologie',
@@ -578,7 +578,7 @@ export const de: Content = {
   approachTeaser: {
     eyebrow: 'Wie ich arbeite',
     heading: 'Unter demselben Streit liegt meist ein Muster.',
-    para: 'Ich betrachte eine Beziehung nicht als Problem, das sich reparieren lässt. Wir schauen gemeinsam, wie ihr beide reagiert, wenn es darauf ankommt, und stärken die Fähigkeit, in Nähe, im Konflikt und in der Verantwortung präsent zu bleiben. Als klinisch ausgebildete Psychologin erkenne ich destruktive Dynamiken früh, dort wo sie beginnen, und wir stoppen sie, bevor sie sich festfahren, das erspart einem Paar und den beteiligten Kindern oft viel Leid. Fundiert in Bindungsforschung, Affektregulation, der Gottman-Methode und Sexualtherapie, in klarer Sprache statt Fachjargon.',
+    para: 'Ich betrachte eine Beziehung nicht als Problem, das sich reparieren lässt. Wir schauen gemeinsam, wie ihr beide reagiert, wenn es darauf ankommt, und stärken die Fähigkeit, in Nähe, im Konflikt und in der Verantwortung präsent zu bleiben. Mit meiner klinisch-psychologischen Ausbildung erkenne ich destruktive Dynamiken früh, dort wo sie beginnen, und wir stoppen sie, bevor sie sich festfahren, das erspart einem Paar und den beteiligten Kindern oft viel Leid. Fundiert in Bindungsforschung, Affektregulation, der Gottman-Methode und Ansätzen aus der Sexualtherapie, in klarer Sprache statt Fachjargon.',
     cta: 'Mehr über meinen Ansatz',
   },
   testimonials: {
@@ -904,7 +904,7 @@ export const de: Content = {
     submit: 'Erstgespräch buchen',
     sending: 'Wird gesendet…',
     trust: 'Das Kennenlernen ist kostenlos, 30 Min., online. Unverbindlich, und vertraulich ab der allerersten Nachricht.',
-    successTitle: 'Danke — deine Nachricht ist angekommen.',
+    successTitle: 'Danke, deine Nachricht ist angekommen.',
     successText: 'Ich melde mich persönlich bei dir. Alles ist vertraulich, ab dem ersten Kontakt.',
     errName: 'Bitte gib deinen Namen und eine kurze Nachricht an.',
     errEmail: 'Bitte gib eine gültige E-Mail-Adresse ein.',

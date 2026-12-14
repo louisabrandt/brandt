@@ -104,7 +104,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
         name: 'Paartherapie in Paphos, Zypern (Deutsch und Englisch)',
         serviceType: 'Paartherapie und Paarberatung',
         areaServed: ['Paphos', 'Peyia', 'Coral Bay', 'Polis', 'Kouklia', 'Limassol', 'Larnaka', 'Nikosia', 'Zypern'],
-        description: 'Paartherapie, Paarberatung und Beziehungscoaching auf Deutsch und Englisch, persönlich in Paphos und online auf ganz Zypern. Gottman-Methode und Sexualtherapie.',
+        description: 'Paartherapie, Paarberatung und Beziehungscoaching auf Deutsch und Englisch, persönlich in Paphos und online auf ganz Zypern. Gottman-Methode und Ansätze aus der Sexualtherapie.',
       },
     },
     en: {
@@ -215,7 +215,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
         name: 'Paartherapie online auf Deutsch',
         serviceType: 'Online-Paartherapie und Paarberatung',
         areaServed: ['Deutschland', 'Österreich', 'Schweiz', 'weltweit (online)'],
-        description: 'Paartherapie, Paarberatung und Beziehungscoaching online per Video, auf Deutsch und Englisch, für Paare und Einzelne weltweit. Gottman-Methode und Sexualtherapie.',
+        description: 'Paartherapie, Paarberatung und Beziehungscoaching online per Video, auf Deutsch und Englisch, für Paare und Einzelne weltweit. Gottman-Methode und Ansätze aus der Sexualtherapie.',
       },
     },
     en: {
@@ -267,7 +267,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
         name: 'Online couples therapy in English and German',
         serviceType: 'Online couples counselling',
         areaServed: ['Worldwide (online)'],
-        description: 'Couples therapy, counselling and relationship coaching online by video, in English and German, for couples and individuals worldwide. Gottman Method and sex therapy.',
+        description: 'Couples therapy, counselling and relationship coaching online by video, in English and German, for couples and individuals worldwide. Gottman Method and approaches from sex therapy.',
       },
     },
   },
