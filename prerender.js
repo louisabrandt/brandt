@@ -42,12 +42,12 @@ const canonicalFor = (base, lang) => {
 const META = {
   de: {
     '/': {
-      title: 'Brandt — Paartherapie & Beziehungscoaching | Zypern & online',
+      title: 'Louisa Brandt | Paartherapie & Beziehungscoaching, online & in Paphos',
       desc: 'Paartherapie und Beziehungscoaching mit Louisa Brandt, M.Sc., auf Deutsch und Englisch. Weltweit online und persönlich in Paphos (Zypern), besonders für deutsch- und englischsprachige Paare und Expats auf Zypern.',
     },
     '/about': {
-      title: 'Über Louisa Brandt — M.Sc. Psychologie, Beziehungscoach',
-      desc: 'Wie ich mit Paaren und Einzelnen arbeite: Bindung, Emotionsregulation, Gottman-Methode und Sexualtherapie, ohne Fachjargon. Weltweit online, persönlich in Paphos auf Zypern.',
+      title: 'Louisa Brandt: Beziehungscoach & Paarberaterin in Paphos und online',
+      desc: 'Louisa Brandt, M.Sc. Psychologie: wer ich bin und wie ich mit Paaren und Einzelnen arbeite. Bindung, Emotionsregulation, Gottman-Methode und Sexualtherapie, ohne Fachjargon. Weltweit online, persönlich in Paphos auf Zypern.',
     },
     '/coaching': {
       title: 'Coaching mit Louisa Brandt — Paare & Einzelne',
@@ -85,12 +85,12 @@ const META = {
   },
   en: {
     '/': {
-      title: 'Brandt — Couples Therapy & Relationship Coaching | Cyprus & Online',
+      title: 'Louisa Brandt | Couples Therapy & Relationship Coaching, Cyprus & Online',
       desc: 'Couples therapy and relationship coaching with Louisa Brandt, M.Sc., in English and German. Online worldwide and in person in Paphos, Cyprus, especially for English- and German-speaking couples and expats in Cyprus.',
     },
     '/about': {
-      title: 'About Louisa Brandt — M.Sc. Psychology, relationship coach',
-      desc: 'How I work with couples and individuals: attachment, emotional regulation, the Gottman Method and sex therapy, without the jargon. Online worldwide, and in person in Paphos, Cyprus.',
+      title: 'Louisa Brandt: relationship coach & couples counsellor in Paphos and online',
+      desc: 'Louisa Brandt, M.Sc. Psychology: who I am and how I work with couples and individuals. Attachment, emotional regulation, the Gottman Method and sex therapy, without the jargon. Online worldwide, and in person in Paphos, Cyprus.',
     },
     '/coaching': {
       title: 'Coaching with Louisa Brandt — couples & individuals',
@@ -162,6 +162,18 @@ const withoutHomeFaq = (html, base) => {
   })
 }
 
+/** The about page is Louisa's profile page: mark it up as a ProfilePage about the Person. */
+const withProfilePage = (html, base, lang) => {
+  if (base !== '/about') return html
+  return html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/, (whole, json) => {
+    const data = JSON.parse(json)
+    if (!Array.isArray(data['@graph'])) return whole
+    const url = canonicalFor('/about', lang)
+    data['@graph'].push({ '@type': 'ProfilePage', '@id': `${url}#profile`, url, inLanguage: lang, isPartOf: { '@id': `${BASE}/#website` }, mainEntity: { '@id': `${BASE}/#louisa` } })
+    return `<script type="application/ld+json">${JSON.stringify(data)}</script>`
+  })
+}
+
 const writePage = (routePath, html) => {
   if (routePath === '/') {
     writeFileSync(indexPath, html)
@@ -182,7 +194,7 @@ for (const lang of LANGS) {
   for (const base of PAGE_BASES) {
     const routePath = localize(base, lang)
     const meta = META[lang][base]
-    let html = inject(withHead(withoutHomeFaq(template, base), { base, lang, title: meta.title, desc: meta.desc }), render(routePath))
+    let html = inject(withHead(withProfilePage(withoutHomeFaq(template, base), base, lang), { base, lang, title: meta.title, desc: meta.desc }), render(routePath))
     // Only the home page shows the hero: preload its poster so it carries the LCP.
     if (base === '/') {
       html = html.replace(

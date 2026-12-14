@@ -7,20 +7,23 @@ Property: https://louisabrandt.com/ (URL-Präfix)
 ## Erledigt am 13.12.2026
 - [x] https://louisabrandt.com/paartherapie-lust-sexualitaet/
 
+## Erledigt am 14.12.2026 (12 Anträge, dann Kontingent überschritten)
+- [x] https://louisabrandt.com/ratgeber/paartherapie-online-wirkt-das/
+- [x] https://louisabrandt.com/ratgeber/wann-ist-es-fuer-paartherapie-zu-spaet/
+- [x] https://louisabrandt.com/ratgeber/paartherapie-oder-trennung/
+- [x] https://louisabrandt.com/ratgeber/vier-apokalyptische-reiter-beziehung/
+- [x] https://louisabrandt.com/ratgeber/immer-derselbe-streit/
+- [x] https://louisabrandt.com/ratgeber/vertrauen-wieder-aufbauen/
+- [x] https://louisabrandt.com/ratgeber/erste-sitzung-paartherapie/
+- [x] https://louisabrandt.com/en/couples-therapy-paphos/
+- [x] https://louisabrandt.com/en/couples-counselling-desire-sex/
+- [x] https://louisabrandt.com/en/guide/does-online-couples-therapy-work/
+- [x] https://louisabrandt.com/en/guide/is-it-too-late-for-couples-therapy/
+- [x] https://louisabrandt.com/en/guide/couples-therapy-or-break-up/
+
 ## Offen (in dieser Reihenfolge)
-- [ ] https://louisabrandt.com/ratgeber/paartherapie-online-wirkt-das/
-- [ ] https://louisabrandt.com/ratgeber/wann-ist-es-fuer-paartherapie-zu-spaet/
-- [ ] https://louisabrandt.com/ratgeber/paartherapie-oder-trennung/
-- [ ] https://louisabrandt.com/ratgeber/vier-apokalyptische-reiter-beziehung/
-- [ ] https://louisabrandt.com/ratgeber/immer-derselbe-streit/
-- [ ] https://louisabrandt.com/ratgeber/vertrauen-wieder-aufbauen/
-- [ ] https://louisabrandt.com/ratgeber/erste-sitzung-paartherapie/
-- [ ] https://louisabrandt.com/en/couples-therapy-paphos/
-- [ ] https://louisabrandt.com/en/couples-counselling-desire-sex/
-- [ ] https://louisabrandt.com/en/guide/does-online-couples-therapy-work/
-- [ ] https://louisabrandt.com/en/guide/is-it-too-late-for-couples-therapy/
-- [ ] https://louisabrandt.com/en/guide/couples-therapy-or-break-up/
 - [ ] https://louisabrandt.com/en/guide/four-horsemen-relationship/
 - [ ] https://louisabrandt.com/en/guide/same-argument-over-and-over/
 - [ ] https://louisabrandt.com/en/guide/rebuilding-trust-after-betrayal/
 - [ ] https://louisabrandt.com/en/guide/first-couples-therapy-session/
+- [ ] https://louisabrandt.com/ratgeber/
