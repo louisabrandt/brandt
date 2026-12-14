@@ -167,7 +167,7 @@ Link in den Beitrag selbst setzen. Optional als erster Kommentar, das bringt ehe
 Beiträge zeigen Aktivität und landen in der KI-Übersicht. Schaltfläche: „Mehr erfahren“ mit Link.
 
 1. **(EN)** Moving to Cyprus is a fresh start, and a stress test for many couples. What helps when one of you has arrived and the other has not → expats article
-2. **(DE)** Paartherapie auf Deutsch in Paphos: persönlich oder online, auch abends. Kostenloses Kennenlernen, 30 Minuten → /paartherapie-zypern/
+2. ✅ *veröffentlicht 14.12.2026 (als Abendtermin-Beitrag, Button „Weitere Informationen“ → /paartherapie-zypern/)* **(DE)** Paartherapie auf Deutsch in Paphos: persönlich oder online, auch abends. Kostenloses Kennenlernen, 30 Minuten → /paartherapie-zypern/
 3. **(EN)** The same argument, again? Why couples get stuck and what actually helps → Streit-Artikel EN
 4. **(EN)** Retired in Paphos and suddenly together all day? A new chapter that deserves attention. Free intro call → /en/couples-therapy-paphos/
 5. **(DE)** Was kostet Paartherapie? Ehrliche Zahlen und meine Preise → Kosten-Artikel
