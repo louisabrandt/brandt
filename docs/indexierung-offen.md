@@ -31,3 +31,6 @@ Property: https://louisabrandt.com/ (URL-Präfix)
 - [ ] https://louisabrandt.com/en/guide/rebuilding-trust-after-betrayal/
 - [ ] https://louisabrandt.com/en/guide/first-couples-therapy-session/
 - [ ] https://louisabrandt.com/ratgeber/
+- [ ] https://louisabrandt.com/en/contact/  (Google zeigt noch alten Snippet „Paphos and Vienna“)
+- [ ] https://louisabrandt.com/contact/
+- [ ] https://louisabrandt.com/en/guide/
