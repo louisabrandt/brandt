@@ -26,13 +26,13 @@ Kein Rabatt. Das Angebot gibt es schon: kostenloses Kennenlernen, Themenkurs als
   - Muster: `docs/gutschein/ausgabe/Gutschein-MUSTER-001.pdf`
   - Aufruf: `docs/gutschein/gutschein-pdf.sh kurs "Anna und Tom" "Lena" "Widmung" BR-2027-001` (art: `kurs` oder `sitzung`)
 
-## Deine Entscheidungen (bevor etwas live geht)
+## Entscheidungen (Louisa, 15.12.2026)
 
-1. **„Im Januar nehme ich X neue Paare auf“**: Soll das in die Texte? Nur mit einer echten Zahl. Ohne Zahl lasse ich den Satz weg (in den Texten unten steht er in eckigen Klammern).
-2. **Gutschein 3 Jahre gültig.** Empfehlung, weil kürzere Fristen in AGB gegenüber Verbraucher*innen in Deutschland oft unwirksam sind. Einverstanden?
-3. **Gutscheinwert auf andere Angebote anrechenbar** (z. B. Sitzung statt Kurs, oder auf die 5er-Karte). Steht so in der FAQ. Einverstanden?
-4. **Versand innerhalb eines Werktags** als PDF per E-Mail, von dir selbst verschickt. Schaffst du das, auch am Wochenende vor dem 14.2.?
-5. **Nur Paar-Gutscheine** (Themenkurs 220 €, Sitzung 180 €) oder zusätzlich Einzel-Gutscheine (150 € / 140 €)? Empfehlung: nur Paar, das passt zum Valentinstag.
+1. Gutschein **3 Jahre gültig**: ja
+2. Gutscheinwert **auf andere Angebote anrechenbar**: ja
+3. **Versand innerhalb eines Werktags** als PDF, von Louisa selbst: ja
+4. **Nur Paar-Gutscheine** (Themenkurs 220 €, Sitzung 180 €), keine Einzel-Gutscheine: ja
+5. **Keine Zahl** („Im Januar nehme ich X neue Paare auf“): weggelassen
 
 ## Checkliste zum Start
 
@@ -68,10 +68,10 @@ Wie bei den 5er-Karten-Links (`docs/zahlungslinks.md`), dazu:
 
 Am besten einzeln an Menschen schicken, die dich kennen, nicht als Massennachricht.
 
-> Hallo [Name], ein gutes neues Jahr dir! Ich wollte dir kurz erzählen, dass ich [ab Januar wieder Plätze frei habe / im Januar neue Paare aufnehme]. Ich begleite Paare und Einzelne auf Deutsch und Englisch, online und in Paphos, auch abends. Falls du jemanden kennst, für den das gerade passt, nach den Feiertagen ist das ja oft Thema, freue ich mich, wenn du meinen Namen weitergibst: louisabrandt.com. Das Kennenlernen ist kostenlos. Liebe Grüße, Louisa
+> Hallo [Name], ein gutes neues Jahr dir! Ich wollte dir kurz erzählen, dass ich gerade neue Paare und Einzelne aufnehme. Ich begleite Paare und Einzelne auf Deutsch und Englisch, online und in Paphos, auch abends. Falls du jemanden kennst, für den das gerade passt, nach den Feiertagen ist das ja oft Thema, freue ich mich, wenn du meinen Namen weitergibst: louisabrandt.com. Das Kennenlernen ist kostenlos. Liebe Grüße, Louisa
 
 **EN:**
-> Hi [name], happy new year! Just a quick note: [I have space for new clients again from January]. I work with couples and individuals in English and German, online and in Paphos, evenings too. If you know someone this might help, especially after the holidays, I'd be grateful if you passed on my name: louisabrandt.com. The intro call is free. Love, Louisa
+> Hi [name], happy new year! Just a quick note: I'm taking on new couples and individuals. I work with couples and individuals in English and German, online and in Paphos, evenings too. If you know someone this might help, especially after the holidays, I'd be grateful if you passed on my name: louisabrandt.com. The intro call is free. Love, Louisa
 
 ## B. WhatsApp-Status / Instagram-Story (3 Bilder oder Textkarten)
 
@@ -101,14 +101,12 @@ Am besten einzeln an Menschen schicken, die dich kennen, nicht als Massennachric
 
 ## D. LinkedIn (DE)
 
-> Im Januar melden sich mehr Paare als in jedem anderen Monat. Das wundert mich nicht.
+> Nach den Feiertagen sind viele Paare erschöpft. Das wundert mich nicht.
 >
 > Die Feiertage bündeln alles, was im Alltag leise mitläuft: Erwartungen, die keiner ausgesprochen hat, Loyalität zwischen zwei Familien, kein Rückzugsort, Geld, Müdigkeit. Danach gehen viele Paare einfach zur Tagesordnung über, und der Streit bleibt.
 >
 > Was hilft, ist kein großer Vorsatz, sondern ein ruhiges Nachgespräch und ein, zwei kleine Rituale, die man wirklich durchhält. Ich habe beides aufgeschrieben:
 > https://louisabrandt.com/ratgeber/streit-nach-den-feiertagen/
-
-*Hinweis: Den ersten Satz nur verwenden, wenn er für dich stimmt. Sonst: „Nach den Feiertagen sind viele Paare erschöpft. Das wundert mich nicht.“*
 
 ## E. Google-Unternehmensprofil (2 Beiträge, je eine Woche Abstand)
 
