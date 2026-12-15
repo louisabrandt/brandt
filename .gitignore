@@ -8,3 +8,7 @@ dist-server
 # Legal drafts (not for publishing)
 legal-ENTWURF-*.md
 docs/fotos-google/
+
+# Echte Gutscheine (mit Namen) nicht ins Repo
+docs/gutschein/ausgabe/*
+!docs/gutschein/ausgabe/Gutschein-MUSTER-001.pdf
