@@ -16,6 +16,14 @@ import { ARTICLE_UI, GUIDE_INDEX, articleBySlug } from '../i18n/articles'
 const PAD = 'px-4 sm:px-6 md:px-10 lg:px-14'
 const SITE = 'https://louisabrandt.com'
 
+/** Stable anchor id for a section heading (used by the table of contents). */
+const anchor = (h: string) =>
+  h
+    .toLowerCase()
+    .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+
 const fmtDate = (iso: string, lang: 'de' | 'en') =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
 
@@ -41,6 +49,7 @@ export default function ArticlePage() {
     mainEntityOfPage: url,
     author: { '@type': 'Person', '@id': `${SITE}/#louisa`, name: 'Louisa Brandt', url: `${SITE}${l('/about')}/` },
     publisher: { '@id': `${SITE}/#practice` },
+    ...(a.sources?.length ? { citation: a.sources.map((src) => ({ '@type': 'CreativeWork', name: src.label, url: src.url })) } : {}),
   })
   const faqLd = JSON.stringify({
     '@context': 'https://schema.org',
@@ -79,8 +88,21 @@ export default function ArticlePage() {
           <div className="max-w-3xl mx-auto">
             <p className="text-lg md:text-xl text-[#1D211E] leading-[1.6] border-l-2 border-[#A74F2B] pl-5">{a.lead}</p>
 
+            {a.toc && (
+              <nav aria-label={ui.toc} className="mt-10 rounded-2xl bg-[#ECEAE2] border border-[#1D211E]/8 p-6">
+                <p className="text-xs uppercase tracking-[0.22em] text-[#1D211E]/60">{ui.toc}</p>
+                <ol className="mt-3 space-y-2 list-decimal list-inside text-[#1D211E]/80 text-sm md:text-base">
+                  {a.sections.map((s) => (
+                    <li key={s.h}>
+                      <a href={`#${anchor(s.h)}`} className="underline underline-offset-4 decoration-[#1D211E]/25 hover:text-[#A74F2B]">{s.h}</a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
+
             {a.sections.map((s) => (
-              <section key={s.h} className="mt-12">
+              <section key={s.h} id={anchor(s.h)} className="mt-12 scroll-mt-24">
                 <h2 className="text-2xl md:text-3xl font-normal text-[#1D211E] leading-[1.15]">{s.h}</h2>
                 {s.p?.map((p) => (
                   <p key={p.slice(0, 40)} className="mt-4 text-[#1D211E]/80 text-base leading-[1.75]">{p}</p>
@@ -98,6 +120,49 @@ export default function ArticlePage() {
                     ))}
                   </ol>
                 )}
+                {s.table && (
+                  <div className="mt-6">
+                    {/* Small screens: one card per row. */}
+                    <div className="lg:hidden space-y-4">
+                      {s.table.rows.map((row) => (
+                        <div key={row[0]} className="rounded-2xl bg-[#ECEAE2] border border-[#1D211E]/8 p-5">
+                          <p className="text-base font-medium text-[#1D211E]">{row[0]}</p>
+                          <dl className="mt-3 space-y-3">
+                            {row.slice(1).map((cell, i) => (
+                              <div key={i}>
+                                <dt className="text-xs uppercase tracking-[0.14em] text-[#1D211E]/55">{s.table!.head[i + 1]}</dt>
+                                <dd className="mt-1 text-sm text-[#1D211E]/80 leading-[1.6]">{cell}</dd>
+                              </div>
+                            ))}
+                          </dl>
+                        </div>
+                      ))}
+                    </div>
+                    <table className="hidden lg:table w-full table-fixed border-collapse text-left text-sm [hyphens:auto]">
+                      <thead>
+                        <tr className="border-b-2 border-[#1D211E]/20">
+                          {s.table.head.map((h) => (
+                            <th key={h} scope="col" className="py-3 pr-4 align-bottom font-medium text-[#1D211E]">{h}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {s.table.rows.map((row) => (
+                          <tr key={row[0]} className="border-b border-[#1D211E]/10">
+                            {row.map((cell, i) =>
+                              i === 0 ? (
+                                <th key={i} scope="row" className="py-3 pr-4 align-top font-medium text-[#1D211E]">{cell}</th>
+                              ) : (
+                                <td key={i} className="py-3 pr-4 align-top text-[#1D211E]/80 leading-[1.6]">{cell}</td>
+                              ),
+                            )}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                    {s.table.note && <p className="mt-3 text-[#1D211E]/60 text-xs leading-[1.6]">{s.table.note}</p>}
+                  </div>
+                )}
                 {s.after?.map((p) => (
                   <p key={p.slice(0, 40)} className="mt-6 text-[#1D211E]/80 text-base leading-[1.75]">{p}</p>
                 ))}
@@ -108,6 +173,19 @@ export default function ArticlePage() {
                 )}
               </section>
             ))}
+
+            {a.sources && a.sources.length > 0 && (
+              <section className="mt-14 border-t border-[#1D211E]/10 pt-8">
+                <h2 className="text-xs uppercase tracking-[0.22em] text-[#1D211E]/60 font-normal">{ui.sources}</h2>
+                <ol className="mt-4 space-y-2 list-decimal list-inside text-[#1D211E]/70 text-sm leading-[1.6]">
+                  {a.sources.map((src) => (
+                    <li key={src.url}>
+                      <a href={src.url} rel="noopener" target="_blank" className="underline underline-offset-2 decoration-[#1D211E]/25 hover:text-[#A74F2B] break-words">{src.label}</a>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
 
             {/* Next step: the matching landing page */}
             <aside className="mt-14 rounded-2xl bg-[#2E3A33] p-6 sm:p-8">

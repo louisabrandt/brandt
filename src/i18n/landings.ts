@@ -93,7 +93,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
       faq: [
         { q: 'Gibt es deutschsprachige Paartherapie in Paphos?', a: 'Ja. Ich biete Paartherapie und Beziehungscoaching auf Deutsch und Englisch an, persönlich in Paphos und online auf der ganzen Insel. Viele meiner Klientinnen und Klienten sind deutschsprachige Paare und Einzelne, die nach Zypern ausgewandert sind.' },
         { q: 'Wir wohnen in Peyia, Coral Bay, Polis oder Kouklia. Kommen wir nach Paphos?', a: 'Ja, persönliche Sitzungen finden in Paphos statt. Die Einzelheiten besprechen wir im kostenlosen Kennenlernen. Wer lieber nicht fährt, kann jede Sitzung auch online machen.' },
-        { q: 'Ich wohne in Limassol, Larnaka oder Nikosia. Geht das trotzdem?', a: 'Ja. Online-Sitzungen funktionieren erfahrungsgemäß genauso gut wie Treffen vor Ort. Wer möchte, kommt für einzelne Sitzungen nach Paphos.' },
+        { q: 'Ich wohne in Limassol, Larnaka oder Nikosia. Geht das trotzdem?', a: 'Ja. Studien zu Paartherapie per Video finden ähnliche Ergebnisse wie bei Sitzungen vor Ort. Wer möchte, kommt für einzelne Sitzungen nach Paphos.' },
         { q: 'Wir sind ein binationales Paar. Geht das auch auf Englisch?', a: 'Ja. Sitzungen sind auf Deutsch, auf Englisch oder gemischt möglich, so wie es für euch beide am besten passt.' },
         { q: 'Muss mein Partner mitkommen?', a: 'Nein. Viele beginnen allein, weil das Gegenüber noch nicht bereit ist. Auch Einzelsitzungen verändern viel in einer Beziehung.' },
         { q: 'Gibt es Abendtermine?', a: 'Ja, Abendtermine sind nach Absprache möglich. Das ist besonders praktisch, wenn ihr tagsüber arbeitet oder Kinder betreut.' },
@@ -144,7 +144,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
       faq: [
         { q: 'Do you offer couples therapy and marriage counselling in Paphos?', a: 'Yes. I offer couples therapy, marriage counselling and relationship coaching in English and German, in person in Paphos and online across the island. Many of my clients are expat couples and individuals who moved to Cyprus.' },
         { q: 'We live in Peyia, Coral Bay, Polis or Kouklia. Do we come to Paphos?', a: 'Yes, in-person sessions take place in Paphos. We go through the details in the free intro call. If you would rather not drive, every session can also be online.' },
-        { q: 'I live in Limassol, Larnaca or Nicosia. Does that work?', a: 'Yes. Online sessions work just as well as meeting in person. If you like, you can come to Paphos for individual sessions.' },
+        { q: 'I live in Limassol, Larnaca or Nicosia. Does that work?', a: 'Yes. Studies of couples therapy by video find results similar to in-person sessions. If you like, you can come to Paphos for individual sessions.' },
         { q: 'Are you a German-speaking relationship coach in Cyprus?', a: 'Yes. I am German and work in German and English, so German, Austrian, Swiss and binational couples can speak in their own language. Many of my clients in Paphos are expats; some couples mix both languages in one session.' },
         { q: 'Are you a psychologist?', a: 'I hold a Master of Science in Psychology with a focus on clinical psychology and psychotherapy. In Cyprus I work as a relationship coach and couples counsellor, not as a psychologist offering psychological treatment. If you need diagnosis or treatment of a mental health condition, I will help you find the right professional.' },
         { q: 'We are retired in Paphos and spend all day together now. Is that a reason to come?', a: 'Absolutely. Retirement and emigration at the same time change a relationship a lot: more time together, fewer outside roles, new questions about closeness and independence. Many couples find a few sessions help them settle into this new chapter.' },
@@ -190,7 +190,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
       how: [
         METHOD_DE,
         'Sitzungen per Video, 50 Minuten, für Paare oder Einzelne. Ihr braucht nur einen ruhigen Raum und eine stabile Verbindung. Ihr könnt gemeinsam vor einem Bildschirm sitzen oder euch von zwei Orten aus zuschalten.',
-        'Viele Paare erleben Online-Sitzungen als genauso wirksam wie Termine vor Ort, oft sogar als entspannter, weil sie aus der vertrauten Umgebung sprechen.',
+        'Studien zu Paartherapie per Video finden ähnliche Ergebnisse wie in der Praxis. Viele Paare erleben Online-Sitzungen sogar als entspannter, weil sie aus der vertrauten Umgebung sprechen.',
         'Ich bin Louisa Brandt, M.Sc. Psychologie mit Schwerpunkt klinische Psychologie und Psychotherapie. Ich lebe auf Zypern und arbeite mit deutschsprachigen Paaren und Einzelnen auf der ganzen Welt.',
         'Paartherapie bedeutet bei mir strukturiertes Beziehungscoaching und Paarberatung. Ich stelle keine Diagnosen und behandle keine psychischen Erkrankungen. Wenn eine Psychotherapie sinnvoll ist, sage ich das offen.',
       ],
@@ -201,7 +201,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
       faqEyebrow: 'Häufige Fragen',
       faqHeading: 'Was Paare vor der ersten Online-Sitzung wissen möchten.',
       faq: [
-        { q: 'Funktioniert Paartherapie online genauso gut wie vor Ort?', a: 'Für die meisten Paare ja. Entscheidend ist eine gute Arbeitsbeziehung und ein klarer Rahmen, nicht der Raum. Viele empfinden es sogar als leichter, von zu Hause aus über schwierige Themen zu sprechen.' },
+        { q: 'Funktioniert Paartherapie online genauso gut wie vor Ort?', a: 'Die bisherigen Studien finden ähnliche Ergebnisse wie in der Praxis. Entscheidend ist eine gute Arbeitsbeziehung und ein klarer Rahmen, nicht der Raum. Viele empfinden es sogar als leichter, von zu Hause aus über schwierige Themen zu sprechen.' },
         { q: 'Wie läuft eine Online-Sitzung ab?', a: 'Ihr bekommt vor jedem Termin einen Videolink. Eine Sitzung dauert 50 Minuten. Ihr sitzt gemeinsam vor einem Bildschirm oder schaltet euch getrennt zu. Zwischen den Sitzungen gibt es konkrete Übungen für den Alltag.' },
         { q: 'Wir leben gerade in verschiedenen Ländern. Geht das?', a: 'Ja. Jede und jeder schaltet sich vom eigenen Ort aus zu. Bei verschiedenen Zeitzonen finden wir einen Termin, der für beide passt.' },
         { q: 'Muss mein Partner mitmachen?', a: 'Nein. Viele beginnen allein, weil das Gegenüber noch zögert. Auch Einzelsitzungen verändern viel in einer Beziehung, und der Partner kann später dazukommen.' },
@@ -243,7 +243,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
       how: [
         METHOD_EN,
         'Video sessions, 50 minutes, for couples or individuals. All you need is a quiet room and a stable connection. Sit together in front of one screen or join from two places.',
-        'Many couples find online sessions just as effective as meeting in person, often more relaxed because they talk from familiar surroundings.',
+        'Studies of couples therapy by video find results similar to in-person sessions. Many couples even find online sessions more relaxed because they talk from familiar surroundings.',
         'I am Louisa Brandt, M.Sc. Psychology with a focus on clinical psychology and psychotherapy. I live in Cyprus and work with couples and individuals around the world.',
         'My couples work is structured relationship coaching and counselling. I do not diagnose or treat mental illness. If psychotherapy would be the better fit, I will say so openly.',
       ],
@@ -254,7 +254,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
       faqEyebrow: 'Common questions',
       faqHeading: 'What couples want to know before the first online session.',
       faq: [
-        { q: 'Does online couples therapy work as well as in person?', a: 'For most couples, yes. What matters is a good working relationship and a clear structure, not the room. Many find it easier to talk about difficult things from home.' },
+        { q: 'Does online couples therapy work as well as in person?', a: 'Studies so far find results similar to in-person therapy. What matters is a good working relationship and a clear structure, not the room. Many find it easier to talk about difficult things from home.' },
         { q: 'How does an online session work?', a: 'You receive a video link before each appointment. A session lasts 50 minutes. You sit together in front of one screen or join separately. Between sessions you get concrete exercises for everyday life.' },
         { q: 'We currently live in different countries. Does that work?', a: 'Yes. Each of you joins from where you are. Across time zones we find a slot that works for both.' },
         { q: 'Does my partner have to join?', a: 'No. Many people start on their own because their partner is hesitant. Individual work changes a lot in a relationship, and your partner can join later.' },

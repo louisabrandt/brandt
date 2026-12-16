@@ -14,6 +14,8 @@ export interface ArticleSection {
   after?: string[]
   /** Internal link at the end of the section (language-neutral base path). */
   link?: { label: string; to: string }
+  /** A simple comparison table (header row + rows), with an optional note below it. */
+  table?: { head: string[]; rows: string[][]; note?: string }
 }
 
 export interface ArticleBody {
@@ -27,6 +29,10 @@ export interface ArticleBody {
   sections: ArticleSection[]
   faq: { q: string; a: string }[]
   cta: { heading: string; text: string; to: string; label: string }
+  /** Show a table of contents with links to the sections. */
+  toc?: boolean
+  /** External sources (primary research, official pages), listed under the article and as JSON-LD citation. */
+  sources?: { label: string; url: string }[]
 }
 
 export interface Article {
@@ -105,6 +111,8 @@ export const ARTICLE_UI = {
     minutes: 'Min. Lesezeit',
     updated: 'Aktualisiert',
     faqHeading: 'Häufige Fragen',
+    toc: 'Inhalt',
+    sources: 'Quellen',
     authorHeading: 'Über die Autorin',
     author: 'Louisa Brandt hat einen Master of Science in Psychologie mit Schwerpunkt klinische Psychologie und Psychotherapie. Sie verbindet die Gottman-Methode mit Ansätzen aus der Sexualtherapie und Bindungsforschung und begleitet Paare und Einzelne auf Deutsch und Englisch, online weltweit und persönlich in Paphos auf Zypern. Ihre Arbeit ist strukturiertes Beziehungscoaching und Paarberatung: keine Diagnosen, keine Behandlung psychischer Erkrankungen.',
     authorLink: 'Mehr über Louisa',
@@ -116,6 +124,8 @@ export const ARTICLE_UI = {
     minutes: 'min read',
     updated: 'Updated',
     faqHeading: 'Common questions',
+    toc: 'Contents',
+    sources: 'Sources',
     authorHeading: 'About the author',
     author: 'Louisa Brandt holds a Master of Science in Psychology with a focus on clinical psychology and psychotherapy. She combines the Gottman Method with approaches from sex therapy and attachment research and works with couples and individuals in English and German, online worldwide and in person in Paphos, Cyprus. Her work is structured relationship coaching and counselling: no diagnoses, no treatment of mental illness.',
     authorLink: 'More about Louisa',
@@ -462,35 +472,72 @@ export const ARTICLES: Article[] = [
     slug: 'paartherapie-kosten',
     enSlug: 'couples-therapy-cost',
     published: '2026-12-13',
-    updated: '2026-12-13',
+    updated: '2026-12-16',
     image: '/illustrations/how-01-consultation.webp',
     de: {
-      title: 'Was kostet Paartherapie? Preise, Krankenkasse und was ihr wirklich braucht',
+      title: 'Was kostet Paartherapie? Preise in Deutschland, Österreich und der Schweiz, Krankenkasse und kostenlose Angebote',
       metaTitle: 'Was kostet Paartherapie? Preise & Krankenkasse | Brandt',
-      metaDesc: 'Paartherapie kostet im deutschsprachigen Raum meist 100 bis 250 € pro Sitzung. Was die Krankenkasse zahlt, wie viele Sitzungen üblich sind und was eine Sitzung bei Louisa Brandt kostet.',
-      lead: 'Eine Sitzung Paartherapie oder Paarberatung kostet bei Selbstzahler-Praxen im deutschsprachigen Raum meist zwischen etwa 100 und 250 Euro, je nach Dauer, Ort und Qualifikation. Die gesetzliche Krankenkasse übernimmt Paartherapie in der Regel nicht; kostenlose Angebote gibt es bei kirchlichen und öffentlichen Beratungsstellen, oft mit Wartezeit.',
-      readMin: 6,
+      metaDesc: 'Paartherapie kostet privat meist 80 bis 160 € pro Sitzung. Was Kassen in DE, AT und CH zahlen, wo es kostenlose Paarberatung gibt und meine Preise.',
+      lead: 'Eine Sitzung Paartherapie oder Paarberatung kostet bei freien Praxen in Deutschland und Österreich meist etwa 80 bis 160 Euro, in der Schweiz etwa 150 bis 250 Franken. Die Krankenkassen zahlen reine Paarberatung in keinem der drei Länder; kostenlos oder günstig ist sie bei kirchlichen und öffentlichen Beratungsstellen, in Österreich bei rund 400 staatlich geförderten Familienberatungsstellen.',
+      readMin: 9,
+      toc: true,
       sections: [
         {
-          h: 'Was eine Sitzung kostet',
+          h: 'Preise auf einen Blick',
+          p: [
+            'Die wichtigsten Zahlen für Deutschland, Österreich und die Schweiz in einer Übersicht. Die Details zu Krankenkasse, Steuer und kostenlosen Angeboten findet ihr weiter unten.',
+          ],
+          table: {
+            head: ['Land', 'Private Paartherapie oder Paarberatung', 'Kostenlos oder günstig', 'Krankenkasse'],
+            rows: [
+              ['Deutschland', 'etwa 80 bis 160 € pro Sitzung', 'Ehe-, Familien- und Lebensberatung von Kirchen, Verbänden und Kommunen, oft kostenfrei oder gegen Spende; Online-Paarberatung der Caritas kostenfrei', 'zahlt keine Paarberatung'],
+              ['Österreich', 'etwa 70 bis 160 € pro Einheit', 'rund 400 geförderte Familien- und Partnerberatungsstellen, kostenlos und anonym, teils online', 'kein Zuschuss für Paarberatung, nur bei krankheitswertiger Störung'],
+              ['Schweiz', 'etwa CHF 150 bis 250 pro Stunde', 'subventionierte Paarberatung mit Tarif nach Einkommen, in Zürich CHF 60 bis 240 pro Stunde', 'Grundversicherung zahlt keine Paarberatung bei Beziehungskonflikten'],
+            ],
+            note: 'Die Preisspannen für private Angebote sind eigene Schätzungen auf Grundlage veröffentlichter Praxispreise. In keinem der drei Länder gibt es eine offizielle Erhebung oder Honorarempfehlung. Stand: Dezember 2026.',
+          },
+          after: [
+            'Zur Orientierung in Deutschland: Eine 50-minütige Einzel-Psychotherapie kostet nach der amtlichen Gebührenordnung beim üblichen 2,3-fachen Satz rund 100 Euro. Paarberatung und Beziehungscoaching sind daran nicht gebunden und werden frei vereinbart. In Großstädten und bei längeren Sitzungen liegen die Preise oft über den genannten Spannen.',
+          ],
+        },
+        {
+          h: 'Was den Preis bestimmt',
           p: [
             'Die Preise hängen vor allem von drei Dingen ab: wie lang eine Sitzung dauert (meist 50 bis 90 Minuten), wo die Praxis liegt (in Großstädten ist es teurer) und welche Ausbildung dahintersteht. Online-Sitzungen kosten bei vielen Anbieter*innen ähnlich viel wie Termine vor Ort, ihr spart aber Anfahrt und Babysitter.',
             'Achtet beim Vergleichen auf die Dauer: 120 Euro für 50 Minuten sind etwas anderes als 120 Euro für 90 Minuten. Fragt auch nach Ausfallregeln, denn die meisten Praxen berechnen kurzfristig abgesagte Termine.',
           ],
         },
         {
-          h: 'Zahlt die Krankenkasse Paartherapie?',
+          h: 'Deutschland: Krankenkasse, Steuer und kostenlose Beratung',
           p: [
-            'In Deutschland gehört Paartherapie nicht zu den Leistungen der gesetzlichen Krankenkassen. Die Kassen bezahlen Psychotherapie, wenn eine psychische Erkrankung behandelt wird, nicht aber die Arbeit an der Beziehung selbst. Private Versicherungen erstatten Paarsitzungen nur selten; ein Blick in euren Vertrag lohnt sich trotzdem.',
-            'Auch steuerlich lassen sich die Kosten in der Regel nicht absetzen. Ausnahmen betreffen Behandlungen, die ärztlich verordnet sind, und das trifft auf Paarberatung und Beziehungscoaching normalerweise nicht zu. Im Zweifel fragt eure Steuerberatung.',
+            'Die gesetzliche Krankenkasse zahlt Paarberatung und Paartherapie nicht. Die Psychotherapie-Richtlinie schließt Ehe-, Paar- und Familienberatung ausdrücklich aus. Bezahlt wird Psychotherapie nur, wenn eine psychische Erkrankung behandelt wird; in der Systemischen Therapie kann der Partner oder die Partnerin dann als Bezugsperson mit einbezogen werden.',
+            'Private Krankenversicherungen erstatten Psychotherapie in der Regel ebenfalls nur bei einer behandlungsbedürftigen Erkrankung, und je nach Tarif unterschiedlich. Reine Paarberatung ist üblicherweise keine erstattungsfähige Leistung. Fragt im Zweifel vorher schriftlich bei eurer Versicherung nach.',
+            'Steuerlich lässt sich selbst bezahlte Psychotherapie nur als außergewöhnliche Belastung absetzen, und auch nur dann, wenn vor Beginn ein amtsärztliches Gutachten oder eine Bescheinigung des Medizinischen Dienstes vorliegt. Für Paarberatung ohne Krankheitsbezug gilt das normalerweise nicht. Im Zweifel fragt eure Steuerberatung.',
+            'Kostenlos oder günstig beraten die Ehe-, Familien- und Lebensberatungsstellen von Kirchen, Wohlfahrtsverbänden und Kommunen, zum Beispiel von Caritas, Diakonie oder pro familia. Viele Stellen beraten kostenfrei oder gegen eine Spende, manche nehmen einen Beitrag. Die Online-Paarberatung der Caritas ist kostenfrei und auf Wunsch anonym. Die Beratung dort ist fachlich solide; der Nachteil sind häufig Wartezeiten und weniger Wahl bei Termin und Person.',
           ],
         },
         {
-          h: 'Kostenlose und günstige Alternativen',
+          h: 'Österreich: kostenlose Familienberatung und Kassenzuschuss',
           p: [
-            'Kirchliche und öffentliche Beratungsstellen bieten Paar- und Eheberatung kostenlos oder gegen eine Spende an, in Deutschland zum Beispiel Caritas, Diakonie, pro familia und die Ehe-, Familien- und Lebensberatung, in Österreich die geförderten Familienberatungsstellen, in der Schweiz kantonale Paarberatungsstellen mit einkommensabhängigen Tarifen. Die Beratung dort ist fachlich solide; der Nachteil sind häufig Wartezeiten von mehreren Wochen und weniger Wahl bei Termin und Person.',
-            'Wer im Ausland lebt, hat diese Möglichkeiten meist nicht. Dann bleiben Online-Angebote auf Deutsch, für die ihr selbst zahlt.',
+            'In Österreich gibt es rund 400 vom Bund geförderte Familien- und Partnerberatungsstellen. Die Beratung dort ist kostenlos und anonym, auch für Paare. Einkommensabhängige Pflichtbeiträge sind bei geförderten Stellen nicht erlaubt, freiwillige Spenden schon. Seit August 2025 beraten viele Stellen auch online per Chat oder Video, über familienberatung.gv.at.',
+            'Die Krankenkasse gibt einen Zuschuss zur Psychotherapie nur bei einer krankheitswertigen psychischen Störung. Bei der Österreichischen Gesundheitskasse sind das laut Satzung 2025 33,70 Euro pro 60-minütiger Einzelsitzung bei Wahltherapeut*innen. Für Paarberatung ohne Krankheitswert gibt es keinen Zuschuss, und eine eigene Position für Paarsitzungen kennt die Satzung nicht.',
           ],
+        },
+        {
+          h: 'Schweiz: Grundversicherung und Paarberatung nach Einkommen',
+          p: [
+            'Seit dem 1. Juli 2022 bezahlt die Grundversicherung psychologische Psychotherapie, wenn eine Ärztin oder ein Arzt sie anordnet. Paarberatung bei Beziehungskonflikten ohne Krankheit gehört laut Bundesamt für Gesundheit nicht dazu. Soll eine Paartherapie über die Grundversicherung laufen, braucht jede Person eine eigene Erkrankung und eine eigene ärztliche Anordnung.',
+            'Manche Zusatzversicherungen beteiligen sich an Psychotherapie bei Therapeut*innen ohne Anerkennung durch die Grundversicherung. Ob Paartherapie dazugehört, ist je nach Versicherung und Produkt verschieden.',
+            'Einige Kantone unterstützen Paarberatungsstellen, die nach Einkommen abrechnen. Im Kanton Zürich zum Beispiel kostet eine Stunde je nach steuerbarem Einkommen zwischen 60 und 240 Franken.',
+          ],
+        },
+        {
+          h: 'Und wenn ihr im Ausland lebt?',
+          p: [
+            'Wer außerhalb von Deutschland, Österreich und der Schweiz lebt, hat meist keinen Zugang zu den kostenlosen Beratungsstellen, und deutschsprachige Angebote vor Ort sind selten. Auf Zypern zum Beispiel übernimmt das staatliche Gesundheitssystem GESY Behandlungen bei klinischen Psycholog*innen und Psychiater*innen; eine Leistung für Paarberatung ist mir nicht bekannt, sie wird in der Regel privat bezahlt.',
+            'Dann bleiben Angebote auf Deutsch per Video, für die ihr selbst zahlt. Der Vorteil: Ihr könnt auch dann gemeinsam teilnehmen, wenn ihr gerade an verschiedenen Orten seid.',
+          ],
+          link: { label: 'Auswandern als Paar: Paartherapie für Expats und binationale Paare', to: '/ratgeber/paartherapie-auswandern-binationale-paare' },
         },
         {
           h: 'Wie viele Sitzungen braucht ein Paar?',
@@ -505,6 +552,7 @@ export const ARTICLES: Article[] = [
             { t: 'Kennenlernen: kostenlos', d: '30 Minuten online, unverbindlich. Wir klären, worum es euch geht und ob die Zusammenarbeit passt.' },
             { t: 'Paarsitzung: 180 €', d: '50 Minuten, online per Video auf Deutsch oder Englisch oder persönlich in Paphos auf Zypern.' },
             { t: 'Einzelsitzung: 140 €', d: '50 Minuten, zum Beispiel wenn dein Partner oder deine Partnerin noch nicht mitkommen möchte.' },
+            { t: 'Themenkurs: 150 € einzeln / 220 € als Paar', d: '90 Minuten live online zu einem Thema wie Streit, Nähe oder Begehren. Ein guter Einstieg, ohne sich festzulegen.' },
             { t: '5er-Karte: 640 € einzeln / 820 € als Paar', d: 'Fünf Sitzungen, flexibel in eurem Rhythmus einlösbar und 12 Monate gültig. Nicht genutzte Sitzungen werden erstattet.' },
           ],
           after: [
@@ -514,9 +562,10 @@ export const ARTICLES: Article[] = [
         },
       ],
       faq: [
-        { q: 'Was kostet eine Stunde Paartherapie?', a: 'Im deutschsprachigen Raum meist zwischen etwa 100 und 250 Euro pro Sitzung. Bei mir kostet eine Paarsitzung von 50 Minuten 180 Euro, online oder in Paphos.' },
-        { q: 'Übernimmt die Krankenkasse die Kosten?', a: 'Die gesetzliche Krankenkasse in Deutschland übernimmt Paartherapie in der Regel nicht. Private Versicherungen erstatten Paarsitzungen nur selten.' },
-        { q: 'Gibt es kostenlose Paarberatung?', a: 'Ja, bei kirchlichen und öffentlichen Beratungsstellen wie Caritas, Diakonie oder pro familia, oft mit Wartezeit. Im Ausland stehen diese Angebote meist nicht zur Verfügung.' },
+        { q: 'Was kostet eine Stunde Paartherapie?', a: 'Bei freien Praxen in Deutschland und Österreich meist etwa 80 bis 160 Euro pro Sitzung, in der Schweiz etwa 150 bis 250 Franken, in Großstädten auch mehr. Bei mir kostet eine Paarsitzung von 50 Minuten 180 Euro, online oder in Paphos.' },
+        { q: 'Übernimmt die Krankenkasse die Kosten?', a: 'Für reine Paarberatung nicht, weder in Deutschland noch in Österreich oder der Schweiz. Bezahlt oder bezuschusst wird Psychotherapie nur, wenn eine psychische Erkrankung behandelt wird.' },
+        { q: 'Gibt es kostenlose Paarberatung?', a: 'Ja. In Deutschland bei kirchlichen und kommunalen Beratungsstellen und online bei der Caritas, in Österreich bei rund 400 geförderten Familienberatungsstellen, in der Schweiz bei Stellen mit Tarifen nach Einkommen. Oft gibt es Wartezeiten.' },
+        { q: 'Kann man Paartherapie von der Steuer absetzen?', a: 'In der Regel nicht. Absetzbar ist Psychotherapie nur bei einer Erkrankung und mit einem amtsärztlichen Gutachten, das vor Beginn vorliegt.' },
         { q: 'Ist Paartherapie online günstiger?', a: 'Nicht unbedingt pro Sitzung, aber insgesamt oft schon: Ihr spart Anfahrt, Zeit und Kinderbetreuung und könnt auch dann zusammen teilnehmen, wenn ihr an verschiedenen Orten seid.' },
       ],
       cta: {
@@ -525,34 +574,86 @@ export const ARTICLES: Article[] = [
         to: '/paartherapie-online',
         label: 'Mehr über Paartherapie online',
       },
+      sources: [
+        { label: 'Gemeinsamer Bundesausschuss: Psychotherapie-Richtlinie, § 1 Abs. 5 und § 27 Abs. 3 (Stand 2026)', url: 'https://www.g-ba.de/downloads/62-492-4157/PT-RL_2026-03-19_iK-2026-06-17.pdf' },
+        { label: 'BARMER: Psychotherapie, wann übernimmt die Krankenkasse die Kosten?', url: 'https://www.barmer.de/gesundheit-verstehen/psyche/psychische-erkrankungen/kostenuebernahme-psychotherapie-1058416' },
+        { label: '§ 64 Einkommensteuer-Durchführungsverordnung: Nachweis von Krankheitskosten', url: 'https://www.gesetze-im-internet.de/estdv_1955/__64.html' },
+        { label: 'Gebührenordnung für Ärzte, § 5: Punktwert und Gebührenrahmen', url: 'https://www.gesetze-im-internet.de/go__1982/__5.html' },
+        { label: 'Familienportal des Bundesfamilienministeriums: Ehe- und Familienberatung', url: 'https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/krisetelefone-anlaufstellen/ehe-und-familienberatung-125472' },
+        { label: 'Caritas: Online-Paarberatung', url: 'https://www.caritas.de/hilfeundberatung/onlineberatung/paarberatung/' },
+        { label: 'oesterreich.gv.at: Familienberatungsstellen und Familienservice', url: 'https://www.oesterreich.gv.at/themen/familie_und_partnerschaft/online_services_zu_familie_und_partnerschaft/Aktuelle-Apps.html' },
+        { label: 'Bundeskanzleramt Österreich: Familienberatung jetzt auch online (18.08.2025)', url: 'https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2025/08/familienministerin-plakolm-meilenstein-fuer-familienberatung-in-oesterreich.html' },
+        { label: 'Österreichische Gesundheitskasse: Psychotherapie und Kostenzuschuss', url: 'https://www.oegk.at/psyche' },
+        { label: 'Satzung der ÖGK 2025, Anhang 7: Kostenzuschüsse', url: 'https://www.ris.bka.gv.at/Dokumente/Avsv/AVSV_2025_0068/AVSV_2025_0068.pdf' },
+        { label: 'Bundesamt für Gesundheit: Neuregelung der psychologischen Psychotherapie ab 1. Juli 2022', url: 'https://www.bag.admin.ch/de/neuregelung-der-psychologischen-psychotherapie-ab-1-juli-2022' },
+        { label: 'Paarberatung im Kanton Zürich: Tarifübersicht', url: 'https://paarberatung.zuerich/tarifuebersicht/' },
+        { label: 'Cyprus Mail: Bill to integrate counselling psychologists into Gesy (12.03.2026)', url: 'https://cyprus-mail.com/2026/03/12/bill-to-integrate-counselling-psychologists-into-gesy-heads-to-parliament' },
+      ],
     },
     en: {
-      title: 'How much does couples therapy cost? Prices, insurance and what you actually need',
+      title: 'How much does couples therapy cost? Prices, insurance and free options in Germany, Austria, Switzerland and Cyprus',
       metaTitle: 'Couples Therapy Cost: Prices & Insurance | Brandt',
-      metaDesc: 'A couples therapy session usually costs €100 to €250 in Europe, US prices are often higher. What insurance covers, how many sessions are typical, and what a session with Louisa Brandt costs.',
-      lead: 'A private couples therapy or counselling session usually costs between about €100 and €250 in German-speaking Europe and in Cyprus, depending on length, location and qualification. Public health insurance rarely pays for couples work, so most couples pay themselves; free or low-cost options exist through charities and public counselling centres, often with a waiting list.',
-      readMin: 6,
+      metaDesc: 'Private couples therapy usually costs about €80 to €160 a session in Germany and Austria. What insurance pays, where it is free, and my prices.',
+      lead: 'A private couples therapy or counselling session usually costs about €80 to €160 in Germany and Austria and about CHF 150 to 250 in Switzerland. Public health insurance does not pay for couples counselling in any of these countries; free or low-cost options exist through church-run and public counselling centres, and in Austria through around 400 state-funded family counselling centres.',
+      readMin: 9,
+      toc: true,
       sections: [
         {
-          h: 'What a session costs',
+          h: 'Prices at a glance',
+          p: [
+            'The key figures for Germany, Austria and Switzerland in one overview. Details on insurance, tax and free options follow below, and further down there is a note on Cyprus and living abroad.',
+          ],
+          table: {
+            head: ['Country', 'Private couples therapy or counselling', 'Free or low-cost', 'Health insurance'],
+            rows: [
+              ['Germany', 'about €80 to €160 per session', 'church, charity and municipal counselling centres, often free or for a donation; Caritas online couples counselling is free', 'does not pay for couples counselling'],
+              ['Austria', 'about €70 to €160 per session', 'around 400 state-funded family and partnership counselling centres, free and anonymous, some online', 'no subsidy for couples counselling, only for a diagnosed disorder'],
+              ['Switzerland', 'about CHF 150 to 250 per hour', 'subsidised couples counselling with income-based fees, in Zurich CHF 60 to 240 per hour', 'basic insurance does not pay for counselling on relationship conflicts'],
+            ],
+            note: 'Price ranges for private sessions are my own estimates based on published practice prices. None of the three countries has an official survey or fee recommendation. As of December 2026.',
+          },
+          after: [
+            'For orientation in Germany: a 50-minute individual psychotherapy session costs around €100 under the official fee schedule at the usual 2.3 rate. Couples counselling and relationship coaching are not bound by it and are priced freely. In big cities and for longer sessions, prices are often above these ranges.',
+          ],
+        },
+        {
+          h: 'What drives the price',
           p: [
             'Prices mainly depend on three things: how long a session lasts (usually 50 to 90 minutes), where the practice is (big cities cost more) and the training behind it. Online sessions often cost about the same as in-person ones, but you save travel time and childcare.',
             'When comparing, check the length: €120 for 50 minutes is not the same as €120 for 90 minutes. Ask about cancellation policies too, since most practices charge for late cancellations.',
           ],
         },
         {
-          h: 'Does insurance cover couples therapy?',
+          h: 'Germany: insurance, tax and free counselling',
           p: [
-            'In most European systems, public insurance covers psychotherapy when a mental illness is treated, but not work on the relationship itself. That is true in Germany, and in Cyprus couples usually pay for relationship counselling privately as well. Private insurers only occasionally reimburse couple sessions, so it is worth checking your policy.',
-            'Relationship coaching is never billed to insurance, because it is not a medical treatment.',
+            'Statutory health insurance does not pay for couples counselling or couples therapy. The psychotherapy guideline explicitly excludes marriage, couples and family counselling. Psychotherapy is only covered when a mental illness is treated; in systemic therapy a partner can then be included as a person close to the patient.',
+            'Private health insurers usually also reimburse psychotherapy only for an illness that needs treatment, and terms vary by policy. Couples counselling on its own is normally not reimbursed, so ask your insurer in writing beforehand.',
+            'Self-paid psychotherapy is only tax-deductible as an extraordinary expense, and only if a public health officer\'s report or a certificate from the medical service exists before treatment begins. That normally does not apply to couples counselling without an illness. If in doubt, ask a tax adviser.',
+            'Free or low-cost counselling is offered by marriage, family and life counselling centres run by churches, charities and local authorities, such as Caritas, Diakonie or pro familia. Many are free or ask for a donation, some charge a fee. Caritas online couples counselling is free and can be anonymous. The work there is solid; the downside is often a waiting list and less choice of time and person.',
           ],
         },
         {
-          h: 'Free and low-cost alternatives',
+          h: 'Austria: free family counselling and insurance subsidy',
           p: [
-            'Charities and public counselling centres offer couples counselling for free, for a donation or on a sliding scale, for example church-run services in Germany and Austria or cantonal counselling centres in Switzerland. The work there is solid; the downside is often a wait of several weeks and less choice of time and person.',
-            'If you live abroad, these services are usually out of reach, especially if you want to work in your native language. That leaves private online sessions.',
+            'Austria has around 400 state-funded family and partnership counselling centres. Counselling there is free and anonymous, including for couples. Funded centres may not charge income-based fees, though voluntary donations are allowed. Since August 2025 many also counsel online by chat or video via familienberatung.gv.at.',
+            'Health insurance only subsidises psychotherapy for a mental disorder of clinical significance. Under its 2025 statutes, the Austrian Health Insurance Fund (ÖGK) pays €33.70 per 60-minute individual session with a private therapist. There is no subsidy for couples counselling without such a disorder, and no separate rate for couple sessions.',
           ],
+        },
+        {
+          h: 'Switzerland: basic insurance and income-based counselling',
+          p: [
+            'Since 1 July 2022, basic health insurance pays for psychological psychotherapy when a doctor prescribes it. According to the Federal Office of Public Health, couples counselling for relationship conflicts without an illness is not covered. For couples therapy to be paid by basic insurance, each person needs their own diagnosis and their own prescription.',
+            'Some supplementary insurance policies contribute to psychotherapy with therapists not recognised by basic insurance. Whether couples therapy is included depends on the insurer and the product.',
+            'Some cantons subsidise couples counselling centres that charge according to income. In the canton of Zurich, for example, an hour costs between CHF 60 and 240 depending on taxable income.',
+          ],
+        },
+        {
+          h: 'Cyprus and living abroad',
+          p: [
+            'If you live outside Germany, Austria and Switzerland, the free counselling centres are usually out of reach, and local services in your own language can be hard to find. In Cyprus, the national health system GESY covers treatment by clinical psychologists and psychiatrists; I am not aware of any GESY benefit for couples counselling, so it is usually paid privately.',
+            'That leaves private sessions in person or by video. The advantage of video: you can join together even when you are in different places.',
+          ],
+          link: { label: 'Couples therapy for expats and international couples', to: '/ratgeber/paartherapie-auswandern-binationale-paare' },
         },
         {
           h: 'How many sessions does a couple need?',
@@ -567,6 +668,7 @@ export const ARTICLES: Article[] = [
             { t: 'Intro call: free', d: '30 minutes online, no obligation. We clarify what brings you and whether working together is a good fit.' },
             { t: 'Couple session: €180', d: '50 minutes, online by video in English or German, or in person in Paphos, Cyprus.' },
             { t: 'Individual session: €140', d: '50 minutes, for example if your partner is not ready to join yet.' },
+            { t: 'Themed course: €150 individual / €220 couple', d: '90 minutes live online on one topic such as conflict, closeness or desire. A good first step without committing.' },
             { t: '5-session card: €640 individual / €820 couple', d: 'Five sessions to use at your own rhythm, valid for 12 months. Unused sessions are refunded.' },
           ],
           after: [
@@ -576,9 +678,10 @@ export const ARTICLES: Article[] = [
         },
       ],
       faq: [
-        { q: 'How much is one hour of couples therapy?', a: 'Usually between about €100 and €250 per session in German-speaking Europe and Cyprus. With me, a 50-minute couple session costs €180, online or in Paphos.' },
-        { q: 'Does health insurance pay for couples therapy?', a: 'Public health insurance rarely covers couples therapy, because it treats illness rather than relationships. Private insurers only occasionally reimburse couple sessions.' },
-        { q: 'Is there free couples counselling?', a: 'Yes, through charities and public counselling centres in many countries, often with a waiting list. For expats abroad these services are usually not available.' },
+        { q: 'How much is one hour of couples therapy?', a: 'With private practices usually about €80 to €160 per session in Germany and Austria and about CHF 150 to 250 in Switzerland, more in big cities. With me, a 50-minute couple session costs €180, online or in Paphos.' },
+        { q: 'Does health insurance pay for couples therapy?', a: 'Not for couples counselling on its own, in Germany, Austria or Switzerland. Psychotherapy is only paid or subsidised when a mental illness is treated.' },
+        { q: 'Is there free couples counselling?', a: 'Yes. In Germany through church and municipal counselling centres and Caritas online, in Austria through around 400 state-funded family counselling centres, in Switzerland through centres with income-based fees. Waiting lists are common.' },
+        { q: 'Is couples therapy tax-deductible?', a: 'In Germany, usually not. Psychotherapy is only deductible for an illness and with a public health officer\'s report obtained before treatment begins.' },
         { q: 'Is online couples therapy cheaper?', a: 'Not necessarily per session, but often overall: you save travel, time and childcare, and you can join together even when you are in different places.' },
       ],
       cta: {
@@ -587,6 +690,18 @@ export const ARTICLES: Article[] = [
         to: '/paartherapie-zypern',
         label: 'More about couples therapy in Paphos',
       },
+      sources: [
+        { label: 'Federal Joint Committee (G-BA), Germany: Psychotherapy guideline, § 1(5) and § 27(3), 2026 (German)', url: 'https://www.g-ba.de/downloads/62-492-4157/PT-RL_2026-03-19_iK-2026-06-17.pdf' },
+        { label: '§ 64 German Income Tax Implementing Ordinance: proof of medical costs (German)', url: 'https://www.gesetze-im-internet.de/estdv_1955/__64.html' },
+        { label: 'German fee schedule for physicians (GOÄ), § 5 (German)', url: 'https://www.gesetze-im-internet.de/go__1982/__5.html' },
+        { label: 'Caritas Germany: online couples counselling (German)', url: 'https://www.caritas.de/hilfeundberatung/onlineberatung/paarberatung/' },
+        { label: 'oesterreich.gv.at: family counselling centres (German)', url: 'https://www.oesterreich.gv.at/themen/familie_und_partnerschaft/online_services_zu_familie_und_partnerschaft/Aktuelle-Apps.html' },
+        { label: 'Austrian Health Insurance Fund (ÖGK): psychotherapy and subsidies (German)', url: 'https://www.oegk.at/psyche' },
+        { label: 'ÖGK statutes 2025, annex 7: subsidies (German)', url: 'https://www.ris.bka.gv.at/Dokumente/Avsv/AVSV_2025_0068/AVSV_2025_0068.pdf' },
+        { label: 'Swiss Federal Office of Public Health: psychological psychotherapy from 1 July 2022 (German)', url: 'https://www.bag.admin.ch/de/neuregelung-der-psychologischen-psychotherapie-ab-1-juli-2022' },
+        { label: 'Couples counselling in the canton of Zurich: fees (German)', url: 'https://paarberatung.zuerich/tarifuebersicht/' },
+        { label: 'Cyprus Mail: Bill to integrate counselling psychologists into Gesy (12 March 2026)', url: 'https://cyprus-mail.com/2026/03/12/bill-to-integrate-counselling-psychologists-into-gesy-heads-to-parliament' },
+      ],
     },
   },
   /* ------------------------------------------------------------------ 4. Expats and binational couples */
