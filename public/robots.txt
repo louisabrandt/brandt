@@ -1,4 +1,4 @@
-# Brandt — Couples & Relationship Coaching
+# Louisa Brandt: Couples & Relationship Coaching
 # All crawlers welcome, including AI/LLM crawlers.
 
 User-agent: *
@@ -15,6 +15,18 @@ User-agent: ChatGPT-User
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 User-agent: Claude-Web

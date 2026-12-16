@@ -7,7 +7,7 @@ export default function ContactPage() {
     <>
       <SiteHeader />
       <main className="bg-[#2E3A33] overflow-x-hidden">
-        <Contact />
+        <Contact asPage />
         <Footer />
       </main>
     </>

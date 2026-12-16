@@ -14,7 +14,9 @@ const encode = (data: Record<string, string>) =>
     .map((k) => encodeURIComponent(k) + '=' + encodeURIComponent(data[k]))
     .join('&')
 
-export default function Contact() {
+/** On the contact page the heading is the page's H1; on other pages it stays an H2. */
+export default function Contact({ asPage = false }: { asPage?: boolean } = {}) {
+  const Heading = asPage ? 'h1' : 'h2'
   const c = useContent()
   const [firstName, setFirstName] = useState('')
   const [lastName, setLastName] = useState('')
@@ -71,9 +73,9 @@ export default function Contact() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           {/* Left — intro + meta */}
           <div className="lg:col-span-5">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal text-primary leading-[1.05] max-w-xl">
+            <Heading className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal text-primary leading-[1.05] max-w-xl">
               {c.contact.heading}
-            </h2>
+            </Heading>
             <p className="mt-6 max-w-md text-sm md:text-base leading-[1.65] text-primary/70">
               {c.contact.intro}
             </p>

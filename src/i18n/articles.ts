@@ -47,7 +47,7 @@ export const GUIDE_INDEX = {
     title: 'Ratgeber Paartherapie.',
     titleItalic: 'Ehrliche Antworten auf die Fragen, die Paare wirklich stellen.',
     metaTitle: 'Ratgeber Paartherapie: Fragen und Antworten | Brandt',
-    metaDesc: 'Wann ist Paartherapie sinnvoll? Kann man sie allein machen? Fundierte, verständliche Antworten von Louisa Brandt, M.Sc. Psychologie. Paartherapie online auf Deutsch und in Paphos.',
+    metaDesc: 'Wann ist Paartherapie sinnvoll? Kann man sie allein machen? Fundierte Antworten von Louisa Brandt, M.Sc. Psychologie, online und in Paphos.',
     read: 'Lesen',
     minutes: 'Min. Lesezeit',
     intro: [
@@ -74,7 +74,7 @@ export const GUIDE_INDEX = {
     title: 'Couples therapy guide.',
     titleItalic: 'Honest answers to the questions couples actually ask.',
     metaTitle: 'Couples Therapy Guide: Questions and Answers | Brandt',
-    metaDesc: 'When is couples therapy worth it? Can you do it alone? Clear, well-founded answers from Louisa Brandt, M.Sc. Psychology. Online couples therapy in English and German, and in person in Paphos.',
+    metaDesc: 'When is couples therapy worth it? Can you do it alone? Clear answers from Louisa Brandt, M.Sc. Psychology, online and in Paphos, Cyprus.',
     read: 'Read',
     minutes: 'min read',
     intro: [
@@ -134,7 +134,7 @@ export const ARTICLES: Article[] = [
     de: {
       title: 'Wann ist Paartherapie sinnvoll? 7 Zeichen, dass ihr Unterstützung braucht',
       metaTitle: 'Wann ist Paartherapie sinnvoll? 7 klare Zeichen | Brandt',
-      metaDesc: 'Paartherapie ist sinnvoll, sobald ihr euch bei einem Thema im Kreis dreht. 7 Zeichen, wann sie hilft, wann sie nicht passt und wie ihr anfangt. Von Louisa Brandt, M.Sc. Psychologie.',
+      metaDesc: 'Paartherapie ist sinnvoll, sobald ihr euch bei einem Thema im Kreis dreht. 7 Zeichen, wann sie hilft, wann sie nicht passt und wie ihr anfangt.',
       lead: 'Paartherapie ist sinnvoll, sobald ihr merkt, dass ihr euch bei einem Thema immer wieder im Kreis dreht und es allein nicht mehr auflöst. Ihr müsst dafür nicht in einer schweren Krise stecken: Je früher ihr kommt, desto leichter lassen sich eingefahrene Muster verändern.',
       readMin: 7,
       sections: [
@@ -225,7 +225,7 @@ export const ARTICLES: Article[] = [
     en: {
       title: 'When is couples therapy worth it? 7 signs you could use support',
       metaTitle: 'When Is Couples Therapy Worth It? 7 Clear Signs | Brandt',
-      metaDesc: 'Couples therapy is worth it as soon as you keep going round in circles on the same issue. 7 signs it helps, when it is not the right step, and how to start. By Louisa Brandt, M.Sc. Psychology.',
+      metaDesc: 'Couples therapy is worth it once you keep going round in circles on the same issue. 7 signs it helps, when it is not the right step and how to start.',
       lead: 'Couples therapy is worth it as soon as you notice that you keep going round in circles on the same issue and cannot resolve it on your own. You do not need to be in a deep crisis: the earlier you come, the easier it is to change entrenched patterns.',
       readMin: 7,
       sections: [
@@ -324,8 +324,8 @@ export const ARTICLES: Article[] = [
     image: '/illustrations/forwhom-distance.webp',
     de: {
       title: 'Kann man Paartherapie allein machen?',
-      metaTitle: 'Kann man Paartherapie allein machen? Ja, und so geht es | Brandt',
-      metaDesc: 'Ja: Auch wenn nur einer kommt, kann sich die Beziehung verändern. Wie Einzelsitzungen wirken, wann sie sinnvoll sind, wo ihre Grenzen liegen und wie du deinen Partner einlädst.',
+      metaTitle: 'Paartherapie allein machen? Ja, so geht es | Brandt',
+      metaDesc: 'Ja, auch wenn nur einer kommt, kann sich die Beziehung verändern. Wie Einzelsitzungen wirken, wann sie sinnvoll sind und wie du deinen Partner einlädst.',
       lead: 'Ja. Auch wenn nur einer von euch kommt, kann sich eure Beziehung deutlich verändern, denn eine Beziehung ist ein Zusammenspiel: Wenn eine Person ihre Schritte ändert, kann der andere den alten Tanz nicht mehr genauso weitertanzen. Einzelsitzungen ersetzen die gemeinsame Arbeit nicht ganz, sind aber oft der beste Anfang.',
       readMin: 6,
       sections: [
@@ -392,7 +392,7 @@ export const ARTICLES: Article[] = [
     en: {
       title: 'Can you do couples therapy alone?',
       metaTitle: 'Can You Do Couples Therapy Alone? Yes, Here Is How | Brandt',
-      metaDesc: 'Yes: even if only one partner comes, the relationship can change. How individual sessions work, when they make sense, their limits, and how to invite your partner.',
+      metaDesc: 'Yes, a relationship can change even if only one partner comes. How individual sessions work, when they help, their limits and how to invite your partner.',
       lead: 'Yes. Even if only one of you comes, your relationship can change noticeably, because a relationship is an interplay: when one person changes their steps, the other cannot keep dancing the old dance in quite the same way. Individual sessions do not fully replace working together, but they are often the best place to start.',
       readMin: 6,
       sections: [
@@ -466,7 +466,7 @@ export const ARTICLES: Article[] = [
     image: '/illustrations/how-01-consultation.webp',
     de: {
       title: 'Was kostet Paartherapie? Preise, Krankenkasse und was ihr wirklich braucht',
-      metaTitle: 'Was kostet Paartherapie? Preise, Krankenkasse, Online | Brandt',
+      metaTitle: 'Was kostet Paartherapie? Preise & Krankenkasse | Brandt',
       metaDesc: 'Paartherapie kostet im deutschsprachigen Raum meist 100 bis 250 € pro Sitzung. Was die Krankenkasse zahlt, wie viele Sitzungen üblich sind und was eine Sitzung bei Louisa Brandt kostet.',
       lead: 'Eine Sitzung Paartherapie oder Paarberatung kostet bei Selbstzahler-Praxen im deutschsprachigen Raum meist zwischen etwa 100 und 250 Euro, je nach Dauer, Ort und Qualifikation. Die gesetzliche Krankenkasse übernimmt Paartherapie in der Regel nicht; kostenlose Angebote gibt es bei kirchlichen und öffentlichen Beratungsstellen, oft mit Wartezeit.',
       readMin: 6,
@@ -528,7 +528,7 @@ export const ARTICLES: Article[] = [
     },
     en: {
       title: 'How much does couples therapy cost? Prices, insurance and what you actually need',
-      metaTitle: 'How Much Does Couples Therapy Cost? Prices & Insurance | Brandt',
+      metaTitle: 'Couples Therapy Cost: Prices & Insurance | Brandt',
       metaDesc: 'A couples therapy session usually costs €100 to €250 in Europe, US prices are often higher. What insurance covers, how many sessions are typical, and what a session with Louisa Brandt costs.',
       lead: 'A private couples therapy or counselling session usually costs between about €100 and €250 in German-speaking Europe and in Cyprus, depending on length, location and qualification. Public health insurance rarely pays for couples work, so most couples pay themselves; free or low-cost options exist through charities and public counselling centres, often with a waiting list.',
       readMin: 6,
@@ -598,8 +598,8 @@ export const ARTICLES: Article[] = [
     image: '/illustrations/the-ground-you-stand-on.webp',
     de: {
       title: 'Auswandern als Paar: Paartherapie für Expats und binationale Paare',
-      metaTitle: 'Paartherapie für Auswanderer & binationale Paare, auf Deutsch | Brandt',
-      metaDesc: 'Ein Umzug ins Ausland verschiebt Rollen, Sprache und Nähe in der Beziehung. Typische Konflikte von Expat-Paaren und binationalen Paaren und wie deutschsprachige Paartherapie online hilft.',
+      metaTitle: 'Paartherapie für Auswanderer & binationale Paare | Brandt',
+      metaDesc: 'Ein Umzug ins Ausland verschiebt Rollen, Sprache und Nähe. Typische Konflikte von Expat- und binationalen Paaren und wie Paartherapie online hilft.',
       lead: 'Auswandern stellt eine Beziehung auf die Probe, weil sich auf einen Schlag Rollen, Netzwerk, Sprache und oft auch das Machtgefüge verschieben. Deutschsprachige Paartherapie online hilft Expat-Paaren und binationalen Paaren, diese Verschiebungen zu verstehen und neu auszuhandeln, in der Sprache, in der sie ihre Gefühle am genauesten ausdrücken können.',
       readMin: 7,
       sections: [
@@ -658,7 +658,7 @@ export const ARTICLES: Article[] = [
     en: {
       title: 'Moving abroad as a couple: couples therapy for expats and international couples',
       metaTitle: 'Couples Therapy for Expats & International Couples | Brandt',
-      metaDesc: 'Moving abroad shifts roles, language and closeness in a relationship. Typical conflicts of expat and binational couples, and how online couples therapy in English or German helps.',
+      metaDesc: 'Moving abroad shifts roles, language and closeness. Typical conflicts of expat and binational couples, and how online couples therapy can help.',
       lead: 'Moving abroad tests a relationship because roles, social networks, language and often the balance of power all shift at once. Couples therapy for expats and international couples helps you understand those shifts and renegotiate them, in the language in which each of you can express feelings most precisely.',
       readMin: 7,
       sections: [
@@ -724,8 +724,8 @@ export const ARTICLES: Article[] = [
     image: '/illustrations/how-03-work.webp',
     de: {
       title: 'Beziehungscoaching oder Paartherapie: Was ist der Unterschied?',
-      metaTitle: 'Beziehungscoaching oder Paartherapie? Der Unterschied | Brandt',
-      metaDesc: 'Paartherapie, Paarberatung, Beziehungscoaching und Psychotherapie: was die Begriffe bedeuten, was geschützt ist und wann welche Unterstützung passt. Klar erklärt von Louisa Brandt, M.Sc. Psychologie.',
+      metaTitle: 'Beziehungscoaching oder Paartherapie? | Brandt',
+      metaDesc: 'Paartherapie, Paarberatung, Beziehungscoaching, Psychotherapie: was die Begriffe bedeuten, was geschützt ist und wann welche Unterstützung passt.',
       lead: 'Beziehungscoaching, Paarberatung und Paartherapie meinen im Alltag oft dasselbe: strukturierte Unterstützung für Paare, die festgefahrene Muster verändern wollen. Der entscheidende Unterschied liegt woanders: Psychotherapie behandelt psychische Erkrankungen und ist geschützten Berufen vorbehalten, Coaching und Paarberatung arbeiten mit der Beziehung von Menschen, die nicht krank sind.',
       readMin: 6,
       sections: [
@@ -776,8 +776,8 @@ export const ARTICLES: Article[] = [
     },
     en: {
       title: 'Relationship coaching vs couples therapy: what is the difference?',
-      metaTitle: 'Relationship Coaching vs Couples Therapy: The Difference | Brandt',
-      metaDesc: 'Couples therapy, couples counselling, relationship coaching and psychotherapy: what the terms mean, what is regulated and when each kind of support fits. Explained by Louisa Brandt, M.Sc. Psychology.',
+      metaTitle: 'Relationship Coaching vs Couples Therapy | Brandt',
+      metaDesc: 'Couples therapy, counselling, relationship coaching, psychotherapy: what the terms mean, which are regulated and when each kind of support fits.',
       lead: 'In everyday language, relationship coaching, couples counselling and couples therapy often mean the same thing: structured support for couples who want to change stuck patterns. The real difference lies elsewhere: psychotherapy treats mental illness and is reserved for licensed professionals, while coaching and counselling work with the relationship of people who are not ill.',
       readMin: 6,
       sections: [
@@ -836,8 +836,8 @@ export const ARTICLES: Article[] = [
     image: '/illustrations/say-what-you-need.webp',
     de: {
       title: 'Beziehungsprobleme mit ChatGPT besprechen: Was KI kann und wo sie aufhört',
-      metaTitle: 'Beziehungsprobleme mit ChatGPT besprechen? Chancen & Grenzen | Brandt',
-      metaDesc: 'Immer mehr Menschen fragen ChatGPT um Rat bei Beziehungsproblemen. Wobei KI wirklich hilft, wo sie gefährlich einseitig wird und wann ihr echte Unterstützung braucht. Mit Beispiel-Fragen.',
+      metaTitle: 'Beziehungsprobleme mit ChatGPT besprechen? | Brandt',
+      metaDesc: 'Immer mehr Menschen fragen ChatGPT um Rat bei Beziehungsproblemen. Wo KI hilft, wo sie einseitig wird und wann ihr echte Unterstützung braucht.',
       lead: 'ChatGPT und andere KI-Assistenten können helfen, Gedanken zu sortieren, ein schwieriges Gespräch vorzubereiten oder Begriffe aus der Paarforschung zu verstehen. Sie hören aber immer nur eine Seite, neigen dazu, euch zuzustimmen, und können kein Gespräch zwischen zwei Menschen begleiten; bei festgefahrenen Mustern, Vertrauensbruch oder Trennungsgedanken ersetzen sie keine Paarberatung.',
       readMin: 7,
       sections: [
@@ -909,8 +909,8 @@ export const ARTICLES: Article[] = [
     },
     en: {
       title: 'Talking about relationship problems with ChatGPT: what AI can do and where it stops',
-      metaTitle: 'Relationship Problems and ChatGPT: Benefits and Limits | Brandt',
-      metaDesc: 'More and more people ask ChatGPT for relationship advice. Where AI genuinely helps, where it becomes dangerously one-sided, and when you need real support. With example prompts.',
+      metaTitle: 'Relationship Problems & ChatGPT: Pros and Limits | Brandt',
+      metaDesc: 'More people ask ChatGPT for relationship advice. Where AI helps, where it becomes one-sided and when you need real support. With example prompts.',
       lead: 'ChatGPT and other AI assistants can help you sort your thoughts, prepare a difficult conversation or understand ideas from couples research. But they only ever hear one side, tend to agree with you and cannot guide a conversation between two people; with stuck patterns, broken trust or thoughts of separation they do not replace couples counselling.',
       readMin: 7,
       sections: [
@@ -991,7 +991,7 @@ export const ARTICLES: Article[] = [
     de: {
       title: 'Wann ist es für Paartherapie zu spät? Ehrliche Zeichen und was dann noch geht',
       metaTitle: 'Wann ist es für Paartherapie zu spät? | Brandt',
-      metaDesc: 'Ist es für Paartherapie zu spät? Woran ihr erkennt, dass noch etwas möglich ist, welche Warnzeichen ernst sind und was ihr tun könnt, wenn einer schon zweifelt.',
+      metaDesc: 'Ist es für Paartherapie zu spät? Woran ihr erkennt, dass noch etwas möglich ist, welche Warnzeichen ernst sind und was hilft, wenn einer zweifelt.',
       lead: 'Für Paartherapie ist es selten zu spät, solange beide bereit sind, wenigstens ehrlich hinzuschauen, auch wenn einer von euch schon zweifelt. Wirklich schwierig wird es, wenn Verachtung den Alltag bestimmt, einer innerlich längst gegangen ist, eine Affäre weiterläuft oder es Gewalt gibt; dann geht es zuerst um Sicherheit und Klarheit, nicht um Übungen.',
       readMin: 8,
       sections: [
@@ -1070,7 +1070,7 @@ export const ARTICLES: Article[] = [
     en: {
       title: 'Is it too late for couples therapy? Honest signs and what is still possible',
       metaTitle: 'Is It Too Late for Couples Therapy? | Brandt',
-      metaDesc: 'Is it too late for couples therapy? How to tell if there is still something to work with, which warning signs are serious and what to do if one partner doubts.',
+      metaDesc: 'Is it too late for couples therapy? How to tell if there is still something to work with, which warning signs matter and what helps if one partner doubts.',
       lead: 'It is rarely too late for couples therapy, as long as both of you are willing to at least look honestly at where you are, even if one of you already has doubts. It becomes genuinely difficult when contempt runs the relationship, one partner has already left inwardly, an affair is ongoing or there is violence; then safety and clarity come first, not exercises.',
       readMin: 8,
       sections: [
@@ -1157,7 +1157,7 @@ export const ARTICLES: Article[] = [
     de: {
       title: 'Paartherapie oder Trennung? Wie ihr ehrlich entscheidet',
       metaTitle: 'Paartherapie oder Trennung? Ehrlich entscheiden | Brandt',
-      metaDesc: 'Paartherapie oder Trennung? Welche Fragen Klarheit geben, was Paarberatung klären kann, was das für Kinder heißt und wann eine Trennung die sicherere Wahl ist.',
+      metaDesc: 'Paartherapie oder Trennung? Fragen, die Klarheit geben, was Paarberatung klären kann, was das für Kinder heißt und wann Trennung sicherer ist.',
       lead: 'Ob Paartherapie oder Trennung der richtige Weg ist, lässt sich selten in einem Moment entscheiden, sondern am besten mit etwas Abstand, ehrlichen Fragen und einer festen Frist. Paarberatung lohnt sich vor allem, wenn noch Respekt da ist und beide bereit sind, hinzuschauen; bei Gewalt, Angst oder Kontrolle ist dagegen die Trennung oder zumindest räumlicher Abstand oft die sicherere Wahl.',
       readMin: 8,
       sections: [
@@ -1238,7 +1238,7 @@ export const ARTICLES: Article[] = [
     en: {
       title: 'Couples therapy or break up? How to decide honestly',
       metaTitle: 'Couples Therapy or Break Up? How to Decide | Brandt',
-      metaDesc: 'Couples therapy or break up? The questions that bring clarity, what counselling can clarify, what it means for children and when leaving is the safer choice.',
+      metaDesc: 'Couples therapy or break up? Questions that bring clarity, what counselling can do, what it means for children and when leaving is the safer choice.',
       lead: 'Whether couples therapy or a break-up is the right path is rarely something you can decide in one moment; it is best decided with some distance, honest questions and a fixed time frame. Counselling is most worthwhile when there is still respect and both of you are willing to look; with violence, fear or control, separating or at least creating physical distance is often the safer choice.',
       readMin: 8,
       sections: [
@@ -1505,7 +1505,7 @@ export const ARTICLES: Article[] = [
     de: {
       title: 'Paartherapie online: Wirkt das genauso gut? Studienlage, Ablauf, Erfahrungen',
       metaTitle: 'Paartherapie online: Wirkt das genauso gut? | Brandt',
-      metaDesc: 'Wirkt Paartherapie per Video so gut wie in der Praxis? Was Studien zeigen, wie eine Online-Sitzung abläuft, Vor- und Nachteile und für wen online weniger passt.',
+      metaDesc: 'Wirkt Paartherapie per Video so gut wie in der Praxis? Was Studien zeigen, wie eine Online-Sitzung abläuft und für wen online weniger passt.',
       lead: 'Nach heutigem Forschungsstand wirkt Paartherapie per Video für die meisten Paare ähnlich gut wie im Praxisraum: Studien finden vergleichbare Verbesserungen bei Beziehungszufriedenheit und Wohlbefinden. Die Datenlage ist kleiner als bei Präsenzsitzungen, und bei akuten Krisen oder Gewalt in der Beziehung ist online nicht die richtige Form.',
       readMin: 8,
       sections: [
@@ -1931,7 +1931,7 @@ export const ARTICLES: Article[] = [
     de: {
       title: 'Immer derselbe Streit: warum Konflikte eskalieren und was wirklich hilft',
       metaTitle: 'Immer derselbe Streit? Was wirklich hilft | Brandt',
-      metaDesc: 'Immer der gleiche Streit in der Beziehung? Warum sich Konflikte wiederholen, was darunter liegt und wie ihr den nächsten Streit anders führt. In 7 Schritten.',
+      metaDesc: 'Immer der gleiche Streit? Warum sich Konflikte wiederholen, was darunter liegt und wie ihr den nächsten Streit anders führt. In 7 Schritten.',
       lead: 'Wenn ihr immer wieder über dasselbe streitet, geht es meist um ein Dauerthema, das aus unterschiedlichen Persönlichkeiten und Bedürfnissen entsteht und sich nicht endgültig lösen lässt; nach der Gottman-Forschung betrifft das etwa zwei Drittel aller Paarkonflikte. Was hilft, ist deshalb nicht, den Streit zu gewinnen, sondern das Bedürfnis dahinter zu verstehen, sanft zu beginnen, bei Überflutung eine Pause von mindestens 20 Minuten zu machen und Reparaturversuche anzunehmen.',
       readMin: 8,
       sections: [

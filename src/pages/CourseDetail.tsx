@@ -70,7 +70,7 @@ export default function CourseDetail() {
         >
           <img
             src={courseIllustration(course.slug)}
-            alt=""
+            alt={lang === 'de' ? `Illustration zum Themenkurs „${t.title}“` : `Illustration for the themed course "${t.title}"`}
             className="absolute inset-0 h-full w-full object-contain"
           />
         </div>

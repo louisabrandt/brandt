@@ -70,7 +70,7 @@ export const COURSES: Course[] = [
       title: 'Vertrauen wieder aufbauen',
       tag: 'Nach Verrat oder langsamer Erosion',
       description:
-        'Wie Vertrauen wirklich bricht, und die konkrete, schrittweise Arbeit, die es wieder aufbaut: Verantwortung übernehmen, sich einstimmen und Sicherheit neu verdienen.',
+        'Wie Vertrauen bricht und wie es Schritt für Schritt wieder wächst: Verantwortung übernehmen, sich einstimmen und Sicherheit neu verdienen.',
       intro:
         'Vertrauen bricht selten in einem einzigen Moment. Manchmal erodiert es durch kleine, unreparierte Risse, manchmal zerbricht es auf einmal, und in beiden Fällen muss es bewusst wieder aufgebaut werden. Dieser Kurs zeigt, wie Vertrauen wirklich funktioniert, und geht den Weg zurück: ehrliche Verantwortung übernehmen, sich einstimmen lernen und langsam Sicherheit neu verdienen, für die verletzte und für die verletzende Seite.',
       learn: [

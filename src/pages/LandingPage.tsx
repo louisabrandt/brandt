@@ -74,7 +74,7 @@ export default function LandingPage({ which }: { which: LandingKey }) {
               </p>
             </div>
             <div className="relative aspect-square md:aspect-[4/5] rounded-2xl overflow-hidden" style={{ backgroundColor: '#78744a' }}>
-              <img src={c.image} alt="" className="absolute inset-0 h-full w-full object-cover" />
+              <img src={c.image} alt={`Illustration: ${c.heading}`} className="absolute inset-0 h-full w-full object-cover" />
             </div>
           </div>
         </section>

@@ -1,7 +1,8 @@
 // Build-time prerender: render every page in both languages (German at the
 // root, English under /en) to its own static HTML, with per-page and
 // per-language title/description/canonical/hreflang and the right <html lang>.
-import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 
 const BASE = 'https://louisabrandt.com'
 const LANGS = ['de', 'en']
@@ -42,89 +43,89 @@ const canonicalFor = (base, lang) => {
 const META = {
   de: {
     '/': {
-      title: 'Louisa Brandt | Paartherapie & Beziehungscoaching, online & in Paphos',
-      desc: 'Paartherapie und Beziehungscoaching mit Louisa Brandt, M.Sc., auf Deutsch und Englisch. Weltweit online und persönlich in Paphos (Zypern), besonders für deutsch- und englischsprachige Paare und Expats auf Zypern.',
+      title: 'Louisa Brandt | Paartherapie online & in Paphos, Zypern',
+      desc: 'Paartherapie und Beziehungscoaching mit Louisa Brandt, M.Sc., auf Deutsch und Englisch. Online weltweit und persönlich in Paphos auf Zypern.',
     },
     '/about': {
-      title: 'Louisa Brandt: Beziehungscoach & Paarberaterin in Paphos und online',
-      desc: 'Louisa Brandt, M.Sc. Psychologie: wer ich bin und wie ich mit Paaren und Einzelnen arbeite. Bindung, Emotionsregulation, Gottman-Methode und Ansätze aus der Sexualtherapie, ohne Fachjargon. Weltweit online, persönlich in Paphos auf Zypern.',
+      title: 'Über Louisa Brandt: Paarberatung & Beziehungscoaching',
+      desc: 'Louisa Brandt, M.Sc. Psychologie: wie ich mit Paaren und Einzelnen arbeite, mit Gottman-Methode und Ansätzen aus der Sexualtherapie. Online und in Paphos.',
     },
     '/coaching': {
-      title: 'Coaching mit Louisa Brandt — Paare & Einzelne',
-      desc: '1:1-Beziehungscoaching: Sitzungen, Preise, 5er-Karte und was dich erwartet. Die Gottman-Methode verbunden mit Ansätzen aus der Sexualtherapie. Weltweit online oder persönlich in Paphos auf Zypern.',
+      title: 'Coaching mit Louisa Brandt: Preise & Ablauf',
+      desc: 'Beziehungscoaching für Paare und Einzelne: Paarsitzung 180 €, Einzelsitzung 140 €, 5er-Karte. Online oder in Paphos. Das Kennenlernen ist kostenlos.',
     },
     '/courses': {
-      title: 'Themenkurse — Beziehungs-Psychoedukation | Brandt',
-      desc: 'Fokussierte, evidenzbasierte Kurse zu den Mustern, die Beziehungen prägen. Mach das kurze Quiz und finde deinen Themenkurs. Für Einzelne oder Paare, online.',
+      title: 'Themenkurse für Paare & Einzelne | Brandt',
+      desc: 'Themenkurse zu Streit, Nähe, Vertrauen und Begehren: 90 Minuten live und online mit Louisa Brandt, für Einzelne (150 €) oder Paare (220 €).',
     },
     '/rela': {
-      title: 'RELA by Brandt — die App für deine Beziehung',
-      desc: 'RELA ist die App zu meiner Arbeit: kurze Fragebögen und kleine Übungen, angelehnt an die Gottman-Forschung. Für Einzelne und Paare, kostenlos starten, im Browser oder als App auf dem Handy.',
+      title: 'RELA by Brandt: die App für deine Beziehung',
+      desc: 'RELA ist die App zu meiner Arbeit: kurze Fragebögen und kleine Übungen, angelehnt an die Gottman-Forschung. Für Einzelne und Paare, kostenlos starten.',
     },
     '/paartherapie-zypern': {
-      title: 'Paartherapie in Paphos, Zypern | auf Deutsch & Englisch | Brandt',
-      desc: 'Paartherapie und Paarberatung in Paphos auf Deutsch und Englisch, mit Louisa Brandt, M.Sc. Psychologie. Persönlich in Paphos (Peyia, Coral Bay, Polis), online für ganz Zypern. Preise, Ablauf, kostenloses Kennenlernen.',
+      title: 'Paartherapie in Paphos, Zypern, auf Deutsch | Brandt',
+      desc: 'Paartherapie und Paarberatung in Paphos auf Deutsch und Englisch mit Louisa Brandt, M.Sc. Psychologie. Persönlich oder online, auch abends.',
     },
     '/paartherapie-online': {
-      title: 'Paartherapie online auf Deutsch | per Video, weltweit | Brandt',
-      desc: 'Paartherapie online auf Deutsch: Paarberatung per Video für Paare und Einzelne in Deutschland, Österreich, der Schweiz und weltweit. Gottman-Methode und Ansätze aus der Sexualtherapie, ohne Wartezeit. Kostenloses Kennenlernen.',
+      title: 'Paartherapie online auf Deutsch, per Video | Brandt',
+      desc: 'Paartherapie online auf Deutsch: Paarberatung per Video für Paare und Einzelne in Deutschland, Österreich, der Schweiz und weltweit, auch abends.',
     },
     '/paartherapie-gottman-methode': {
-      title: 'Paartherapie nach der Gottman-Methode | online auf Deutsch & Paphos | Brandt',
-      desc: 'Paartherapie und Paarberatung mit der Gottman-Methode, online per Video auf Deutsch (auch abends) und persönlich in Paphos, Zypern. Vier Muster, Reparatur, Dauerthemen: so arbeite ich. Kostenloses Kennenlernen.',
+      title: 'Paartherapie nach Gottman, online & in Paphos | Brandt',
+      desc: 'Paartherapie mit der Gottman-Methode, online auf Deutsch und persönlich in Paphos, Zypern. Auch abends. Kostenloses Kennenlernen, 30 Minuten.',
     },
     '/paartherapie-lust-sexualitaet': {
-      title: 'Lust & Sexualität in der Beziehung: Paarberatung online | Brandt',
-      desc: 'Unterschiedliches Begehren, wenig Lust, Sex als Streitthema? Paarberatung mit Gottman-Methode und Ansätzen aus der Sexualtherapie, online auf Deutsch (auch abends) und in Paphos. Diskret, kostenloses Kennenlernen.',
+      title: 'Lust & Sexualität in der Beziehung: Paarberatung | Brandt',
+      desc: 'Unterschiedliches Begehren oder wenig Lust? Paarberatung mit Gottman-Methode und Ansätzen aus der Sexualtherapie, online auf Deutsch oder in Paphos.',
     },
     '/contact': {
-      title: 'Kontakt & Buchung — Paartherapie Zypern | Brandt',
-      desc: 'Buche ein Erstgespräch mit Louisa Brandt. Unverbindlich, vertraulich ab der ersten Nachricht. Weltweit online oder persönlich in Paphos (Zypern), auf Deutsch und Englisch.',
+      title: 'Kontakt & Buchung | Louisa Brandt',
+      desc: 'Kostenloses Kennenlernen mit Louisa Brandt buchen: 30 Minuten, unverbindlich und vertraulich. Online auf Deutsch oder Englisch oder in Paphos.',
     },
-    courseSuffix: (title) => `${title} — ein Brandt-Kurs`,
+    courseSuffix: (title) => `${title}: Themenkurs | Brandt`,
   },
   en: {
     '/': {
-      title: 'Louisa Brandt | Couples Therapy & Relationship Coaching, Cyprus & Online',
-      desc: 'Couples therapy and relationship coaching with Louisa Brandt, M.Sc., in English and German. Online worldwide and in person in Paphos, Cyprus, especially for English- and German-speaking couples and expats in Cyprus.',
+      title: 'Louisa Brandt | Couples Therapy in Cyprus & Online',
+      desc: 'Couples therapy and relationship coaching with Louisa Brandt, M.Sc., in English and German. Online worldwide and in person in Paphos, Cyprus.',
     },
     '/about': {
-      title: 'Louisa Brandt: relationship coach & couples counsellor in Paphos and online',
-      desc: 'Louisa Brandt, M.Sc. Psychology: who I am and how I work with couples and individuals. Attachment, emotional regulation, the Gottman Method and approaches from sex therapy, without the jargon. Online worldwide, and in person in Paphos, Cyprus.',
+      title: 'About Louisa Brandt: Couples Counselling & Coaching',
+      desc: 'Louisa Brandt, M.Sc. Psychology: how I work with couples and individuals, with the Gottman Method and sex therapy approaches. Online and in Paphos, Cyprus.',
     },
     '/coaching': {
-      title: 'Coaching with Louisa Brandt — couples & individuals',
-      desc: 'One-to-one relationship coaching: sessions, prices, the 5-session card and what to expect. The Gottman Method integrated with approaches from sex therapy. Online worldwide, or in person in Paphos, Cyprus.',
+      title: 'Coaching with Louisa Brandt: Prices & Process',
+      desc: 'Relationship coaching for couples and individuals: couple session €180, individual €140, 5-session card. Online or in Paphos. The intro call is free.',
     },
     '/courses': {
-      title: 'Themed Courses — relationship psychoeducation | Brandt',
-      desc: 'Focused, evidence-based courses on the patterns that shape relationships. Take the short quiz to find your fit. For individuals or couples, online.',
+      title: 'Themed Courses for Couples & Individuals | Brandt',
+      desc: 'Themed courses on conflict, closeness, trust and desire: 90 minutes live and online with Louisa Brandt, for individuals (€150) or couples (€220).',
     },
     '/rela': {
-      title: 'RELA by Brandt — the app for your relationship',
-      desc: 'RELA is the app that goes with my work: short questionnaires and small exercises drawing on the Gottman research. For individuals and couples, free to start, in your browser or as an app on your phone.',
+      title: 'RELA by Brandt: the app for your relationship',
+      desc: 'RELA is the app that goes with my work: short questionnaires and small exercises based on Gottman research. For individuals and couples, free to start.',
     },
     '/paartherapie-zypern': {
-      title: 'Couples Therapy & Relationship Coach in Paphos, Cyprus | English & German | Brandt',
-      desc: 'Couples therapy, marriage counselling and relationship coaching in Paphos in English and German. German-speaking relationship coach Louisa Brandt, M.Sc. Psychology. In person in Paphos, online across Cyprus, evenings too. Free intro call.',
+      title: 'Couples Therapy in Paphos, Cyprus (English & German)',
+      desc: 'Couples therapy and counselling in Paphos in English and German with Louisa Brandt, M.Sc. Psychology. In person or online, evenings too. Free intro call.',
     },
     '/paartherapie-online': {
-      title: 'Online Couples Therapy in English & German | by video, worldwide | Brandt',
-      desc: 'Online couples therapy and counselling by video, in English and German, for couples and individuals worldwide, especially expats and binational couples. Gottman Method and approaches from sex therapy. Free intro call.',
+      title: 'Online Couples Therapy in English & German | Brandt',
+      desc: 'Online couples therapy by video in English and German, for couples and individuals worldwide, especially expats. Gottman Method. Free intro call.',
     },
     '/paartherapie-gottman-methode': {
-      title: 'Gottman Method Couples Therapy | Online in English & German, Paphos | Brandt',
-      desc: 'Couples therapy and counselling with the Gottman Method, online by video in English and German (evenings included) and in person in Paphos, Cyprus. Four Horsemen, repair, perpetual problems: how I work. Free intro call.',
+      title: 'Gottman Method Couples Therapy, Online & Paphos | Brandt',
+      desc: 'Couples therapy with the Gottman Method, online in English or German and in person in Paphos, Cyprus. Evenings available. Free 30-minute intro call.',
     },
     '/paartherapie-lust-sexualitaet': {
-      title: 'Desire & Sex in Relationships: Couples Counselling Online | Brandt',
-      desc: 'Desire differences, low desire, sex as a battleground? Couples counselling with the Gottman Method and sex therapy approaches, online in English and German (evenings too) and in Paphos. Free intro call.',
+      title: 'Desire & Sex in Relationships: Couples Counselling | Brandt',
+      desc: 'Desire differences or low desire? Couples counselling with the Gottman Method and sex therapy approaches, online in English or German, or in Paphos.',
     },
     '/contact': {
-      title: 'Contact & booking — Couples Therapy Cyprus | Brandt',
-      desc: 'Book a first conversation with Louisa Brandt. No obligation, confidential from the first message. Online worldwide, or in person in Paphos, Cyprus, in English and German.',
+      title: 'Contact & Booking | Louisa Brandt',
+      desc: 'Book a free 30-minute intro call with Louisa Brandt: no obligation, confidential. Online in English or German, or in person in Paphos, Cyprus.',
     },
-    courseSuffix: (title) => `${title} — a Brandt course`,
+    courseSuffix: (title) => `${title}: Themed Course | Brandt`,
   },
 }
 
@@ -140,6 +141,11 @@ const withHead = (html, { base, lang, title, desc }) => {
   h = swap(h, /<meta\s+property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(title)}" />`)
   h = swap(h, /<meta\s+property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(desc)}" />`)
   h = swap(h, /<meta\s+property="og:locale"[^>]*>/, `<meta property="og:locale" content="${lang === 'de' ? 'de_DE' : 'en_US'}" />`)
+  h = swap(
+    h,
+    /<meta\s+property="og:image:alt"[^>]*>/,
+    `<meta property="og:image:alt" content="${lang === 'de' ? 'Louisa Brandt, Paartherapie und Beziehungscoaching auf Deutsch und Englisch, online und in Paphos' : 'Louisa Brandt, couples therapy and relationship coaching in English and German, online and in Paphos'}" /><meta property="og:locale:alternate" content="${lang === 'de' ? 'en_US' : 'de_DE'}" />`,
+  )
   h = swap(h, /<meta\s+name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(title)}" />`)
   h = swap(h, /<meta\s+name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(desc)}" />`)
   // hreflang alternates (both languages + x-default = German).
@@ -174,7 +180,9 @@ const withProfilePage = (html, base, lang) => {
   })
 }
 
+const PAGE_HTML = new Map()
 const writePage = (routePath, html) => {
+  PAGE_HTML.set(routePath, html)
   if (routePath === '/') {
     writeFileSync(indexPath, html)
   } else {
@@ -203,7 +211,7 @@ for (const lang of LANGS) {
       )
     }
     writePage(routePath, html)
-    urls.push({ loc: canonicalFor(base, lang), priority: base === '/' || LANDING_BASES.includes(base) ? '1.0' : '0.8' })
+    urls.push({ base, lang, loc: canonicalFor(base, lang), priority: base === '/' || LANDING_BASES.includes(base) ? '1.0' : '0.8' })
   }
 
   // Course detail pages.
@@ -228,7 +236,7 @@ for (const lang of LANGS) {
     html = swap(html, /<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${jsonld}</script>`)
     html = inject(html, render(routePath))
     writePage(routePath, html)
-    urls.push({ loc: canonical, priority: '0.7' })
+    urls.push({ base, lang, loc: canonical, priority: '0.7' })
   }
 }
 
@@ -237,7 +245,7 @@ for (const lang of LANGS) {
   const g = GUIDE_INDEX[lang]
   const indexPath = localize('/ratgeber', lang)
   writePage(indexPath, inject(withHead(withoutHomeFaq(template, '/ratgeber'), { base: '/ratgeber', lang, title: g.metaTitle, desc: g.metaDesc }), render(indexPath)))
-  urls.push({ loc: canonicalFor('/ratgeber', lang), priority: '0.7' })
+  urls.push({ base: '/ratgeber', lang, loc: canonicalFor('/ratgeber', lang), priority: '0.7' })
   for (const article of ARTICLES) {
     const base = `/ratgeber/${article.slug}`
     const routePath = localize(base, lang)
@@ -246,19 +254,39 @@ for (const lang of LANGS) {
     html = swap(html, /<meta\s+property="og:type"[^>]*>/, '<meta property="og:type" content="article" />')
     html = html.replace('</head>', `<meta property="article:published_time" content="${article.published}" /><meta property="article:modified_time" content="${article.updated}" /></head>`)
     writePage(routePath, inject(html, render(routePath)))
-    urls.push({ loc: canonicalFor(base, lang), priority: '0.8' })
+    urls.push({ base, lang, loc: canonicalFor(base, lang), priority: '0.8', updated: article.updated })
   }
 }
 
-// sitemap.xml
+// sitemap.xml: hreflang alternates per URL and a real lastmod per page.
+// lastmod only moves when a page's rendered HTML changes (hash stored in sitemap-lastmod.json,
+// which is committed, so Netlify builds keep the dates of unchanged pages).
 const today = new Date().toISOString().slice(0, 10)
+const LASTMOD_FILE = new URL('./sitemap-lastmod.json', import.meta.url)
+const lastmodStore = existsSync(LASTMOD_FILE) ? JSON.parse(readFileSync(LASTMOD_FILE, 'utf8')) : {}
+const pageHash = (routePath) =>
+  createHash('sha1')
+    .update((PAGE_HTML.get(routePath) ?? '').replace(/\/assets\/[^"'\s)]+/g, '/assets/x'))
+    .digest('hex')
+for (const u of urls) {
+  const hash = pageHash(localize(u.base, u.lang))
+  const prev = lastmodStore[u.loc]
+  if (!prev) lastmodStore[u.loc] = { hash, date: u.updated && u.updated <= today ? u.updated : today }
+  else if (prev.hash !== hash) lastmodStore[u.loc] = { hash, date: today }
+  u.lastmod = lastmodStore[u.loc].date
+}
+writeFileSync(LASTMOD_FILE, JSON.stringify(Object.fromEntries(Object.entries(lastmodStore).sort()), null, 1) + '\n')
 const sitemap =
   '<?xml version="1.0" encoding="UTF-8"?>\n' +
-  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
   urls
     .map(
       (u) =>
-        `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`,
+        `  <url>\n    <loc>${u.loc}</loc>\n` +
+        `    <xhtml:link rel="alternate" hreflang="de" href="${canonicalFor(u.base, 'de')}" />\n` +
+        `    <xhtml:link rel="alternate" hreflang="en" href="${canonicalFor(u.base, 'en')}" />\n` +
+        `    <xhtml:link rel="alternate" hreflang="x-default" href="${canonicalFor(u.base, 'de')}" />\n` +
+        `    <lastmod>${u.lastmod}</lastmod>\n    <priority>${u.priority}</priority>\n  </url>`,
     )
     .join('\n') +
   '\n</urlset>\n'
