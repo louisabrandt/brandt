@@ -477,8 +477,8 @@ export const ARTICLES: Article[] = [
     de: {
       title: 'Was kostet Paartherapie? Preise in Deutschland, Österreich und der Schweiz, Krankenkasse und kostenlose Angebote',
       metaTitle: 'Was kostet Paartherapie? Preise & Krankenkasse | Brandt',
-      metaDesc: 'Paartherapie kostet privat meist 80 bis 160 € pro Sitzung. Was Kassen in DE, AT und CH zahlen, wo es kostenlose Paarberatung gibt und meine Preise.',
-      lead: 'Eine Sitzung Paartherapie oder Paarberatung kostet bei freien Praxen in Deutschland und Österreich meist etwa 80 bis 160 Euro, in der Schweiz etwa 150 bis 250 Franken. Die Krankenkassen zahlen reine Paarberatung in keinem der drei Länder; kostenlos oder günstig ist sie bei kirchlichen und öffentlichen Beratungsstellen, in Österreich bei rund 400 staatlich geförderten Familienberatungsstellen.',
+      metaDesc: 'Paartherapie kostet privat meist 100 bis 200 € pro Sitzung. Was Kassen in DE, AT und CH zahlen, wo es kostenlose Paarberatung gibt und meine Preise.',
+      lead: 'Eine Sitzung Paartherapie oder Paarberatung kostet bei freien Praxen in Deutschland und Österreich meist etwa 100 bis 200 Euro, je nach Dauer (50 bis 90 Minuten) und Stadt, in der Schweiz etwa 150 bis 250 Franken. Die Krankenkassen zahlen reine Paarberatung in keinem der drei Länder; kostenlos oder günstig ist sie bei kirchlichen und öffentlichen Beratungsstellen, in Österreich bei rund 400 staatlich geförderten Familienberatungsstellen.',
       readMin: 9,
       toc: true,
       sections: [
@@ -490,21 +490,21 @@ export const ARTICLES: Article[] = [
           table: {
             head: ['Land', 'Private Paartherapie oder Paarberatung', 'Kostenlos oder günstig', 'Krankenkasse'],
             rows: [
-              ['Deutschland', 'etwa 80 bis 160 € pro Sitzung', 'Ehe-, Familien- und Lebensberatung von Kirchen, Verbänden und Kommunen, oft kostenfrei oder gegen Spende; Online-Paarberatung der Caritas kostenfrei', 'zahlt keine Paarberatung'],
-              ['Österreich', 'etwa 70 bis 160 € pro Einheit', 'rund 400 geförderte Familien- und Partnerberatungsstellen, kostenlos und anonym, teils online', 'kein Zuschuss für Paarberatung, nur bei krankheitswertiger Störung'],
+              ['Deutschland', 'etwa 100 bis 200 € pro Sitzung, in Großstädten bis 250 €', 'Ehe-, Familien- und Lebensberatung von Kirchen, Verbänden und Kommunen, oft kostenfrei oder gegen Spende; Online-Paarberatung der Caritas kostenfrei', 'zahlt keine Paarberatung'],
+              ['Österreich', 'etwa 80 bis 200 € pro Einheit', 'rund 400 geförderte Familien- und Partnerberatungsstellen, kostenlos und anonym, teils online', 'kein Zuschuss für Paarberatung, nur bei krankheitswertiger Störung'],
               ['Schweiz', 'etwa CHF 150 bis 250 pro Stunde', 'subventionierte Paarberatung mit Tarif nach Einkommen, in Zürich CHF 60 bis 240 pro Stunde', 'Grundversicherung zahlt keine Paarberatung bei Beziehungskonflikten'],
             ],
-            note: 'Die Preisspannen für private Angebote sind eigene Schätzungen auf Grundlage veröffentlichter Praxispreise. In keinem der drei Länder gibt es eine offizielle Erhebung oder Honorarempfehlung. Stand: Dezember 2026.',
+            note: 'Die Preisspannen für private Angebote beruhen auf veröffentlichten Preisen von Praxen und Online-Anbieter*innen (siehe Quellen). Eine offizielle Erhebung oder Honorarempfehlung gibt es in keinem der drei Länder. Stand: Dezember 2026.',
           },
           after: [
-            'Zur Orientierung in Deutschland: Eine 50-minütige Einzel-Psychotherapie kostet nach der amtlichen Gebührenordnung beim üblichen 2,3-fachen Satz rund 100 Euro. Paarberatung und Beziehungscoaching sind daran nicht gebunden und werden frei vereinbart. In Großstädten und bei längeren Sitzungen liegen die Preise oft über den genannten Spannen.',
+            'Zur Orientierung in Deutschland: Eine 50-minütige Einzel-Psychotherapie kostet nach der amtlichen Gebührenordnung beim üblichen 2,3-fachen Satz rund 100 Euro. Paarberatung und Beziehungscoaching sind daran nicht gebunden und werden frei vereinbart. Wer Preise vergleicht, sollte deshalb immer auf die Dauer schauen: Viele Praxen rechnen 60 oder 90 Minuten ab, andere 50.',
           ],
         },
         {
           h: 'Was den Preis bestimmt',
           p: [
             'Die Preise hängen vor allem von drei Dingen ab: wie lang eine Sitzung dauert (meist 50 bis 90 Minuten), wo die Praxis liegt (in Großstädten ist es teurer) und welche Ausbildung dahintersteht. Online-Sitzungen kosten bei vielen Anbieter*innen ähnlich viel wie Termine vor Ort, ihr spart aber Anfahrt und Babysitter.',
-            'Achtet beim Vergleichen auf die Dauer: 120 Euro für 50 Minuten sind etwas anderes als 120 Euro für 90 Minuten. Fragt auch nach Ausfallregeln, denn die meisten Praxen berechnen kurzfristig abgesagte Termine.',
+            'Mindestens genauso wichtig wie der Preis ist die Passung. Die Forschung zu Therapie und Beratung zeigt immer wieder, wie viel von der Arbeitsbeziehung abhängt. Nutzt deshalb ein kostenloses Erstgespräch, um herauszufinden, ob ihr euch bei der Person gut aufgehoben fühlt. Fragt auch nach Ausfallregeln, denn die meisten Praxen berechnen kurzfristig abgesagte Termine.',
           ],
         },
         {
@@ -542,27 +542,30 @@ export const ARTICLES: Article[] = [
         {
           h: 'Wie viele Sitzungen braucht ein Paar?',
           p: [
-            'Das hängt davon ab, womit ihr kommt. Manche Paare brauchen drei oder vier Sitzungen, um ein festgefahrenes Thema zu sortieren. Bei tieferen Mustern oder nach einem Vertrauensbruch sind es eher acht bis zwölf Sitzungen über einige Monate. Am Anfang sehen wir uns meist alle ein bis zwei Wochen, später seltener.',
-            'Rechnet also realistisch mit einigen Sitzungen, nicht mit einer. Gleichzeitig muss niemand sich vorab auf ein großes Paket festlegen: Nach den ersten Terminen wisst ihr, ob die Arbeit euch weiterbringt.',
+            'Das hängt davon ab, womit ihr kommt. Manchmal reichen wenige Sitzungen, um ein festgefahrenes Thema zu sortieren. Bei tieferen Mustern oder nach einem Vertrauensbruch braucht es mehr Zeit. Wie oft ihr kommt, entscheidet ihr, je nachdem, was euch guttut und was in euren Alltag passt.',
+            'Niemand muss sich vorab auf ein großes Paket festlegen. Nach den ersten Terminen wisst ihr, ob die Arbeit euch weiterbringt, und könnt dann entscheiden, wie es weitergeht.',
           ],
         },
         {
           h: 'Was Paartherapie bei mir kostet',
+          p: [
+            'Bei mir startet ihr ohne Wartezeit und ohne Überweisung: Ihr bucht das kostenlose Kennenlernen online und sucht euch selbst einen Termin aus. Es wird nichts über die Krankenkasse abgerechnet, es entsteht also auch keine Diagnose in einer Kassenakte.',
+          ],
           list: [
             { t: 'Kennenlernen: kostenlos', d: '30 Minuten online, unverbindlich. Wir klären, worum es euch geht und ob die Zusammenarbeit passt.' },
-            { t: 'Paarsitzung: 180 €', d: '50 Minuten, online per Video auf Deutsch oder Englisch oder persönlich in Paphos auf Zypern.' },
+            { t: 'Themenkurs: 220 € als Paar / 150 € einzeln', d: '90 Minuten live online zu einem Thema wie Streit, Nähe oder Begehren. Der günstigste Einstieg, ohne sich festzulegen.' },
+            { t: '5er-Karte: 820 € als Paar / 640 € einzeln', d: 'Fünf Sitzungen, also 164 € pro Paarsitzung. Flexibel in eurem Rhythmus einlösbar und 12 Monate gültig. Nicht genutzte Sitzungen werden erstattet.' },
+            { t: 'Einzelne Paarsitzung: 180 €', d: '50 Minuten, online per Video auf Deutsch oder Englisch oder persönlich in Paphos auf Zypern.' },
             { t: 'Einzelsitzung: 140 €', d: '50 Minuten, zum Beispiel wenn dein Partner oder deine Partnerin noch nicht mitkommen möchte.' },
-            { t: 'Themenkurs: 150 € einzeln / 220 € als Paar', d: '90 Minuten live online zu einem Thema wie Streit, Nähe oder Begehren. Ein guter Einstieg, ohne sich festzulegen.' },
-            { t: '5er-Karte: 640 € einzeln / 820 € als Paar', d: 'Fünf Sitzungen, flexibel in eurem Rhythmus einlösbar und 12 Monate gültig. Nicht genutzte Sitzungen werden erstattet.' },
           ],
           after: [
-            'Die Preise sind Endpreise, es wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung nach § 19 UStG). Meine Arbeit ist strukturiertes Beziehungscoaching und Paarberatung: keine Diagnosen, keine Behandlung psychischer Erkrankungen, daher auch keine Abrechnung über die Krankenkasse.',
+            'Wer nach einem Themenkurs weitermachen möchte, bekommt die erste Sitzung innerhalb von 60 Tagen geschenkt. Die Preise sind Endpreise, es wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung nach § 19 UStG). Meine Arbeit ist strukturiertes Beziehungscoaching und Paarberatung: keine Diagnosen, keine Behandlung psychischer Erkrankungen.',
           ],
           link: { label: 'Beziehungscoaching oder Paartherapie: Was ist der Unterschied?', to: '/ratgeber/beziehungscoaching-oder-paartherapie' },
         },
       ],
       faq: [
-        { q: 'Was kostet eine Stunde Paartherapie?', a: 'Bei freien Praxen in Deutschland und Österreich meist etwa 80 bis 160 Euro pro Sitzung, in der Schweiz etwa 150 bis 250 Franken, in Großstädten auch mehr. Bei mir kostet eine Paarsitzung von 50 Minuten 180 Euro, online oder in Paphos.' },
+        { q: 'Was kostet eine Stunde Paartherapie?', a: 'Bei freien Praxen in Deutschland und Österreich meist etwa 100 bis 200 Euro pro Sitzung, je nach Dauer und Stadt, in der Schweiz etwa 150 bis 250 Franken. Bei mir kostet eine Paarsitzung 180 Euro, mit der 5er-Karte 164 Euro; das Kennenlernen ist kostenlos.' },
         { q: 'Übernimmt die Krankenkasse die Kosten?', a: 'Für reine Paarberatung nicht, weder in Deutschland noch in Österreich oder der Schweiz. Bezahlt oder bezuschusst wird Psychotherapie nur, wenn eine psychische Erkrankung behandelt wird.' },
         { q: 'Gibt es kostenlose Paarberatung?', a: 'Ja. In Deutschland bei kirchlichen und kommunalen Beratungsstellen und online bei der Caritas, in Österreich bei rund 400 geförderten Familienberatungsstellen, in der Schweiz bei Stellen mit Tarifen nach Einkommen. Oft gibt es Wartezeiten.' },
         { q: 'Kann man Paartherapie von der Steuer absetzen?', a: 'In der Regel nicht. Absetzbar ist Psychotherapie nur bei einer Erkrankung und mit einem amtsärztlichen Gutachten, das vor Beginn vorliegt.' },
@@ -575,6 +578,8 @@ export const ARTICLES: Article[] = [
         label: 'Mehr über Paartherapie online',
       },
       sources: [
+        { label: 'deinepaartherapieonline.de: Paartherapie online, Kosten und Preise von 19 Anbieter*innen (Stand November 2026)', url: 'https://deinepaartherapieonline.de/paartherapie-online/kosten/' },
+        { label: 'online-therapie-vergleich.de: Online-Paartherapie, Kosten und Anbieter (Stand November 2026)', url: 'https://online-therapie-vergleich.de/online-paartherapie/' },
         { label: 'Gemeinsamer Bundesausschuss: Psychotherapie-Richtlinie, § 1 Abs. 5 und § 27 Abs. 3 (Stand 2026)', url: 'https://www.g-ba.de/downloads/62-492-4157/PT-RL_2026-03-19_iK-2026-06-17.pdf' },
         { label: 'BARMER: Psychotherapie, wann übernimmt die Krankenkasse die Kosten?', url: 'https://www.barmer.de/gesundheit-verstehen/psyche/psychische-erkrankungen/kostenuebernahme-psychotherapie-1058416' },
         { label: '§ 64 Einkommensteuer-Durchführungsverordnung: Nachweis von Krankheitskosten', url: 'https://www.gesetze-im-internet.de/estdv_1955/__64.html' },
@@ -593,8 +598,8 @@ export const ARTICLES: Article[] = [
     en: {
       title: 'How much does couples therapy cost? Prices, insurance and free options in Germany, Austria, Switzerland and Cyprus',
       metaTitle: 'Couples Therapy Cost: Prices & Insurance | Brandt',
-      metaDesc: 'Private couples therapy usually costs about €80 to €160 a session in Germany and Austria. What insurance pays, where it is free, and my prices.',
-      lead: 'A private couples therapy or counselling session usually costs about €80 to €160 in Germany and Austria and about CHF 150 to 250 in Switzerland. Public health insurance does not pay for couples counselling in any of these countries; free or low-cost options exist through church-run and public counselling centres, and in Austria through around 400 state-funded family counselling centres.',
+      metaDesc: 'Private couples therapy usually costs about €100 to €200 a session in Germany and Austria. What insurance pays, where it is free, and my prices.',
+      lead: 'A private couples therapy or counselling session usually costs about €100 to €200 in Germany and Austria, depending on length (50 to 90 minutes) and city, and about CHF 150 to 250 in Switzerland. Public health insurance does not pay for couples counselling in any of these countries; free or low-cost options exist through church-run and public counselling centres, and in Austria through around 400 state-funded family counselling centres.',
       readMin: 9,
       toc: true,
       sections: [
@@ -606,21 +611,21 @@ export const ARTICLES: Article[] = [
           table: {
             head: ['Country', 'Private couples therapy or counselling', 'Free or low-cost', 'Health insurance'],
             rows: [
-              ['Germany', 'about €80 to €160 per session', 'church, charity and municipal counselling centres, often free or for a donation; Caritas online couples counselling is free', 'does not pay for couples counselling'],
-              ['Austria', 'about €70 to €160 per session', 'around 400 state-funded family and partnership counselling centres, free and anonymous, some online', 'no subsidy for couples counselling, only for a diagnosed disorder'],
+              ['Germany', 'about €100 to €200 per session, up to €250 in big cities', 'church, charity and municipal counselling centres, often free or for a donation; Caritas online couples counselling is free', 'does not pay for couples counselling'],
+              ['Austria', 'about €80 to €200 per session', 'around 400 state-funded family and partnership counselling centres, free and anonymous, some online', 'no subsidy for couples counselling, only for a diagnosed disorder'],
               ['Switzerland', 'about CHF 150 to 250 per hour', 'subsidised couples counselling with income-based fees, in Zurich CHF 60 to 240 per hour', 'basic insurance does not pay for counselling on relationship conflicts'],
             ],
-            note: 'Price ranges for private sessions are my own estimates based on published practice prices. None of the three countries has an official survey or fee recommendation. As of December 2026.',
+            note: 'Price ranges for private sessions are based on prices published by practices and online providers (see sources). None of the three countries has an official survey or fee recommendation. As of December 2026.',
           },
           after: [
-            'For orientation in Germany: a 50-minute individual psychotherapy session costs around €100 under the official fee schedule at the usual 2.3 rate. Couples counselling and relationship coaching are not bound by it and are priced freely. In big cities and for longer sessions, prices are often above these ranges.',
+            'For orientation in Germany: a 50-minute individual psychotherapy session costs around €100 under the official fee schedule at the usual 2.3 rate. Couples counselling and relationship coaching are not bound by it and are priced freely. When comparing prices, always check the length: many practices charge for 60 or 90 minutes, others for 50.',
           ],
         },
         {
           h: 'What drives the price',
           p: [
             'Prices mainly depend on three things: how long a session lasts (usually 50 to 90 minutes), where the practice is (big cities cost more) and the training behind it. Online sessions often cost about the same as in-person ones, but you save travel time and childcare.',
-            'When comparing, check the length: €120 for 50 minutes is not the same as €120 for 90 minutes. Ask about cancellation policies too, since most practices charge for late cancellations.',
+            'Fit matters at least as much as price. Research on therapy and counselling keeps showing how much depends on the working relationship. Use a free intro call to find out whether you feel in good hands. Ask about cancellation policies too, since most practices charge for late cancellations.',
           ],
         },
         {
@@ -658,27 +663,30 @@ export const ARTICLES: Article[] = [
         {
           h: 'How many sessions does a couple need?',
           p: [
-            'It depends on what you bring. Some couples need three or four sessions to sort out one stuck issue. Deeper patterns, or recovering after a breach of trust, usually take eight to twelve sessions over a few months. At first we tend to meet every one or two weeks, later less often.',
-            'So plan for a handful of sessions, not one. At the same time, nobody has to commit to a big package up front: after the first few meetings you will know whether the work is moving you forward.',
+            'It depends on what you bring. Sometimes a few sessions are enough to sort out one stuck issue. Deeper patterns, or recovering after a breach of trust, take more time. How often you come is up to you, depending on what helps and what fits your life.',
+            'Nobody has to commit to a big package up front. After the first few meetings you will know whether the work is moving you forward, and can decide how to continue.',
           ],
         },
         {
           h: 'What couples therapy with me costs',
+          p: [
+            'With me there is no waiting list and no referral: you book the free intro call online and pick a time yourself. Nothing is billed through health insurance, so no diagnosis ends up in an insurance file.',
+          ],
           list: [
             { t: 'Intro call: free', d: '30 minutes online, no obligation. We clarify what brings you and whether working together is a good fit.' },
-            { t: 'Couple session: €180', d: '50 minutes, online by video in English or German, or in person in Paphos, Cyprus.' },
+            { t: 'Themed course: €220 couple / €150 individual', d: '90 minutes live online on one topic such as conflict, closeness or desire. The most affordable first step, without committing.' },
+            { t: '5-session card: €820 couple / €640 individual', d: 'Five sessions, so €164 per couple session. Use them at your own rhythm within 12 months. Unused sessions are refunded.' },
+            { t: 'Single couple session: €180', d: '50 minutes, online by video in English or German, or in person in Paphos, Cyprus.' },
             { t: 'Individual session: €140', d: '50 minutes, for example if your partner is not ready to join yet.' },
-            { t: 'Themed course: €150 individual / €220 couple', d: '90 minutes live online on one topic such as conflict, closeness or desire. A good first step without committing.' },
-            { t: '5-session card: €640 individual / €820 couple', d: 'Five sessions to use at your own rhythm, valid for 12 months. Unused sessions are refunded.' },
           ],
           after: [
-            'Prices are final; no VAT is charged (small-business scheme). My work is structured relationship coaching and counselling: no diagnoses, no treatment of mental illness, and therefore no billing through health insurance.',
+            'If you continue after a themed course, your first session within 60 days is free. Prices are final; no VAT is charged (small-business scheme). My work is structured relationship coaching and counselling: no diagnoses, no treatment of mental illness.',
           ],
           link: { label: 'Relationship coaching or couples therapy: what is the difference?', to: '/ratgeber/beziehungscoaching-oder-paartherapie' },
         },
       ],
       faq: [
-        { q: 'How much is one hour of couples therapy?', a: 'With private practices usually about €80 to €160 per session in Germany and Austria and about CHF 150 to 250 in Switzerland, more in big cities. With me, a 50-minute couple session costs €180, online or in Paphos.' },
+        { q: 'How much is one hour of couples therapy?', a: 'With private practices usually about €100 to €200 per session in Germany and Austria, depending on length and city, and about CHF 150 to 250 in Switzerland. With me, a couple session costs €180, or €164 with the 5-session card; the intro call is free.' },
         { q: 'Does health insurance pay for couples therapy?', a: 'Not for couples counselling on its own, in Germany, Austria or Switzerland. Psychotherapy is only paid or subsidised when a mental illness is treated.' },
         { q: 'Is there free couples counselling?', a: 'Yes. In Germany through church and municipal counselling centres and Caritas online, in Austria through around 400 state-funded family counselling centres, in Switzerland through centres with income-based fees. Waiting lists are common.' },
         { q: 'Is couples therapy tax-deductible?', a: 'In Germany, usually not. Psychotherapy is only deductible for an illness and with a public health officer\'s report obtained before treatment begins.' },
@@ -691,6 +699,7 @@ export const ARTICLES: Article[] = [
         label: 'More about couples therapy in Paphos',
       },
       sources: [
+        { label: 'deinepaartherapieonline.de: online couples therapy prices from 19 providers, November 2026 (German)', url: 'https://deinepaartherapieonline.de/paartherapie-online/kosten/' },
         { label: 'Federal Joint Committee (G-BA), Germany: Psychotherapy guideline, § 1(5) and § 27(3), 2026 (German)', url: 'https://www.g-ba.de/downloads/62-492-4157/PT-RL_2026-03-19_iK-2026-06-17.pdf' },
         { label: '§ 64 German Income Tax Implementing Ordinance: proof of medical costs (German)', url: 'https://www.gesetze-im-internet.de/estdv_1955/__64.html' },
         { label: 'German fee schedule for physicians (GOÄ), § 5 (German)', url: 'https://www.gesetze-im-internet.de/go__1982/__5.html' },
