@@ -231,6 +231,11 @@ export const ARTICLES: Article[] = [
         to: '/paartherapie-online',
         label: 'Mehr über Paartherapie online',
       },
+      sources: [
+        { label: 'The Gottman Institute: Timing Is Everything When It Comes to Marriage Counseling', url: 'https://www.gottman.com/blog/timing-is-everything-when-it-comes-to-marriage-counseling/' },
+        { label: 'The Gottman Institute: Managing Conflict, Solvable vs. Perpetual Problems', url: 'https://www.gottman.com/blog/managing-conflict-solvable-vs-perpetual/' },
+        { label: 'The Gottman Institute: The Empirical Basis for Gottman Method Couples Therapy', url: 'https://www.gottman.com/blog/the-empirical-basis-for-gottman-method-couples-therapy/' },
+      ],
     },
     en: {
       title: 'When is couples therapy worth it? 7 signs you could use support',
@@ -322,6 +327,11 @@ export const ARTICLES: Article[] = [
         to: '/paartherapie-zypern',
         label: 'More about couples therapy in Paphos',
       },
+      sources: [
+        { label: 'The Gottman Institute: Timing Is Everything When It Comes to Marriage Counseling', url: 'https://www.gottman.com/blog/timing-is-everything-when-it-comes-to-marriage-counseling/' },
+        { label: 'The Gottman Institute: Managing Conflict, Solvable vs. Perpetual Problems', url: 'https://www.gottman.com/blog/managing-conflict-solvable-vs-perpetual/' },
+        { label: 'The Gottman Institute: The Empirical Basis for Gottman Method Couples Therapy', url: 'https://www.gottman.com/blog/the-empirical-basis-for-gottman-method-couples-therapy/' },
+      ],
     },
   },
 
@@ -897,6 +907,10 @@ export const ARTICLES: Article[] = [
         to: '/coaching',
         label: 'Mehr über das Coaching',
       },
+      sources: [
+        { label: 'The Gottman Institute: The Empirical Basis for Gottman Method Couples Therapy', url: 'https://www.gottman.com/blog/the-empirical-basis-for-gottman-method-couples-therapy/' },
+        { label: 'Shadish & Baldwin (2003): Meta-analysis of MFT interventions. Journal of Marital and Family Therapy', url: 'https://doi.org/10.1111/j.1752-0606.2003.tb01694.x' },
+      ],
     },
     en: {
       title: 'Relationship coaching vs couples therapy: what is the difference?',
@@ -949,6 +963,10 @@ export const ARTICLES: Article[] = [
         to: '/coaching',
         label: 'More about coaching',
       },
+      sources: [
+        { label: 'The Gottman Institute: The Empirical Basis for Gottman Method Couples Therapy', url: 'https://www.gottman.com/blog/the-empirical-basis-for-gottman-method-couples-therapy/' },
+        { label: 'Shadish & Baldwin (2003): Meta-analysis of MFT interventions. Journal of Marital and Family Therapy', url: 'https://doi.org/10.1111/j.1752-0606.2003.tb01694.x' },
+      ],
     },
   },
   /* ------------------------------------------------------------------ 6. Relationship problems and ChatGPT */
@@ -1146,7 +1164,7 @@ export const ARTICLES: Article[] = [
             'Es gibt Zeichen, bei denen Paarberatung nicht automatisch der nächste Schritt ist oder bei denen zuerst etwas anderes geklärt werden muss. Sie bedeuten nicht zwingend das Ende, aber sie verändern, was jetzt hilft.',
           ],
           list: [
-            { t: 'Verachtung', d: 'Spott, Augenrollen, Herabsetzung, das Gefühl, der andere sei einem unterlegen. In der Forschung von John Gottman erwies sich Verachtung als der stärkste einzelne Vorhersagefaktor für eine spätere Trennung. Sie lässt sich verändern, aber nur, wenn beide sie als Problem erkennen.' },
+            { t: 'Verachtung', d: 'Spott, Augenrollen, Herabsetzung, das Gefühl, der andere sei einem unterlegen. Verachtung gehört in Gottmans Langzeitstudien zu den deutlichsten Warnzeichen; Gottman selbst bezeichnet sie als den stärksten einzelnen Vorhersagefaktor für eine spätere Trennung. Sie lässt sich verändern, aber nur, wenn beide sie als Problem erkennen.' },
             { t: 'Einer ist innerlich schon gegangen', d: 'Keine Wut mehr, keine Hoffnung, nur noch Organisation. Wenn einer die Beziehung innerlich bereits beendet hat und nur noch der Form halber mitkommt, braucht es zuerst Klarheit darüber, nicht Kommunikationsübungen.' },
             { t: 'Eine Affäre läuft weiter', d: 'Vertrauen lässt sich nach einem Seitensprung wieder aufbauen, aber nicht, solange die Affäre andauert. Echte Paararbeit beginnt erst, wenn die Außenbeziehung beendet ist.' },
             { t: 'Gewalt oder Angst', d: 'Wenn einer von euch Angst vor dem anderen hat, ob vor körperlicher Gewalt, Drohungen oder Kontrolle, ist gemeinsame Paarberatung nicht der richtige Rahmen. Dann geht Sicherheit vor. In Deutschland erreichst du das Hilfetelefon Gewalt gegen Frauen rund um die Uhr unter 116 016, im Notfall den Notruf 112.' },
@@ -1181,7 +1199,7 @@ export const ARTICLES: Article[] = [
       faq: [
         { q: 'Ist es zu spät für Paartherapie, wenn einer schon an Trennung denkt?', a: 'Nicht unbedingt. Viele Paare kommen genau in dieser Lage. Dann geht es zuerst darum zu klären, ob beide es noch versuchen wollen, bevor an der Beziehung selbst gearbeitet wird.' },
         { q: 'Woran erkenne ich, dass Paartherapie keinen Sinn mehr hat?', a: 'Wenn einer die Beziehung innerlich vollständig beendet hat, eine Affäre weiterläuft oder es Gewalt gibt, ist gemeinsame Paarberatung meist nicht der richtige nächste Schritt. Bei Gewalt geht Sicherheit vor.' },
-        { q: 'Was ist das größte Warnzeichen in einer Beziehung?', a: 'In der Forschung von John Gottman war Verachtung der stärkste einzelne Vorhersagefaktor für eine Trennung. Gemeint sind Spott, Herabsetzung und das Gefühl, über dem anderen zu stehen.' },
+        { q: 'Was ist das größte Warnzeichen in einer Beziehung?', a: 'John Gottman bezeichnet Verachtung als den stärksten einzelnen Vorhersagefaktor für eine Trennung. Gemeint sind Spott, Herabsetzung und das Gefühl, über dem anderen zu stehen.' },
         { q: 'Kann Paarberatung auch zu einer Trennung führen?', a: 'Ja. Ziel ist Klarheit, nicht die Rettung um jeden Preis. Eine respektvolle Entscheidung in die eine oder andere Richtung kann ein gutes Ergebnis sein.' },
       ],
       cta: {
@@ -1190,6 +1208,13 @@ export const ARTICLES: Article[] = [
         to: '/contact',
         label: 'Kennenlernen vereinbaren',
       },
+      sources: [
+        { label: 'The Gottman Institute: Timing Is Everything When It Comes to Marriage Counseling', url: 'https://www.gottman.com/blog/timing-is-everything-when-it-comes-to-marriage-counseling/' },
+        { label: 'Buehlman, Gottman & Katz (1992): How a couple views their past predicts their future. Journal of Family Psychology', url: 'https://doi.org/10.1037/0893-3200.5.3-4.295' },
+        { label: 'The Gottman Institute: The Four Horsemen, Criticism, Contempt, Defensiveness and Stonewalling', url: 'https://www.gottman.com/blog/the-four-horsemen-recognizing-criticism-contempt-defensiveness-and-stonewalling/' },
+        { label: 'Gottman & Levenson (1992): Marital processes predictive of later dissolution. Journal of Personality and Social Psychology', url: 'https://doi.org/10.1037/0022-3514.63.2.221' },
+        { label: 'Gottman & Levenson (1999): How stable is marital interaction over time? Family Process', url: 'https://doi.org/10.1111/j.1545-5300.1999.00159.x' },
+      ],
     },
     en: {
       title: 'Is it too late for couples therapy? Honest signs and what is still possible',
@@ -1225,7 +1250,7 @@ export const ARTICLES: Article[] = [
             'Some signs mean couples counselling is not automatically the next step, or that something else needs to be addressed first. They do not necessarily mean the end, but they change what will help right now.',
           ],
           list: [
-            { t: 'Contempt', d: 'Mockery, eye-rolling, put-downs, the sense that your partner is beneath you. In John Gottman\'s research, contempt turned out to be the single strongest predictor of later separation. It can change, but only once both of you see it as a problem.' },
+            { t: 'Contempt', d: 'Mockery, eye-rolling, put-downs, the sense that your partner is beneath you. In Gottman\'s long-term studies contempt is among the clearest warning signs; Gottman himself calls it the single strongest predictor of later separation. It can change, but only once both of you see it as a problem.' },
             { t: 'One of you has already left inwardly', d: 'No more anger, no more hope, just logistics. If one partner has already ended the relationship on the inside and only comes along for form\'s sake, you first need clarity about that, not communication exercises.' },
             { t: 'An affair is ongoing', d: 'Trust can be rebuilt after infidelity, but not while the affair continues. Real couples work starts once the outside relationship has ended.' },
             { t: 'Violence or fear', d: 'If one of you is afraid of the other, whether of physical violence, threats or control, joint couples counselling is not the right setting. Safety comes first. In an emergency, call your local emergency number (112 in Cyprus and the EU) and contact a local domestic violence helpline.' },
@@ -1260,7 +1285,7 @@ export const ARTICLES: Article[] = [
       faq: [
         { q: 'Is it too late for couples therapy if one of us is thinking about leaving?', a: 'Not necessarily. Many couples come in exactly this situation. The first step is then to clarify whether both of you still want to try, before working on the relationship itself.' },
         { q: 'How do I know couples therapy is pointless?', a: 'If one partner has fully ended the relationship inwardly, an affair is ongoing or there is violence, joint couples counselling is usually not the right next step. With violence, safety comes first.' },
-        { q: 'What is the biggest warning sign in a relationship?', a: 'In John Gottman\'s research, contempt was the single strongest predictor of separation. That means mockery, put-downs and a sense of being above your partner.' },
+        { q: 'What is the biggest warning sign in a relationship?', a: 'John Gottman calls contempt the single strongest predictor of separation. That means mockery, put-downs and a sense of being above your partner.' },
         { q: 'Can counselling end in a break-up?', a: 'Yes. The aim is clarity, not saving the relationship at any cost. A respectful decision in either direction can be a good outcome.' },
       ],
       cta: {
@@ -1269,6 +1294,13 @@ export const ARTICLES: Article[] = [
         to: '/contact',
         label: 'Book an intro call',
       },
+      sources: [
+        { label: 'The Gottman Institute: Timing Is Everything When It Comes to Marriage Counseling', url: 'https://www.gottman.com/blog/timing-is-everything-when-it-comes-to-marriage-counseling/' },
+        { label: 'Buehlman, Gottman & Katz (1992): How a couple views their past predicts their future. Journal of Family Psychology', url: 'https://doi.org/10.1037/0893-3200.5.3-4.295' },
+        { label: 'The Gottman Institute: The Four Horsemen, Criticism, Contempt, Defensiveness and Stonewalling', url: 'https://www.gottman.com/blog/the-four-horsemen-recognizing-criticism-contempt-defensiveness-and-stonewalling/' },
+        { label: 'Gottman & Levenson (1992): Marital processes predictive of later dissolution. Journal of Personality and Social Psychology', url: 'https://doi.org/10.1037/0022-3514.63.2.221' },
+        { label: 'Gottman & Levenson (1999): How stable is marital interaction over time? Family Process', url: 'https://doi.org/10.1111/j.1545-5300.1999.00159.x' },
+      ],
     },
   },
   /* ------------------------------------------------------------------ 8. Couples therapy or break up? */
@@ -1358,6 +1390,11 @@ export const ARTICLES: Article[] = [
         to: '/paartherapie-online',
         label: 'Mehr über Paartherapie online',
       },
+      sources: [
+        { label: 'The Gottman Institute: The Magic Relationship Ratio, According to Science', url: 'https://www.gottman.com/blog/the-magic-relationship-ratio-according-science/' },
+        { label: 'Gottman & Levenson (1992): Marital processes predictive of later dissolution. Journal of Personality and Social Psychology', url: 'https://doi.org/10.1037/0022-3514.63.2.221' },
+        { label: 'Amato, Loomis & Booth (1995): Parental divorce, marital conflict, and offspring well-being during early adulthood. Social Forces', url: 'https://doi.org/10.2307/2580551' },
+      ],
     },
     en: {
       title: 'Couples therapy or break up? How to decide honestly',
@@ -1439,6 +1476,11 @@ export const ARTICLES: Article[] = [
         to: '/paartherapie-online',
         label: 'More about online couples therapy',
       },
+      sources: [
+        { label: 'The Gottman Institute: The Magic Relationship Ratio, According to Science', url: 'https://www.gottman.com/blog/the-magic-relationship-ratio-according-science/' },
+        { label: 'Gottman & Levenson (1992): Marital processes predictive of later dissolution. Journal of Personality and Social Psychology', url: 'https://doi.org/10.1037/0022-3514.63.2.221' },
+        { label: 'Amato, Loomis & Booth (1995): Parental divorce, marital conflict, and offspring well-being during early adulthood. Social Forces', url: 'https://doi.org/10.2307/2580551' },
+      ],
     },
   },
   /* ------------------------------------------------------------------ 9. The first couples therapy session */
@@ -1532,6 +1574,10 @@ export const ARTICLES: Article[] = [
         to: '/contact',
         label: 'Kennenlernen vereinbaren',
       },
+      sources: [
+        { label: 'Carrère & Gottman (1999): Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. Family Process', url: 'https://doi.org/10.1111/j.1545-5300.1999.00293.x' },
+        { label: 'The Gottman Institute: The Empirical Basis for Gottman Method Couples Therapy', url: 'https://www.gottman.com/blog/the-empirical-basis-for-gottman-method-couples-therapy/' },
+      ],
     },
     en: {
       title: 'What happens in the first couples therapy session? Process, questions, preparation',
@@ -1617,6 +1663,10 @@ export const ARTICLES: Article[] = [
         to: '/contact',
         label: 'Book an intro call',
       },
+      sources: [
+        { label: 'Carrère & Gottman (1999): Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. Family Process', url: 'https://doi.org/10.1111/j.1545-5300.1999.00293.x' },
+        { label: 'The Gottman Institute: The Empirical Basis for Gottman Method Couples Therapy', url: 'https://www.gottman.com/blog/the-empirical-basis-for-gottman-method-couples-therapy/' },
+      ],
     },
   },
   /* ------------------------------------------------------------------ 10. Does online couples therapy work? */
@@ -1722,6 +1772,14 @@ export const ARTICLES: Article[] = [
         to: '/paartherapie-online',
         label: 'Mehr über Paartherapie online',
       },
+      sources: [
+        { label: 'Shadish & Baldwin (2003): Meta-analysis of MFT interventions. Journal of Marital and Family Therapy', url: 'https://doi.org/10.1111/j.1752-0606.2003.tb01694.x' },
+        { label: 'de Boer et al. (2021): Videoconferencing psychotherapy for couples and families, a systematic review. Journal of Marital and Family Therapy', url: 'https://doi.org/10.1111/jmft.12518' },
+        { label: 'Kysely et al. (2022): Couples therapy delivered through videoconferencing. Frontiers in Psychology', url: 'https://doi.org/10.3389/fpsyg.2021.773030' },
+        { label: 'Bradford et al. (2024): Call me maybe? In-person vs. teletherapy outcomes among married couples. Psychotherapy Research', url: 'https://doi.org/10.1080/10503307.2023.2256465' },
+        { label: 'Doss et al. (2016): A randomized controlled trial of the web-based OurRelationship program. Journal of Consulting and Clinical Psychology', url: 'https://doi.org/10.1037/ccp0000063' },
+        { label: 'Kysely et al. (2020): Expectations and experiences of couples receiving therapy through videoconferencing. Frontiers in Psychology', url: 'https://doi.org/10.3389/fpsyg.2019.02992' },
+      ],
     },
     en: {
       title: 'Does online couples therapy work? Research, how it works and what couples report',
@@ -1819,6 +1877,14 @@ export const ARTICLES: Article[] = [
         to: '/paartherapie-online',
         label: 'More about online couples therapy',
       },
+      sources: [
+        { label: 'Shadish & Baldwin (2003): Meta-analysis of MFT interventions. Journal of Marital and Family Therapy', url: 'https://doi.org/10.1111/j.1752-0606.2003.tb01694.x' },
+        { label: 'de Boer et al. (2021): Videoconferencing psychotherapy for couples and families, a systematic review. Journal of Marital and Family Therapy', url: 'https://doi.org/10.1111/jmft.12518' },
+        { label: 'Kysely et al. (2022): Couples therapy delivered through videoconferencing. Frontiers in Psychology', url: 'https://doi.org/10.3389/fpsyg.2021.773030' },
+        { label: 'Bradford et al. (2024): Call me maybe? In-person vs. teletherapy outcomes among married couples. Psychotherapy Research', url: 'https://doi.org/10.1080/10503307.2023.2256465' },
+        { label: 'Doss et al. (2016): A randomized controlled trial of the web-based OurRelationship program. Journal of Consulting and Clinical Psychology', url: 'https://doi.org/10.1037/ccp0000063' },
+        { label: 'Kysely et al. (2020): Expectations and experiences of couples receiving therapy through videoconferencing. Frontiers in Psychology', url: 'https://doi.org/10.3389/fpsyg.2019.02992' },
+      ],
     },
   },
   /* ------------------------------------------------------------------ 11. Rebuilding trust after betrayal */
@@ -1935,6 +2001,12 @@ export const ARTICLES: Article[] = [
         to: '/courses/rebuilding-trust',
         label: 'Zum Kurs Vertrauen wieder aufbauen',
       },
+      sources: [
+        { label: 'Atkins et al. (2010): Outcomes of couples with infidelity in a community-based sample of couple therapy. Journal of Family Psychology', url: 'https://doi.org/10.1037/a0018789' },
+        { label: 'Atkins et al. (2005): Infidelity and behavioral couple therapy, optimism in the face of betrayal. Journal of Consulting and Clinical Psychology', url: 'https://doi.org/10.1037/0022-006X.73.1.144' },
+        { label: 'Marín, Christensen & Atkins (2014): Infidelity and behavioral couple therapy, relationship outcomes over 5 years. Couple and Family Psychology', url: 'https://doi.org/10.1037/cfp0000012' },
+        { label: 'The Gottman Institute: Can a Relationship Survive an Affair?', url: 'https://www.gottman.com/blog/can-a-relationship-survive-an-affair/' },
+      ],
     },
     en: {
       title: 'Rebuilding trust after betrayal: what really helps couples',
@@ -2043,6 +2115,12 @@ export const ARTICLES: Article[] = [
         to: '/courses/rebuilding-trust',
         label: 'Go to the Rebuilding Trust course',
       },
+      sources: [
+        { label: 'Atkins et al. (2010): Outcomes of couples with infidelity in a community-based sample of couple therapy. Journal of Family Psychology', url: 'https://doi.org/10.1037/a0018789' },
+        { label: 'Atkins et al. (2005): Infidelity and behavioral couple therapy, optimism in the face of betrayal. Journal of Consulting and Clinical Psychology', url: 'https://doi.org/10.1037/0022-006X.73.1.144' },
+        { label: 'Marín, Christensen & Atkins (2014): Infidelity and behavioral couple therapy, relationship outcomes over 5 years. Couple and Family Psychology', url: 'https://doi.org/10.1037/cfp0000012' },
+        { label: 'The Gottman Institute: Can a Relationship Survive an Affair?', url: 'https://www.gottman.com/blog/can-a-relationship-survive-an-affair/' },
+      ],
     },
   },
   /* ------------------------------------------------------------------ 12. Same argument over and over */
@@ -2087,7 +2165,7 @@ export const ARTICLES: Article[] = [
         {
           h: 'Wie ein Streit beginnt, so endet er oft auch',
           p: [
-            'Die ersten Sätze eines Konfliktgesprächs haben enorme Wirkung. In Gottmans Studien ließ sich oft schon an den ersten drei Minuten ablesen, wie ein Gespräch ausgehen würde. Beginnt es mit einem Vorwurf, mit Sarkasmus oder einem Angriff auf die Person, spricht die Gottman-Forschung von einem harten Einstieg, und das Gespräch kippt danach meist ins Negative.',
+            'Die ersten Sätze eines Konfliktgesprächs haben enorme Wirkung. In einer Studie von Sybil Carrère und John Gottman mit 124 frisch verheirateten Paaren ließ sich schon aus den ersten drei Minuten eines Konfliktgesprächs vorhersagen, welche Paare sich in den folgenden sechs Jahren trennten. Beginnt ein Gespräch mit einem Vorwurf, mit Sarkasmus oder einem Angriff auf die Person, spricht die Gottman-Forschung von einem harten Einstieg, und das Gespräch kippt danach meist ins Negative.',
             'Ein sanfter Einstieg beschreibt dagegen die Situation statt den Charakter des anderen, spricht von dir selbst und endet mit einem konkreten Wunsch. Das ist kein Weichspülen: Du darfst klar sagen, was dich stört, nur eben ohne Anklage.',
           ],
           list: [
@@ -2165,6 +2243,13 @@ export const ARTICLES: Article[] = [
         to: '/paartherapie-online',
         label: 'Mehr über Paartherapie online',
       },
+      sources: [
+        { label: 'The Gottman Institute: Managing Conflict, Solvable vs. Perpetual Problems', url: 'https://www.gottman.com/blog/managing-conflict-solvable-vs-perpetual/' },
+        { label: 'Carrère & Gottman (1999): Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. Family Process', url: 'https://doi.org/10.1111/j.1545-5300.1999.00293.x' },
+        { label: 'The Gottman Institute: The 6 Things That Predict Divorce', url: 'https://www.gottman.com/blog/the-6-things-that-predict-divorce/' },
+        { label: 'The Gottman Institute: Physiological Self-Soothing', url: 'https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/' },
+        { label: 'The Gottman Institute: Repair Attempts', url: 'https://www.gottman.com/blog/repair-attempts-the-secret-weapon-of-emotionally-intelligent-couples/' },
+      ],
     },
     en: {
       title: 'The same argument over and over: why conflicts escalate and what really helps',
@@ -2201,7 +2286,7 @@ export const ARTICLES: Article[] = [
         {
           h: 'How an argument starts is often how it ends',
           p: [
-            'The first sentences of a conflict conversation carry enormous weight. In Gottman\'s studies, the first three minutes of a discussion often revealed how it would end. If it opens with blame, sarcasm or an attack on the person, Gottman research calls it a harsh start-up, and the conversation usually turns negative from there.',
+            'The first sentences of a conflict conversation carry enormous weight. In a study of 124 newlywed couples, Sybil Carrère and John Gottman found that the first three minutes of a conflict conversation predicted which couples would separate within six years. If a conversation opens with blame, sarcasm or an attack on the person, Gottman research calls it a harsh start-up, and the conversation usually turns negative from there.',
             'A gentle start-up describes the situation rather than the other person\'s character, speaks about yourself and ends with a concrete request. This is not about watering things down: you can say clearly what bothers you, just without accusation.',
           ],
           list: [
@@ -2279,6 +2364,13 @@ export const ARTICLES: Article[] = [
         to: '/paartherapie-online',
         label: 'More about online couples therapy',
       },
+      sources: [
+        { label: 'The Gottman Institute: Managing Conflict, Solvable vs. Perpetual Problems', url: 'https://www.gottman.com/blog/managing-conflict-solvable-vs-perpetual/' },
+        { label: 'Carrère & Gottman (1999): Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. Family Process', url: 'https://doi.org/10.1111/j.1545-5300.1999.00293.x' },
+        { label: 'The Gottman Institute: The 6 Things That Predict Divorce', url: 'https://www.gottman.com/blog/the-6-things-that-predict-divorce/' },
+        { label: 'The Gottman Institute: Physiological Self-Soothing', url: 'https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/' },
+        { label: 'The Gottman Institute: Repair Attempts', url: 'https://www.gottman.com/blog/repair-attempts-the-secret-weapon-of-emotionally-intelligent-couples/' },
+      ],
     },
   },
   /* ------------------------------------------------------------------ 13. The Four Horsemen */
@@ -2299,7 +2391,7 @@ export const ARTICLES: Article[] = [
           h: 'Was sind die vier apokalyptischen Reiter?',
           p: [
             'Der Paarforscher John Gottman hat über Jahrzehnte Paare im Gespräch beobachtet und untersucht, was zufriedene von unglücklichen Beziehungen unterscheidet. Vier Muster tauchten bei Paaren, die sich später trennten, besonders häufig auf. Er nannte sie in Anlehnung an die Offenbarung des Johannes die vier apokalyptischen Reiter, weil sie oft nacheinander auftreten und einer dem nächsten den Weg bereitet.',
-            'In seinen Studien, unter anderem gemeinsam mit seinem Forschungskollegen Robert Levenson, konnte Gottman anhand beobachteter Konfliktgespräche mit hoher Treffsicherheit vorhersagen, welche Paare sich in den folgenden Jahren trennen würden. Verachtung erwies sich dabei als der stärkste einzelne Vorhersagefaktor für eine Trennung.',
+            'In seinen Studien, unter anderem gemeinsam mit seinem Forschungskollegen Robert Levenson, konnte Gottman anhand beobachteter Konfliktgespräche mit hoher Treffsicherheit vorhersagen, welche Paare sich in den folgenden Jahren trennen würden. Zu den beständigsten Warnzeichen gehörten Verachtung, Rechtfertigung und Mauern; Gottman selbst bezeichnet Verachtung als den stärksten einzelnen Vorhersagefaktor für eine Trennung.',
             'Wichtig: Die Reiter kommen in fast jeder Beziehung gelegentlich vor. Gefährlich werden sie, wenn sie zur Gewohnheit werden und Reparaturversuche nicht mehr gelingen. Die gute Nachricht ist, dass jedes Muster ein konkretes Gegenmittel hat.',
           ],
         },
@@ -2317,7 +2409,7 @@ export const ARTICLES: Article[] = [
         {
           h: 'Verachtung: der gefährlichste der vier Reiter',
           p: [
-            'Verachtung heißt, sich über den anderen zu stellen: ihn lächerlich machen, verspotten, mit Augenrollen oder beißendem Sarkasmus reagieren. Sie ist mehr als Ärger, denn sie sendet die Botschaft: Ich bin besser als du. Nach Gottmans Forschung ist Verachtung der stärkste einzelne Vorhersagefaktor für eine Trennung.',
+            'Verachtung heißt, sich über den anderen zu stellen: ihn lächerlich machen, verspotten, mit Augenrollen oder beißendem Sarkasmus reagieren. Sie ist mehr als Ärger, denn sie sendet die Botschaft: Ich bin besser als du. Gottman selbst bezeichnet Verachtung als den stärksten einzelnen Vorhersagefaktor für eine Trennung.',
           ],
           list: [
             { t: 'So klingt es', d: '„Ach, und das soll jetzt eine Entschuldigung sein?“, mit spöttischem Lächeln. Oder: „Nicht mal das kriegst du hin.“ Auch Augenrollen und ein verächtliches Schnauben gehören dazu.' },
@@ -2377,7 +2469,7 @@ export const ARTICLES: Article[] = [
       ],
       faq: [
         { q: 'Was sind die vier apokalyptischen Reiter nach Gottman?', a: 'Vier Kommunikationsmuster, die in der Paarforschung von John Gottman als besonders schädlich gelten: Kritik, Verachtung, Rechtfertigung und Mauern.' },
-        { q: 'Welcher Reiter ist am gefährlichsten?', a: 'Verachtung. Nach Gottmans Forschung ist sie der stärkste einzelne Vorhersagefaktor für eine Trennung, weil sie dem anderen den Respekt abspricht.' },
+        { q: 'Welcher Reiter ist am gefährlichsten?', a: 'Verachtung. Gottman bezeichnet sie als den stärksten einzelnen Vorhersagefaktor für eine Trennung, weil sie dem anderen den Respekt abspricht.' },
         { q: 'Haben glückliche Paare gar keine Reiter?', a: 'Doch, gelegentlich. Der Unterschied ist, dass die Muster seltener auftreten und die Paare schneller einlenken und reparieren.' },
         { q: 'Kann man die vier Reiter wieder loswerden?', a: 'Ja, mit Übung. Jedes Muster hat ein Gegenmittel, und schon kleine Veränderungen wie ein sanfterer Einstieg oder ein Satz der Verantwortung verändern die Stimmung im Streit spürbar.' },
       ],
@@ -2387,6 +2479,13 @@ export const ARTICLES: Article[] = [
         to: '/contact',
         label: 'Kostenloses Kennenlernen anfragen',
       },
+      sources: [
+        { label: 'The Gottman Institute: The Four Horsemen, Criticism, Contempt, Defensiveness and Stonewalling', url: 'https://www.gottman.com/blog/the-four-horsemen-recognizing-criticism-contempt-defensiveness-and-stonewalling/' },
+        { label: 'Gottman & Levenson (1992): Marital processes predictive of later dissolution. Journal of Personality and Social Psychology', url: 'https://doi.org/10.1037/0022-3514.63.2.221' },
+        { label: 'Gottman & Levenson (1999): How stable is marital interaction over time? Family Process', url: 'https://doi.org/10.1111/j.1545-5300.1999.00159.x' },
+        { label: 'Carrère & Gottman (1999): Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. Family Process', url: 'https://doi.org/10.1111/j.1545-5300.1999.00293.x' },
+        { label: 'The Gottman Institute: Physiological Self-Soothing', url: 'https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/' },
+      ],
     },
     en: {
       title: 'The Four Horsemen: four patterns that destroy relationships, and their antidotes',
@@ -2399,7 +2498,7 @@ export const ARTICLES: Article[] = [
           h: 'What are the Four Horsemen?',
           p: [
             'Couples researcher John Gottman spent decades observing couples in conversation and studying what sets satisfied relationships apart from unhappy ones. Four patterns showed up especially often in couples who later separated. Borrowing from the Book of Revelation, he called them the Four Horsemen of the Apocalypse, because they often arrive one after another, each paving the way for the next.',
-            'In his studies, including work with his research colleague Robert Levenson, Gottman was able to predict with high accuracy, from observed conflict conversations, which couples would separate in the following years. Contempt turned out to be the single strongest predictor of separation.',
+            'In his studies, including work with his research colleague Robert Levenson, Gottman was able to predict with high accuracy, from observed conflict conversations, which couples would separate in the following years. Contempt, defensiveness and stonewalling were among the most consistent warning signs; Gottman himself calls contempt the single strongest predictor of separation.',
             'It is important to know that the horsemen turn up occasionally in almost every relationship. They become dangerous when they turn into habits and repair attempts stop working. The good news is that each pattern has a concrete antidote.',
           ],
         },
@@ -2417,7 +2516,7 @@ export const ARTICLES: Article[] = [
         {
           h: 'Contempt: the most dangerous of the four',
           p: [
-            'Contempt means placing yourself above your partner: mocking, ridiculing, eye-rolling or cutting sarcasm. It is more than anger, because it sends the message: I am better than you. According to Gottman\'s research, contempt is the single strongest predictor of separation.',
+            'Contempt means placing yourself above your partner: mocking, ridiculing, eye-rolling or cutting sarcasm. It is more than anger, because it sends the message: I am better than you. Gottman himself calls contempt the single strongest predictor of separation.',
           ],
           list: [
             { t: 'How it sounds', d: '"Oh, and that is supposed to be an apology?", with a mocking smile. Or: "You cannot even manage that." Eye-rolling and a scornful snort count too.' },
@@ -2477,7 +2576,7 @@ export const ARTICLES: Article[] = [
       ],
       faq: [
         { q: 'What are Gottman\'s Four Horsemen?', a: 'Four communication patterns that John Gottman\'s couples research found to be especially damaging: criticism, contempt, defensiveness and stonewalling.' },
-        { q: 'Which horseman is the most dangerous?', a: 'Contempt. According to Gottman\'s research it is the single strongest predictor of separation, because it denies the other person respect.' },
+        { q: 'Which horseman is the most dangerous?', a: 'Contempt. Gottman calls it the single strongest predictor of separation, because it denies the other person respect.' },
         { q: 'Do happy couples never show the Four Horsemen?', a: 'They do, occasionally. The difference is that the patterns appear less often and these couples back down and repair more quickly.' },
         { q: 'Can you get rid of the Four Horsemen?', a: 'Yes, with practice. Each pattern has an antidote, and even small changes such as a gentler start-up or one sentence of responsibility noticeably change the mood of an argument.' },
       ],
@@ -2487,6 +2586,13 @@ export const ARTICLES: Article[] = [
         to: '/contact',
         label: 'Book a free intro call',
       },
+      sources: [
+        { label: 'The Gottman Institute: The Four Horsemen, Criticism, Contempt, Defensiveness and Stonewalling', url: 'https://www.gottman.com/blog/the-four-horsemen-recognizing-criticism-contempt-defensiveness-and-stonewalling/' },
+        { label: 'Gottman & Levenson (1992): Marital processes predictive of later dissolution. Journal of Personality and Social Psychology', url: 'https://doi.org/10.1037/0022-3514.63.2.221' },
+        { label: 'Gottman & Levenson (1999): How stable is marital interaction over time? Family Process', url: 'https://doi.org/10.1111/j.1545-5300.1999.00159.x' },
+        { label: 'Carrère & Gottman (1999): Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. Family Process', url: 'https://doi.org/10.1111/j.1545-5300.1999.00293.x' },
+        { label: 'The Gottman Institute: Physiological Self-Soothing', url: 'https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/' },
+      ],
     },
   },
 ]
