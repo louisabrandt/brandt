@@ -6,6 +6,7 @@ import { useLang } from '../i18n/lang'
 import { useContent } from '../i18n/content'
 import LangSwitch from './LangSwitch'
 import BookLink from './BookLink'
+import { OffersMenu, OffersMobile } from './OffersMenu'
 
 /** Persistent top navigation for the sub-pages (solid dark bar). */
 export default function SiteHeader() {
@@ -26,20 +27,24 @@ export default function SiteHeader() {
         </Link>
 
         <nav className="hidden lg:flex items-center gap-7 text-sm whitespace-nowrap">
-          {NAV.map((n) => (
-            <NavLink
-              key={n.to}
-              to={l(n.to)}
-              end
-              className={({ isActive }) =>
-                `transition-colors ${
-                  isActive ? 'text-primary' : 'text-primary/70 hover:text-primary'
-                }`
-              }
-            >
-              {label(n.key)}
-            </NavLink>
-          ))}
+          {NAV.map((n) =>
+            'menu' in n ? (
+              <OffersMenu key={n.to} label={label(n.key)} triggerClass="py-2 text-primary/70 hover:text-primary transition-colors" />
+            ) : (
+              <NavLink
+                key={n.to}
+                to={l(n.to)}
+                end
+                className={({ isActive }) =>
+                  `transition-colors ${
+                    isActive ? 'text-primary' : 'text-primary/70 hover:text-primary'
+                  }`
+                }
+              >
+                {label(n.key)}
+              </NavLink>
+            ),
+          )}
         </nav>
 
         <div className="flex items-center gap-3 sm:gap-4">
@@ -67,19 +72,23 @@ export default function SiteHeader() {
       {open && (
         <div className="lg:hidden border-t border-primary/10 bg-[#2E3A33] px-4 sm:px-6 py-3">
           <nav className="flex flex-col">
-            {NAV.map((n) => (
-              <NavLink
-                key={n.to}
-                to={l(n.to)}
-                end
-                onClick={() => setOpen(false)}
-                className={({ isActive }) =>
-                  `py-3 text-base ${isActive ? 'text-primary' : 'text-primary/80'}`
-                }
-              >
-                {label(n.key)}
-              </NavLink>
-            ))}
+            {NAV.map((n) =>
+              'menu' in n ? (
+                <OffersMobile key={n.to} label={label(n.key)} onNavigate={() => setOpen(false)} />
+              ) : (
+                <NavLink
+                  key={n.to}
+                  to={l(n.to)}
+                  end
+                  onClick={() => setOpen(false)}
+                  className={({ isActive }) =>
+                    `py-3 text-base ${isActive ? 'text-primary' : 'text-primary/80'}`
+                  }
+                >
+                  {label(n.key)}
+                </NavLink>
+              ),
+            )}
             <div className="pt-3 mt-1 border-t border-primary/10">
               <LangSwitch />
             </div>

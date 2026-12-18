@@ -4,6 +4,7 @@ import { NAV } from '../nav'
 import { useLang } from '../i18n/lang'
 import { useContent } from '../i18n/content'
 import LangSwitch from './LangSwitch'
+import { OffersMenu } from './OffersMenu'
 
 function NavLink({ label, to }: { label: string; to: string }) {
   const [hover, setHover] = useState(false)
@@ -36,11 +37,22 @@ export default function Navbar() {
         </Link>
         {/* Links */}
         <div className="flex items-center gap-3.5 min-[400px]:gap-5 sm:gap-6 md:gap-7">
-          {NAV.map((n) => (
-            <span key={n.to} className="text-xs sm:text-sm font-light">
-              <NavLink label={c.nav[n.key]} to={l(n.to)} />
-            </span>
-          ))}
+          {NAV.map((n) =>
+            'menu' in n ? (
+              <span key={n.to} className="text-xs sm:text-sm font-light">
+                <span className="md:hidden">
+                  <NavLink label={c.nav[n.key]} to={l(n.to)} />
+                </span>
+                <span className="hidden md:inline-block">
+                  <OffersMenu pill label={c.nav[n.key]} triggerClass="py-2 text-[rgba(225,224,204,0.8)] hover:text-[#F1EFE7] transition-colors duration-300" />
+                </span>
+              </span>
+            ) : (
+              <span key={n.to} className="text-xs sm:text-sm font-light">
+                <NavLink label={c.nav[n.key]} to={l(n.to)} />
+              </span>
+            ),
+          )}
           <div className="hidden sm:block">
             <LangSwitch />
           </div>

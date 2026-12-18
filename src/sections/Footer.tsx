@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { NAV } from '../nav'
+import { FOOTER_NAV } from '../nav'
 import { useLang } from '../i18n/lang'
 import { useContent } from '../i18n/content'
 import NewsletterSignup from '../components/NewsletterSignup'
@@ -42,7 +42,7 @@ export default function Footer() {
           <div>
             <p className="text-primary/60 text-xs uppercase tracking-[0.22em] mb-4">{c.footer.navigate}</p>
             <ul className="space-y-2.5">
-              {NAV.map((n) => (
+              {FOOTER_NAV.map((n) => (
                 <li key={n.to}>
                   <Link to={l(n.to)} className="text-primary/75 hover:text-primary transition-colors text-sm">
                     {c.nav[n.key]}

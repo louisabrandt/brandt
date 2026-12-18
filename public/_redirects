@@ -8,4 +8,10 @@
 /en/cyprus    /en/couples-therapy-paphos/  301
 /en/cyprus/   /en/couples-therapy-paphos/  301
 
+# Merged 18.12.2026: Paarberatung online -> Paartherapie & Paarberatung online (avoid two pages for one search intent).
+/paarberatung-online               /paartherapie-online/            301
+/paarberatung-online/              /paartherapie-online/            301
+/en/online-couples-counselling     /en/online-couples-therapy/      301
+/en/online-couples-counselling/    /en/online-couples-therapy/      301
+
 /*    /index.html   200

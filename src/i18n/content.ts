@@ -8,7 +8,7 @@ import { useLang } from './lang'
 export const en = {
   nav: {
     about: 'About',
-    coaching: 'Coaching',
+    coaching: 'Couples counselling',
     courses: 'Themed Courses',
     guide: 'Guide',
     rela: 'RELA App',
@@ -531,19 +531,20 @@ export const en = {
     text: 'The same way of working, with a different focus. Each page explains what the work looks like for your situation, with prices and common questions.',
     groups: [
       { heading: 'Where', items: [
-        { label: 'Online by video', desc: 'In English or German, wherever you live.', to: '/paartherapie-online' },
+        { label: 'Online by video', desc: 'In English or German, wherever you live: for conflict, distance and big decisions.', to: '/paartherapie-online' },
         { label: 'In person in Paphos', desc: 'Sessions in Paphos, Cyprus, in English or German.', to: '/paartherapie-zypern' },
       ] },
       { heading: 'Concerns', items: [
-        { label: 'Conflict & everyday life', desc: 'When conversations tip over, the load is uneven or a decision lies ahead.', to: '/paarberatung-online' },
-        { label: 'Marriage & long relationships', desc: 'When after many years you live side by side rather than together.', to: '/eheberatung-online' },
+        { label: 'Marriage in crisis', desc: 'When it cannot go on like this and you need to decide: stay or go?', to: '/eheberatung-online' },
         { label: 'Desire & sex', desc: 'Different levels of desire, little desire, lost closeness.', to: '/paartherapie-lust-sexualitaet' },
-        { label: 'Life abroad', desc: 'For expats and binational couples: two languages, two cultures.', to: '/paartherapie-auswanderer' },
+        { label: 'Expats & binational couples', desc: 'Two languages, two cultures, family far away.', to: '/paartherapie-auswanderer' },
       ] },
       { heading: 'Approach', items: [
         { label: 'The Gottman Method', desc: 'How I work and what the method is based on.', to: '/paartherapie-gottman-methode' },
       ] },
     ],
+    menuHow: 'How I work',
+    menuPrices: { label: 'Process & prices', desc: 'How the work runs and what it costs.', to: '/coaching' },
   },
   footer: {
     tagline: 'Relationship coaching for couples and individuals, in English and German. Online worldwide, and in person in Paphos, Cyprus.',
@@ -561,7 +562,7 @@ export type Content = typeof en
 export const de: Content = {
   nav: {
     about: 'Über mich',
-    coaching: 'Coaching',
+    coaching: 'Paarberatung',
     courses: 'Themenkurse',
     guide: 'Ratgeber',
     rela: 'RELA App',
@@ -1084,19 +1085,20 @@ export const de: Content = {
     text: 'Dieselbe Arbeitsweise, unterschiedliche Schwerpunkte. Jede Seite erklärt, wie die Arbeit bei eurem Anliegen aussieht, mit Preisen und häufigen Fragen.',
     groups: [
       { heading: 'Wo', items: [
-        { label: 'Online per Video', desc: 'Auf Deutsch oder Englisch, wo immer ihr lebt.', to: '/paartherapie-online' },
+        { label: 'Online per Video', desc: 'Auf Deutsch, wo immer ihr lebt: bei Streit, Distanz und großen Entscheidungen.', to: '/paartherapie-online' },
         { label: 'Persönlich in Paphos', desc: 'Sitzungen vor Ort auf Zypern, auf Deutsch oder Englisch.', to: '/paartherapie-zypern' },
       ] },
       { heading: 'Anliegen', items: [
-        { label: 'Streit & Alltag', desc: 'Wenn Gespräche kippen, der Alltag ungleich verteilt ist oder eine Entscheidung ansteht.', to: '/paarberatung-online' },
-        { label: 'Ehe & lange Beziehungen', desc: 'Wenn ihr nach vielen Jahren nebeneinander statt miteinander lebt.', to: '/eheberatung-online' },
+        { label: 'Ehe in der Krise', desc: 'Wenn es so nicht weitergeht und ihr entscheiden müsst: bleiben oder gehen?', to: '/eheberatung-online' },
         { label: 'Lust & Sexualität', desc: 'Unterschiedliches Begehren, wenig Lust, verlorene Nähe.', to: '/paartherapie-lust-sexualitaet' },
-        { label: 'Leben im Ausland', desc: 'Für Auswanderer und binationale Paare: zwei Sprachen, zwei Kulturen.', to: '/paartherapie-auswanderer' },
+        { label: 'Auswanderer & binationale Paare', desc: 'Zwei Sprachen, zwei Kulturen, Familie weit weg.', to: '/paartherapie-auswanderer' },
       ] },
       { heading: 'Ansatz', items: [
         { label: 'Die Gottman-Methode', desc: 'Wie ich arbeite und worauf die Methode beruht.', to: '/paartherapie-gottman-methode' },
       ] },
     ],
+    menuHow: 'So arbeite ich',
+    menuPrices: { label: 'Ablauf & Preise', desc: 'Wie die Arbeit abläuft und was sie kostet.', to: '/coaching' },
   },
   footer: {
     tagline: 'Beziehungscoaching für Paare und Einzelpersonen, auf Deutsch und Englisch. Weltweit online und persönlich in Paphos (Zypern).',

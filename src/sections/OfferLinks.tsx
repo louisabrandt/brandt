@@ -21,7 +21,7 @@ export default function OfferLinks() {
           {o.groups.map((g) => (
             <div key={g.heading}>
               <p className="text-xs uppercase tracking-[0.22em] text-[#1D211E]/55 mb-4">{g.heading}</p>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 {g.items.map((it) => (
                   <li key={it.to}>
                     <Link

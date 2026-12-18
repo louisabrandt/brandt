@@ -21,7 +21,6 @@ const Ctx = createContext<LangCtx>({ lang: 'de', l: (p) => p, other: { lang: 'en
 export const EN_SLUGS: Record<string, string> = {
   '/paartherapie-zypern': '/couples-therapy-paphos',
   '/paartherapie-online': '/online-couples-therapy',
-  '/paarberatung-online': '/online-couples-counselling',
   '/eheberatung-online': '/online-marriage-counselling',
   '/paartherapie-auswanderer': '/couples-therapy-expats',
   '/paartherapie-gottman-methode': '/gottman-method-couples-therapy',

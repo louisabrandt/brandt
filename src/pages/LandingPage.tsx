@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Check, MapPin, MessageCircle, Plus } from 'lucide-react'
+import { ArrowRight, Check, MapPin, MessageCircle, Plus } from 'lucide-react'
 import SiteHeader from '../components/SiteHeader'
 import SectionLabel from '../components/SectionLabel'
 import PrimaryCTA from '../components/PrimaryCTA'
@@ -7,7 +7,9 @@ import Reveal from '../components/Reveal'
 import CtaBand from '../sections/CtaBand'
 import Footer from '../sections/Footer'
 import { useLang } from '../i18n/lang'
-import { LANDINGS, type LandingKey } from '../i18n/landings'
+import { LANDINGS, LANDING_RELATED, LANDING_SHARED, type LandingKey } from '../i18n/landings'
+import { ARTICLES } from '../i18n/articles'
+import { courseBySlug, courseText } from '../courses'
 
 /**
  * Landing pages for the two acquisition channels (see src/i18n/landings.ts):
@@ -22,6 +24,10 @@ const WA = '491708809105'
 export default function LandingPage({ which }: { which: LandingKey }) {
   const { lang, l } = useLang()
   const c = LANDINGS[which][lang]
+  const sh = LANDING_SHARED[lang]
+  const rel = LANDING_RELATED[which]
+  const relArticles = rel.articles.map((slug) => ARTICLES.find((a) => a.slug === slug)).filter((a) => a !== undefined)
+  const relCourse = courseBySlug(rel.course)
   const faqLd = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -95,6 +101,18 @@ export default function LandingPage({ which }: { which: LandingKey }) {
           </div>
         </section>
 
+        {/* The hesitant partner: one of the most common reasons couples never start (see docs/research/best-practices-web.md) */}
+        <section className={`bg-[#ECEAE2] ${PAD} py-14 sm:py-20`}>
+          <div className="max-w-3xl mx-auto">
+            <SectionLabel tone="ink" align="start" className="mb-5 sm:mb-6">{sh.partnerEyebrow}</SectionLabel>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal text-[#1D211E] leading-[1.1]">{sh.partnerHeading}</h2>
+            {sh.partnerText.map((p) => (
+              <p key={p} className="mt-5 text-[#1D211E]/80 text-sm md:text-base leading-[1.7]">{p}</p>
+            ))}
+            <Link to={l('/ratgeber/paartherapie-allein')} className="mt-6 inline-block text-sm md:text-base font-medium text-[#A74F2B] underline underline-offset-4 hover:text-[#7C3A1E]">{sh.partnerLink} →</Link>
+          </div>
+        </section>
+
         {/* How I work */}
         <section className={`bg-[#FBFAF6] ${PAD} py-14 sm:py-24`}>
           <div className="max-w-3xl mx-auto">
@@ -141,6 +159,35 @@ export default function LandingPage({ which }: { which: LandingKey }) {
           </div>
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqLd }} />
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serviceLd }} />
+        </section>
+
+        {/* Further reading: matching guide articles and one course (offer pages link to knowledge) */}
+        <section className={`bg-[#FBFAF6] ${PAD} py-14 sm:py-20`}>
+          <div className="max-w-6xl mx-auto">
+            <SectionLabel tone="ink" align="start" className="mb-5 sm:mb-6">{sh.relatedEyebrow}</SectionLabel>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal text-[#1D211E] leading-[1.1] mb-10">{sh.relatedHeading}</h2>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {relArticles.map((a) => (
+                <li key={a.slug}>
+                  <Link to={l(`/ratgeber/${a.slug}`)} className="group flex h-full flex-col rounded-2xl border border-[#1D211E]/10 bg-[#F4F2EC] p-5 transition-colors hover:border-[#A74F2B]/40">
+                    <span className="text-xs uppercase tracking-[0.16em] text-[#1D211E]/55">{lang === 'de' ? 'Ratgeber' : 'Guide'} · {a[lang].readMin} {lang === 'de' ? 'Min.' : 'min'}</span>
+                    <span className="mt-3 text-base font-medium text-[#1D211E] leading-[1.35]">{a[lang].title}</span>
+                    <ArrowRight className="mt-auto pt-3 h-7 w-7 text-[#A74F2B] transition-transform group-hover:translate-x-0.5" aria-hidden />
+                  </Link>
+                </li>
+              ))}
+              {relCourse && (
+                <li>
+                  <Link to={l(`/courses/${relCourse.slug}`)} className="group flex h-full flex-col rounded-2xl bg-[#324039] p-5 transition-colors hover:bg-[#37453E]">
+                    <span className="text-xs uppercase tracking-[0.16em] text-primary/60">{sh.courseTag}</span>
+                    <span className="mt-3 text-base font-medium text-primary leading-[1.35]">{courseText(relCourse, lang).title}</span>
+                    <span className="mt-2 text-sm text-primary/70 leading-[1.55]">{courseText(relCourse, lang).description}</span>
+                    <ArrowRight className="mt-auto pt-3 h-7 w-7 text-primary/80 transition-transform group-hover:translate-x-0.5" aria-hidden />
+                  </Link>
+                </li>
+              )}
+            </ul>
+          </div>
         </section>
 
         <CtaBand tone="dark" secondary="coaching" />

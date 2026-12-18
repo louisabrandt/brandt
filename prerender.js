@@ -67,16 +67,12 @@ const META = {
       desc: 'Paartherapie und Paarberatung in Paphos auf Deutsch und Englisch mit Louisa Brandt, M.Sc. Psychologie. Persönlich oder online, auch abends.',
     },
     '/paartherapie-online': {
-      title: 'Paartherapie online auf Deutsch, per Video | Brandt',
-      desc: 'Paartherapie online auf Deutsch: Paarberatung per Video für Paare und Einzelne in Deutschland, Österreich, der Schweiz und weltweit, auch abends.',
-    },
-    '/paarberatung-online': {
-      title: 'Paarberatung online auf Deutsch, per Video | Brandt',
-      desc: 'Paarberatung online per Video für Paare in Deutschland, Österreich, der Schweiz und im Ausland: lösungsorientiert, ohne Wartezeit. Kennenlernen gratis.',
+      title: 'Paartherapie & Paarberatung online auf Deutsch | Brandt',
+      desc: 'Paartherapie und Paarberatung online per Video, auf Deutsch: für Paare und Einzelne in Deutschland, Österreich, der Schweiz und weltweit, auch abends.',
     },
     '/eheberatung-online': {
-      title: 'Eheberatung online auf Deutsch, per Video | Brandt',
-      desc: 'Eheberatung online per Video für Ehepaare und langjährige Paare in Deutschland, Österreich, der Schweiz und im Ausland. Kennenlernen kostenlos.',
+      title: 'Eheberatung online: wenn die Ehe in der Krise ist | Brandt',
+      desc: 'Eheberatung online per Video, auf Deutsch: Wenn eure Ehe in der Krise ist und ihr klären wollt, ob und wie es weitergeht. Kennenlernen kostenlos.',
     },
     '/paartherapie-auswanderer': {
       title: 'Paartherapie für Auswanderer & binationale Paare | Brandt',
@@ -122,16 +118,12 @@ const META = {
       desc: 'Couples therapy and counselling in Paphos in English and German with Louisa Brandt, M.Sc. Psychology. In person or online, evenings too. Free intro call.',
     },
     '/paartherapie-online': {
-      title: 'Online Couples Therapy in English & German | Brandt',
-      desc: 'Online couples therapy by video in English and German, for couples and individuals worldwide, especially expats. Gottman Method. Free intro call.',
-    },
-    '/paarberatung-online': {
-      title: 'Online Couples Counselling, English & German | Brandt',
-      desc: 'Online couples counselling by video for couples worldwide: practical, structured, grounded in couples research. English or German. Free intro call.',
+      title: 'Online Couples Therapy & Counselling, EN & DE | Brandt',
+      desc: 'Online couples therapy and counselling by video in English and German, for couples and individuals worldwide, especially expats. Free intro call.',
     },
     '/eheberatung-online': {
-      title: 'Online Marriage Counselling, English & German | Brandt',
-      desc: 'Online marriage counselling by video for married and long-term couples worldwide, with the Gottman Method. English or German. Free intro call.',
+      title: 'Online Marriage Counselling: Marriage in Crisis | Brandt',
+      desc: 'Online marriage counselling by video in English or German: when your marriage is in crisis and you need clarity about staying or leaving. Free intro call.',
     },
     '/paartherapie-auswanderer': {
       title: 'Couples Therapy for Expats & Binational Couples | Brandt',
@@ -217,8 +209,8 @@ const writePage = (routePath, html) => {
   console.log(`Prerendered ${routePath}`)
 }
 
-const PAGE_BASES = ['/', '/paartherapie-online', '/paarberatung-online', '/eheberatung-online', '/paartherapie-auswanderer', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet', '/about', '/coaching', '/courses', '/rela', '/contact']
-const LANDING_BASES = ['/paartherapie-online', '/paarberatung-online', '/eheberatung-online', '/paartherapie-auswanderer', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet']
+const PAGE_BASES = ['/', '/paartherapie-online', '/eheberatung-online', '/paartherapie-auswanderer', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet', '/about', '/coaching', '/courses', '/rela', '/contact']
+const LANDING_BASES = ['/paartherapie-online', '/eheberatung-online', '/paartherapie-auswanderer', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet']
 const urls = []
 
 for (const lang of LANGS) {
