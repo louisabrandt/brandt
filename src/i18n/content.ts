@@ -10,6 +10,7 @@ export const en = {
     about: 'About',
     coaching: 'Coaching',
     courses: 'Themed Courses',
+    guide: 'Guide',
     rela: 'RELA App',
     contact: 'Contact',
     book: 'Book a first conversation',
@@ -524,23 +525,29 @@ export const en = {
     invalidEmail: 'Please enter a valid email address.',
     error: 'Something went wrong. Please email lb@louisabrandt.com.',
   },
+  offers: {
+    heading: 'How I help',
+    lead: 'For your situation',
+    text: 'The same way of working, with a different focus. Each page explains what the work looks like for your situation, with prices and common questions.',
+    groups: [
+      { heading: 'Where', items: [
+        { label: 'Online by video', desc: 'In English or German, wherever you live.', to: '/paartherapie-online' },
+        { label: 'In person in Paphos', desc: 'Sessions in Paphos, Cyprus, in English or German.', to: '/paartherapie-zypern' },
+      ] },
+      { heading: 'Concerns', items: [
+        { label: 'Conflict & everyday life', desc: 'When conversations tip over, the load is uneven or a decision lies ahead.', to: '/paarberatung-online' },
+        { label: 'Marriage & long relationships', desc: 'When after many years you live side by side rather than together.', to: '/eheberatung-online' },
+        { label: 'Desire & sex', desc: 'Different levels of desire, little desire, lost closeness.', to: '/paartherapie-lust-sexualitaet' },
+        { label: 'Life abroad', desc: 'For expats and binational couples: two languages, two cultures.', to: '/paartherapie-auswanderer' },
+      ] },
+      { heading: 'Approach', items: [
+        { label: 'The Gottman Method', desc: 'How I work and what the method is based on.', to: '/paartherapie-gottman-methode' },
+      ] },
+    ],
+  },
   footer: {
     tagline: 'Relationship coaching for couples and individuals, in English and German. Online worldwide, and in person in Paphos, Cyprus.',
     navigate: 'Navigate',
-    offers: 'How I help',
-    offerGroups: [
-      { heading: 'Where', items: [
-        { label: 'Online by video', to: '/paartherapie-online' },
-        { label: 'In person in Paphos', to: '/paartherapie-zypern' },
-      ] },
-      { heading: 'Topics', items: [
-        { label: 'Conflict & everyday life', to: '/paarberatung-online' },
-        { label: 'Marriage & long relationships', to: '/eheberatung-online' },
-        { label: 'Desire & sex', to: '/paartherapie-lust-sexualitaet' },
-        { label: 'Life abroad', to: '/paartherapie-auswanderer' },
-        { label: 'The Gottman Method', to: '/paartherapie-gottman-methode' },
-      ] },
-    ],
     contact: 'Contact',
     rights: '© 2026 Louisa Brandt. All rights reserved.',
     imprint: 'Impressum',
@@ -556,6 +563,7 @@ export const de: Content = {
     about: 'Über mich',
     coaching: 'Coaching',
     courses: 'Themenkurse',
+    guide: 'Ratgeber',
     rela: 'RELA App',
     contact: 'Kontakt',
     book: 'Erstgespräch buchen',
@@ -1070,23 +1078,29 @@ export const de: Content = {
     invalidEmail: 'Bitte gib eine gültige E-Mail-Adresse ein.',
     error: 'Etwas ist schiefgelaufen. Bitte schreib an lb@louisabrandt.com.',
   },
+  offers: {
+    heading: 'Wobei ich helfe',
+    lead: 'Für eure Situation',
+    text: 'Dieselbe Arbeitsweise, unterschiedliche Schwerpunkte. Jede Seite erklärt, wie die Arbeit bei eurem Anliegen aussieht, mit Preisen und häufigen Fragen.',
+    groups: [
+      { heading: 'Wo', items: [
+        { label: 'Online per Video', desc: 'Auf Deutsch oder Englisch, wo immer ihr lebt.', to: '/paartherapie-online' },
+        { label: 'Persönlich in Paphos', desc: 'Sitzungen vor Ort auf Zypern, auf Deutsch oder Englisch.', to: '/paartherapie-zypern' },
+      ] },
+      { heading: 'Anliegen', items: [
+        { label: 'Streit & Alltag', desc: 'Wenn Gespräche kippen, der Alltag ungleich verteilt ist oder eine Entscheidung ansteht.', to: '/paarberatung-online' },
+        { label: 'Ehe & lange Beziehungen', desc: 'Wenn ihr nach vielen Jahren nebeneinander statt miteinander lebt.', to: '/eheberatung-online' },
+        { label: 'Lust & Sexualität', desc: 'Unterschiedliches Begehren, wenig Lust, verlorene Nähe.', to: '/paartherapie-lust-sexualitaet' },
+        { label: 'Leben im Ausland', desc: 'Für Auswanderer und binationale Paare: zwei Sprachen, zwei Kulturen.', to: '/paartherapie-auswanderer' },
+      ] },
+      { heading: 'Ansatz', items: [
+        { label: 'Die Gottman-Methode', desc: 'Wie ich arbeite und worauf die Methode beruht.', to: '/paartherapie-gottman-methode' },
+      ] },
+    ],
+  },
   footer: {
     tagline: 'Beziehungscoaching für Paare und Einzelpersonen, auf Deutsch und Englisch. Weltweit online und persönlich in Paphos (Zypern).',
     navigate: 'Navigation',
-    offers: 'Wobei ich helfe',
-    offerGroups: [
-      { heading: 'Wo', items: [
-        { label: 'Online per Video', to: '/paartherapie-online' },
-        { label: 'Persönlich in Paphos', to: '/paartherapie-zypern' },
-      ] },
-      { heading: 'Themen', items: [
-        { label: 'Streit & Alltag', to: '/paarberatung-online' },
-        { label: 'Ehe & lange Beziehungen', to: '/eheberatung-online' },
-        { label: 'Lust & Sexualität', to: '/paartherapie-lust-sexualitaet' },
-        { label: 'Leben im Ausland', to: '/paartherapie-auswanderer' },
-        { label: 'Die Gottman-Methode', to: '/paartherapie-gottman-methode' },
-      ] },
-    ],
     contact: 'Kontakt',
     rights: '© 2026 Louisa Brandt. Alle Rechte vorbehalten.',
     imprint: 'Impressum',

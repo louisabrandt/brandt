@@ -50,11 +50,6 @@ export default function Footer() {
                 </li>
               ))}
               <li>
-                <Link to={l('/ratgeber')} className="text-primary/75 hover:text-primary transition-colors text-sm">
-                  {lang === 'de' ? 'Ratgeber' : 'Guide'}
-                </Link>
-              </li>
-              <li>
                 <a href="https://g.page/r/Cd2omF7j2M0DEBM" target="_blank" rel="noopener" className="text-primary/75 hover:text-primary transition-colors text-sm">
                   {lang === 'de' ? 'Google-Bewertungen' : 'Google reviews'}
                 </a>
@@ -64,9 +59,9 @@ export default function Footer() {
 
           {/* How I help: every landing page, grouped by where and by topic (clear for visitors, internal links for search) */}
           <div>
-            <p className="text-primary/60 text-xs uppercase tracking-[0.22em] mb-4">{c.footer.offers}</p>
+            <p className="text-primary/60 text-xs uppercase tracking-[0.22em] mb-4">{c.offers.heading}</p>
             <div className="space-y-5">
-              {c.footer.offerGroups.map((g) => (
+              {c.offers.groups.map((g) => (
                 <div key={g.heading}>
                   <p className="text-primary/45 text-xs mb-2">{g.heading}</p>
                   <ul className="space-y-2.5">

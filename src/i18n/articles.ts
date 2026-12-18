@@ -68,12 +68,6 @@ export const GUIDE_INDEX = {
     ],
     moreHeading: 'Wenn ihr Begleitung möchtet',
     moreText: 'Ich begleite Paare auf Deutsch und Englisch, online weltweit und persönlich in Paphos auf Zypern. Das kostenlose Erstgespräch dauert 30 Minuten.',
-    more: [
-      { label: 'Paartherapie online auf Deutsch', to: '/paartherapie-online' },
-      { label: 'Paartherapie in Paphos, Zypern', to: '/paartherapie-zypern' },
-      { label: 'Paartherapie nach der Gottman-Methode', to: '/paartherapie-gottman-methode' },
-      { label: 'Paarberatung bei Lust und Sexualität', to: '/paartherapie-lust-sexualitaet' },
-    ],
   },
   en: {
     eyebrow: 'Guide',
@@ -95,12 +89,6 @@ export const GUIDE_INDEX = {
     ],
     moreHeading: 'If you would like support',
     moreText: 'I work with couples in English and German, online worldwide and in person in Paphos, Cyprus. The free intro call takes 30 minutes.',
-    more: [
-      { label: 'Online couples therapy', to: '/paartherapie-online' },
-      { label: 'Couples therapy in Paphos, Cyprus', to: '/paartherapie-zypern' },
-      { label: 'Gottman Method couples therapy', to: '/paartherapie-gottman-methode' },
-      { label: 'Couples counselling for desire and sex', to: '/paartherapie-lust-sexualitaet' },
-    ],
   },
 }
 

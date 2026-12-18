@@ -6,6 +6,7 @@ import Reveal from '../components/Reveal'
 import CtaBand from '../sections/CtaBand'
 import Footer from '../sections/Footer'
 import { useLang } from '../i18n/lang'
+import { useContent } from '../i18n/content'
 import { ARTICLES, GUIDE_INDEX } from '../i18n/articles'
 
 /**
@@ -20,6 +21,7 @@ const SITE = 'https://louisabrandt.com'
 
 export default function GuidePage() {
   const { lang, l } = useLang()
+  const offers = useContent().offers
   const g = GUIDE_INDEX[lang]
   const bySlug = new Map(ARTICLES.map((a) => [a.slug, a]))
   const grouped = new Set(g.groups.flatMap((x) => x.slugs))
@@ -117,7 +119,7 @@ export default function GuidePage() {
               <h2 className="text-2xl md:text-3xl font-normal text-[#1D211E] leading-[1.15]">{g.moreHeading}</h2>
               <p className="mt-3 max-w-2xl text-[#1D211E]/70 text-sm md:text-base leading-[1.6]">{g.moreText}</p>
               <ul className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3">
-                {g.more.map((m) => (
+                {offers.groups.flatMap((og) => og.items).map((m) => (
                   <li key={m.to}>
                     <Link to={l(m.to)} className="group inline-flex items-center gap-2 text-base font-medium text-[#A74F2B] hover:text-[#7C3A1E]">
                       {m.label}
