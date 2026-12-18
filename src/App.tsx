@@ -32,6 +32,7 @@ export default function App() {
           <Route path="/paartherapie-zypern" element={<LandingPage which="zypern" />} />
           <Route path="/paartherapie-online" element={<LandingPage which="online" />} />
           <Route path="/paarberatung-online" element={<LandingPage which="beratung" />} />
+          <Route path="/eheberatung-online" element={<LandingPage which="ehe" />} />
           <Route path="/paartherapie-gottman-methode" element={<LandingPage which="gottman" />} />
           <Route path="/paartherapie-lust-sexualitaet" element={<LandingPage which="intimitaet" />} />
           <Route path="/ratgeber" element={<GuidePage />} />
@@ -48,6 +49,7 @@ export default function App() {
           <Route path="/en/couples-therapy-paphos" element={<LandingPage which="zypern" />} />
           <Route path="/en/online-couples-therapy" element={<LandingPage which="online" />} />
           <Route path="/en/online-couples-counselling" element={<LandingPage which="beratung" />} />
+          <Route path="/en/online-marriage-counselling" element={<LandingPage which="ehe" />} />
           <Route path="/en/gottman-method-couples-therapy" element={<LandingPage which="gottman" />} />
           <Route path="/en/couples-counselling-desire-sex" element={<LandingPage which="intimitaet" />} />
           <Route path="/en/guide" element={<GuidePage />} />

@@ -22,6 +22,7 @@ export const EN_SLUGS: Record<string, string> = {
   '/paartherapie-zypern': '/couples-therapy-paphos',
   '/paartherapie-online': '/online-couples-therapy',
   '/paarberatung-online': '/online-couples-counselling',
+  '/eheberatung-online': '/online-marriage-counselling',
   '/paartherapie-gottman-methode': '/gottman-method-couples-therapy',
   '/paartherapie-lust-sexualitaet': '/couples-counselling-desire-sex',
   '/ratgeber': '/guide',

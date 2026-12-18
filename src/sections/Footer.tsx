@@ -78,7 +78,7 @@ export default function Footer() {
             <ul className="space-y-2.5 text-sm text-primary/75">
               {c.footer.sessionsItems.map((s, i) => {
                 // The two acquisition channels: a keyword link to each landing page from every page.
-                const to = i === 0 ? '/paartherapie-online' : i === 1 ? '/paartherapie-zypern' : i === 2 ? '/paarberatung-online' : null
+                const to = i === 0 ? '/paartherapie-online' : i === 1 ? '/paartherapie-zypern' : i === 2 ? '/paarberatung-online' : i === 3 ? '/eheberatung-online' : null
                 return (
                   <li key={s}>
                     {to ? <Link to={l(to)} className="hover:text-primary transition-colors underline-offset-4 hover:underline">{s}</Link> : s}
