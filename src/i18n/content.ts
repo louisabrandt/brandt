@@ -101,14 +101,14 @@ export const en = {
     headingItalic: 'start.',
     coaching: {
       label: 'The deeper work, one to one',
-      title: 'Coaching',
-      desc: 'Ongoing sessions for couples and individuals, working through your patterns together, step by step. Start with a calm intro call.',
-      cta: 'Explore coaching',
+      title: 'Couples & individual coaching',
+      desc: 'Sessions for couples and individuals, as often as you need them, on your patterns and on concrete situations. Couple session €180, individual €140, 50 minutes each. Start with the free intro call.',
+      cta: 'See process & prices',
     },
     courses: {
       label: 'One theme, on its own',
-      title: 'Courses',
-      desc: 'Single, focused sessions on one specific relationship theme, with a workbook and exercises. Take the short quiz to find the right one.',
+      title: 'Themed courses',
+      desc: 'One session on one relationship topic, 90 minutes live online, with a workbook and exercises. €150 on your own, €220 as a couple. A short quiz helps you find the right one.',
       cta: 'Explore courses',
     },
     app: {
@@ -215,8 +215,8 @@ export const en = {
   },
   services: {
     eyebrow: 'Working with me, one to one',
-    head1: 'Ways to work together.',
-    head2: 'Online worldwide, or in person in Paphos, Cyprus.',
+    head1: 'Process and prices.',
+    head2: 'For couples and individuals, online worldwide or in person in Paphos, Cyprus.',
     featured: {
       title: 'A free intro call',
       tagline: 'The place to start',
@@ -241,9 +241,10 @@ export const en = {
         'Sessions in English or German, online or in Paphos, evenings by arrangement',
         'No diagnosis, no insurance paperwork and no waiting list',
         'With the 5-session card: unused sessions are refunded',
+        'Secure online payment; free rescheduling or cancellation up to 24 hours before',
       ],
     },
-    pricingNote: 'Final prices per session. As a small business under §19 of the German VAT Act, no VAT is charged.',
+    pricingNote: 'Final prices per session, no VAT added (small-business scheme, §19 German VAT Act).',
     availability: 'I work with a few people at a time; weekly spots are limited.',
     priceLabel: 'Per session',
     rhythm: {
@@ -265,6 +266,7 @@ export const en = {
   fit: {
     eyebrow: 'Find your fit',
     heading: 'Which themed course fits you right now?',
+    skip: 'Or see all 12 courses',
     subtext: 'Four quick questions. No right answers, just a starting point that fits where you are.',
     back: 'Back',
     questions: [
@@ -330,12 +332,12 @@ export const en = {
   },
   coursesSection: {
     eyebrow: 'Themed courses & psychoeducation',
-    heading: 'Learn the inner structure,',
-    headingItalic: 'together.',
+    heading: 'Themed courses:',
+    headingItalic: 'one topic, 90 minutes, live with me.',
     intro: 'Want to start with one topic? Focused, evidence-based themed courses on the dynamics that shape our relationships, with others and with ourselves, so you can understand your patterns and practise responding differently. Each course is a live session with me, online, for individuals or couples, and a good way to get to know how I work.',
-    topicIntro: "Already know what you want to work on, whether it's a specific challenge or growing yourself within your relationships? You can ",
-    topicLink: 'book a session on that exact topic',
-    topicOutro: '.',
+    topicIntro: "Already know what you want to work on, whether it's a specific challenge or growing yourself within your relationships? Then ",
+    topicLink: 'write to me',
+    topicOutro: ', and we will set up a session on exactly that topic.',
     explore: 'Explore the course',
   },
   courseMeta: {
@@ -361,7 +363,7 @@ export const en = {
     steps: [
       { title: 'Book an intro call', description: 'A calm, low-pressure first talk to understand your situation and see whether this work fits. There is no obligation to continue.' },
       { title: 'We make the patterns visible', description: "Together we map how you each respond in closeness, conflict and intimacy, and build one honest, shared picture of what's really happening." },
-      { title: 'Structured, ongoing work', description: 'Concrete tools and steps, at a pace that works for both of you, turning insight into choice and repetition into lasting change.' },
+      { title: 'Work at your own pace', description: 'Concrete tools and steps, at a pace that works for both of you, turning insight into choice and repetition into lasting change.' },
     ],
   },
   whatChanges: {
@@ -382,11 +384,9 @@ export const en = {
     items: [
       { q: 'Is this therapy?', a: "Not in the sense of psychotherapy. Many people search for couples therapy, and I use methods from couples therapy and couples research, but I don't diagnose or treat mental illness. It's structured, reflective relational work that helps you understand your patterns, your reactions and your part in them, so you can respond differently. Some people have been in therapy before. Others come precisely because they don't want therapy." },
       { q: 'What if only one of us wants to start?', a: "That's common. The work begins with whoever is ready. It stays focused on your perspective, your growth and your side of the dynamic, not on fixing the other person." },
-      { q: 'How is this different from couples therapy or life coaching?', a: "It isn't about goal-setting, motivation or performance, and it isn't clinical treatment. It's about how you relate when things get hard, and about building the capacity to stay present in closeness, conflict and responsibility. The focus is depth and lasting change, not quick results." },
       { q: 'Online or in person?', a: 'Both. Sessions take place online worldwide, or in person in Paphos, Cyprus.' },
-      { q: 'Do you offer English- and German-speaking couples therapy in Cyprus?', a: 'Yes. Sessions are available in English and German, in person in Paphos, Cyprus and online across the island and worldwide. English- and German-speaking couples, individuals and expats living in Cyprus are a frequent focus of the work.' },
-      { q: 'Do you work with international and binational couples?', a: 'Yes, often. Cultural differences, languages, and the isolation that can come with relocation are a frequent focus of the work.' },
       { q: 'How long does it take?', a: "There's no fixed timeline. Some people start with a few sessions to get clarity. Others choose ongoing work over several months for change that lasts. We talk it through in the intro call." },
+      { q: 'How do I pay, and what if I need to cancel?', a: 'You pay securely online when you book. You can reschedule or cancel free of charge up to 24 hours before, using the link in your confirmation, and any payment is refunded in full. The 5-session card is paid by invoice or payment link before the first session.' },
       { q: 'Is it confidential?', a: "Yes. Confidentiality is fundamental. It holds from the first contact and continues after the work ends. I don't work on behalf of third parties, such as insurers, employers or authorities, and I write no reports or assessments. If you prefer, you can reach out anonymously at first." },
       { q: "How do I know if we're a fit?", a: 'Trust your gut in the free intro call. The relationship with me matters as much as any method, so notice how it feels to talk, whether you feel understood and at ease. There is no pressure to decide on the spot.' },
       { q: 'What happens in the intro call?', a: "It's a free, 30-minute online call: what brings you here, the patterns you're noticing, and whether this work fits you right now. No agenda, and no obligation to continue." },
@@ -396,8 +396,10 @@ export const en = {
   },
   contact: {
     eyebrow: 'Contact',
-    heading: 'Ready to take the next step for your relationship?',
-    intro: "Tell me a little about your situation, and I'll get back to you personally. The intro call is a no-pressure way to see whether this work fits.",
+    heading: 'Tell me what brings you here.',
+    intro: "Whether as a couple or on your own: write a few lines about your situation and I'll get back to you personally. If you'd rather pick a time straight away, book the free intro call directly.",
+    bookLabel: 'Book directly',
+    bookText: 'Free intro call, 30 min',
     emailLabel: 'Email',
     whatsappLabel: 'WhatsApp',
     whatsappText: '+49 170 8809105',
@@ -689,14 +691,14 @@ export const de: Content = {
     headingItalic: 'starten möchtest.',
     coaching: {
       label: 'Die tiefere Arbeit, ganz persönlich',
-      title: 'Coaching',
-      desc: 'Fortlaufende Sitzungen für Paare und Einzelne, Schritt für Schritt an euren Mustern, gemeinsam. Beginne mit einem ruhigen Kennenlernen.',
-      cta: 'Coaching entdecken',
+      title: 'Paarberatung & Einzelcoaching',
+      desc: 'Sitzungen für Paare und Einzelne, so oft ihr sie braucht, an euren Mustern und an konkreten Situationen. Paarsitzung 180 €, Einzelsitzung 140 €, je 50 Minuten. Beginne mit dem kostenlosen Kennenlernen.',
+      cta: 'Ablauf & Preise ansehen',
     },
     courses: {
       label: 'Ein Thema, einzeln buchbar',
-      title: 'Kurse',
-      desc: 'Einzelne, fokussierte Sitzungen zu genau einem Beziehungsthema, mit Unterlagen und Übungen. Mach das kurze Quiz und finde das passende.',
+      title: 'Themenkurse',
+      desc: 'Eine Sitzung zu genau einem Beziehungsthema, 90 Minuten live online, mit Unterlagen und Übungen. Allein 150 €, als Paar 220 €. Ein kurzes Quiz hilft dir, den passenden zu finden.',
       cta: 'Themenkurse entdecken',
     },
     app: {
@@ -803,7 +805,7 @@ export const de: Content = {
   },
   services: {
     eyebrow: 'Mit mir arbeiten, ganz persönlich',
-    head1: 'Wege, zusammenzuarbeiten.',
+    head1: 'Ablauf und Preise.',
     head2: 'Weltweit online oder persönlich in Paphos (Zypern).',
     featured: {
       title: 'Kostenloses Kennenlernen',
@@ -829,9 +831,10 @@ export const de: Content = {
         'Sitzungen auf Deutsch oder Englisch, online oder in Paphos, Termine auch abends nach Absprache',
         'Ohne Diagnose, ohne Antrag bei der Krankenkasse und ohne Wartezeit',
         'Mit der 5er-Karte: nicht genutzte Sitzungen werden erstattet',
+        'Sicher online bezahlen, kostenlos umbuchen oder absagen bis 24 Stunden vorher',
       ],
     },
-    pricingNote: 'Endpreise pro Sitzung. Als Kleinunternehmerin nach §19 UStG wird keine Umsatzsteuer ausgewiesen.',
+    pricingNote: 'Endpreise pro Sitzung, ohne Umsatzsteuer (Kleinunternehmerregelung, § 19 UStG).',
     availability: 'Ich arbeite mit wenigen Menschen gleichzeitig; die Plätze pro Woche sind begrenzt.',
     priceLabel: 'Pro Sitzung',
     rhythm: {
@@ -853,6 +856,7 @@ export const de: Content = {
   fit: {
     eyebrow: 'Finde deinen Themenkurs',
     heading: 'Welcher Themenkurs passt gerade zu dir?',
+    skip: 'Oder direkt alle 12 Kurse ansehen',
     subtext: 'Vier kurze Fragen. Keine richtigen Antworten, nur ein Ausgangspunkt, der zu dir passt.',
     back: 'Zurück',
     questions: [
@@ -918,12 +922,12 @@ export const de: Content = {
   },
   coursesSection: {
     eyebrow: 'Themenkurse & Psychoedukation',
-    heading: 'Verstehe die innere Struktur,',
-    headingItalic: 'gemeinsam.',
+    heading: 'Themenkurse:',
+    headingItalic: 'ein Thema, 90 Minuten, live mit mir.',
     intro: 'Du möchtest mit einem Thema beginnen? Fokussierte, evidenzbasierte Themenkurse zu den Dynamiken, die unsere Beziehungen prägen, zu anderen und zu dir selbst, damit du deine Muster verstehst und übst, anders zu reagieren. Jeder Kurs ist ein Live-Termin mit mir, online, für Einzelne oder Paare, und ein guter Einstieg, um meine Arbeitsweise kennenzulernen.',
-    topicIntro: 'Du weißt schon, woran du arbeiten möchtest, ob eine konkrete Herausforderung oder deine eigene Entwicklung im Kontext von Beziehungen? Dann kannst du ',
-    topicLink: 'direkt eine Session zu genau diesem Thema buchen',
-    topicOutro: '.',
+    topicIntro: 'Du weißt schon, woran du arbeiten möchtest, ob eine konkrete Herausforderung oder deine eigene Entwicklung im Kontext von Beziehungen? Dann ',
+    topicLink: 'schreib mir',
+    topicOutro: ', und wir vereinbaren eine Sitzung genau zu diesem Thema.',
     explore: 'Kurs ansehen',
   },
   courseMeta: {
@@ -949,7 +953,7 @@ export const de: Content = {
     steps: [
       { title: 'Kennenlernen buchen', description: 'Ein ruhiges, unverbindliches erstes Gespräch, um eure Situation zu verstehen und zu sehen, ob diese Arbeit passt. Ohne Verpflichtung, weiterzumachen.' },
       { title: 'Wir machen die Muster sichtbar', description: 'Gemeinsam zeichnen wir nach, wie ihr beide in Nähe, Konflikt und Intimität reagiert, und entwickeln ein ehrliches, gemeinsames Bild dessen, was wirklich geschieht.' },
-      { title: 'Strukturierte, fortlaufende Arbeit', description: 'Konkrete Werkzeuge und Schritte, im Tempo, das für euch beide stimmt, damit aus Einsicht eine echte Wahl wird und aus Wiederholung bleibende Veränderung.' },
+      { title: 'Arbeit in eurem Tempo', description: 'Konkrete Werkzeuge und Schritte, im Tempo, das für euch beide stimmt, damit aus Einsicht eine echte Wahl wird und aus Wiederholung bleibende Veränderung.' },
     ],
   },
   whatChanges: {
@@ -970,11 +974,9 @@ export const de: Content = {
     items: [
       { q: 'Ist das Therapie?', a: 'Nicht im Sinne einer Psychotherapie. Viele suchen nach „Paartherapie“, und ich arbeite mit Methoden aus der Paartherapie und der Paarforschung, stelle aber keine Diagnosen und behandle keine psychischen Erkrankungen. Es ist strukturierte, reflektierende Beziehungsarbeit, die dir hilft, deine Muster, deine Reaktionen und deinen Anteil daran zu verstehen, damit du anders handeln kannst. Manche waren zuvor in Therapie. Andere kommen gerade deshalb, weil sie keine Therapie suchen.' },
       { q: 'Was, wenn nur eine:r von uns anfangen möchte?', a: 'Das ist häufig. Die Arbeit beginnt mit dem, der bereit ist. Sie bleibt bei deiner Perspektive, deiner Entwicklung und deinem Anteil an der Dynamik, nicht beim Verändern des anderen.' },
-      { q: 'Wie unterscheidet sich das von Paartherapie oder Life-Coaching?', a: 'Es geht nicht um Zielsetzung, Motivation oder Leistung, und es ist keine klinische Behandlung. Es geht darum, wie ihr in Beziehung tretet, wenn es schwer wird, und um die Fähigkeit, in Nähe, Konflikt und Verantwortung präsent zu bleiben. Der Fokus liegt auf Tiefe und bleibender Veränderung, nicht auf schnellen Ergebnissen.' },
       { q: 'Online oder vor Ort?', a: 'Beides. Die Sitzungen finden weltweit online statt oder persönlich in Paphos (Zypern).' },
-      { q: 'Gibt es deutsch- und englischsprachige Paartherapie auf Zypern?', a: 'Ja. Die Sitzungen sind auf Deutsch und Englisch möglich, persönlich in Paphos (Zypern) sowie online auf der ganzen Insel und weltweit. Deutsch- und englischsprachige Paare, Einzelpersonen und Expats, die auf Zypern leben, sind ein häufiger Schwerpunkt der Arbeit.' },
-      { q: 'Arbeitest du mit internationalen und binationalen Paaren?', a: 'Ja, sehr oft. Kulturelle Unterschiede, Sprachen und die Isolation, die ein Umzug mit sich bringen kann, sind ein häufiger Schwerpunkt der Arbeit.' },
       { q: 'Wie lange dauert es?', a: 'Es gibt keinen festen Zeitrahmen. Manche beginnen mit einigen Sitzungen für Klarheit. Andere entscheiden sich über mehrere Monate für fortlaufende Arbeit, wenn Veränderung bleiben soll. Wir klären das im Kennenlernen.' },
+      { q: 'Wie bezahle ich, und was, wenn ich absagen muss?', a: 'Du bezahlst bei der Buchung sicher online. Bis 24 Stunden vorher kannst du über den Link in deiner Bestätigung kostenlos umbuchen oder absagen, eine Zahlung wird dann vollständig erstattet. Die 5er-Karte bezahlst du per Rechnung oder Zahlungslink vor der ersten Sitzung.' },
       { q: 'Ist es vertraulich?', a: 'Ja. Vertraulichkeit ist die Grundlage. Sie gilt ab dem ersten Kontakt und bleibt auch nach dem Ende der Arbeit bestehen. Ich arbeite nicht im Auftrag Dritter, etwa Versicherungen, Arbeitgebern oder Behörden, und erstelle keine Gutachten. Wenn du möchtest, kannst du dich zunächst auch anonym melden.' },
       { q: 'Woran merke ich, ob es passt?', a: 'Vertrau deinem Bauchgefühl im kostenlosen Kennenlernen. Die Beziehung zu mir zählt genauso viel wie jede Methode, achte also darauf, wie sich das Gespräch anfühlt, ob du dich verstanden und wohl fühlst. Du musst dich nicht sofort entscheiden.' },
       { q: 'Was passiert im Kennenlernen?', a: 'Ein kostenloses, 30-minütiges Online-Gespräch: was dich herbringt, die Muster, die du bemerkst, und ob diese Arbeit gerade zu dir passt. Keine Agenda, keine Verpflichtung.' },
@@ -984,8 +986,10 @@ export const de: Content = {
   },
   contact: {
     eyebrow: 'Kontakt',
-    heading: 'Bereit für den nächsten Schritt in eurer Beziehung?',
-    intro: 'Erzähl mir kurz von eurer Situation, und ich melde mich persönlich. Das Kennenlernen ist ein unverbindlicher Weg herauszufinden, ob diese Arbeit passt.',
+    heading: 'Erzähl mir, was dich herbringt.',
+    intro: 'Ob als Paar oder für dich allein: Schreib mir ein paar Zeilen zu deiner Situation, und ich melde mich persönlich. Wenn du lieber gleich einen Termin wählst, buch direkt das kostenlose Kennenlernen.',
+    bookLabel: 'Direkt buchen',
+    bookText: 'Kostenloses Kennenlernen, 30 Min',
     emailLabel: 'E-Mail',
     whatsappLabel: 'WhatsApp',
     whatsappText: '+49 170 8809105',

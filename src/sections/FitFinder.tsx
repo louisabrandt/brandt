@@ -91,7 +91,13 @@ export default function FitFinder() {
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal text-primary text-center leading-[1.1] mb-3">
           {c.fit.heading}
         </h2>
-        <p className="text-primary/60 text-sm text-center max-w-md mx-auto mb-10">{c.fit.subtext}</p>
+        <p className="text-primary/60 text-sm text-center max-w-md mx-auto">{c.fit.subtext}</p>
+        {/* Format and price up front, plus a way past the quiz for people who just want the list */}
+        <p className="mt-3 mb-10 text-primary/75 text-sm text-center max-w-xl mx-auto leading-[1.6]">
+          {c.courseMeta.format} · {c.courseMeta.individual} · {c.courseMeta.couple}
+          <br />
+          <a href="#courses" className="underline underline-offset-4 decoration-primary/40 hover:text-primary">{c.fit.skip} ↓</a>
+        </p>
 
         <div className="rounded-2xl bg-[#324039] p-6 md:p-10 min-h-[320px] flex flex-col">
           <AnimatePresence mode="wait">

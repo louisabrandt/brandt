@@ -115,23 +115,7 @@ export default function Services() {
           ))}
         </div>
 
-        {/* Price reference + VAT note */}
-        <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
-          <div className="flex flex-wrap items-center gap-3">
-            <span className="text-[#1D211E]/65 text-xs uppercase tracking-[0.18em]">
-              {c.services.priceLabel}
-            </span>
-            {c.services.pricing.map((p) => (
-              <span
-                key={p}
-                className="rounded-full border border-[#1D211E]/15 bg-[#ECEAE2] px-4 py-2 text-xs text-[#1D211E]/85 tabular-nums"
-              >
-                {p}
-              </span>
-            ))}
-          </div>
-          <p className="text-[#1D211E]/65 text-xs">{c.services.pricingNote}</p>
-        </div>
+        <p className="mt-6 text-[#1D211E]/65 text-xs">{c.services.pricingNote}</p>
 
         {/* What every package includes: why the price is worth it */}
         <div className="mt-8 rounded-2xl bg-[#ECEAE2] border border-[#1D211E]/8 p-6 md:p-8 max-w-3xl">

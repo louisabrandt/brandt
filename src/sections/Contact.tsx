@@ -1,3 +1,4 @@
+import { BOOKING } from '../booking'
 import { useState, useEffect, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { ArrowRight, ArrowUpRight, Check } from 'lucide-react'
@@ -81,6 +82,18 @@ export default function Contact({ asPage = false }: { asPage?: boolean } = {}) {
             </p>
 
             <div className="mt-10 space-y-4 text-sm">
+              <div>
+                <p className="text-primary/60 text-xs uppercase tracking-[0.22em]">{c.contact.bookLabel}</p>
+                <a
+                  href={BOOKING.intro}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-primary hover:text-primary/70 transition-colors"
+                >
+                  {c.contact.bookText}
+                  <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} />
+                </a>
+              </div>
               <div>
                 <p className="text-primary/60 text-xs uppercase tracking-[0.22em]">{c.contact.whatsappLabel}</p>
                 <a
