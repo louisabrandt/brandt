@@ -55,16 +55,6 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to={l('/paartherapie-gottman-methode')} className="text-primary/75 hover:text-primary transition-colors text-sm">
-                  {lang === 'de' ? 'Gottman-Methode' : 'Gottman Method'}
-                </Link>
-              </li>
-              <li>
-                <Link to={l('/paartherapie-lust-sexualitaet')} className="text-primary/75 hover:text-primary transition-colors text-sm">
-                  {lang === 'de' ? 'Lust & Sexualität' : 'Desire & sex'}
-                </Link>
-              </li>
-              <li>
                 <a href="https://g.page/r/Cd2omF7j2M0DEBM" target="_blank" rel="noopener" className="text-primary/75 hover:text-primary transition-colors text-sm">
                   {lang === 'de' ? 'Google-Bewertungen' : 'Google reviews'}
                 </a>
@@ -72,20 +62,25 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Sessions */}
+          {/* How I help: every landing page, grouped by where and by topic (clear for visitors, internal links for search) */}
           <div>
-            <p className="text-primary/60 text-xs uppercase tracking-[0.22em] mb-4">{c.footer.sessions}</p>
-            <ul className="space-y-2.5 text-sm text-primary/75">
-              {c.footer.sessionsItems.map((s, i) => {
-                // The two acquisition channels: a keyword link to each landing page from every page.
-                const to = i === 0 ? '/paartherapie-online' : i === 1 ? '/paartherapie-zypern' : i === 2 ? '/paarberatung-online' : i === 3 ? '/eheberatung-online' : null
-                return (
-                  <li key={s}>
-                    {to ? <Link to={l(to)} className="hover:text-primary transition-colors underline-offset-4 hover:underline">{s}</Link> : s}
-                  </li>
-                )
-              })}
-            </ul>
+            <p className="text-primary/60 text-xs uppercase tracking-[0.22em] mb-4">{c.footer.offers}</p>
+            <div className="space-y-5">
+              {c.footer.offerGroups.map((g) => (
+                <div key={g.heading}>
+                  <p className="text-primary/45 text-xs mb-2">{g.heading}</p>
+                  <ul className="space-y-2.5">
+                    {g.items.map((it) => (
+                      <li key={it.to}>
+                        <Link to={l(it.to)} className="text-primary/75 hover:text-primary transition-colors text-sm">
+                          {it.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </div>
 
           {/* Contact */}
