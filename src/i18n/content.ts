@@ -139,10 +139,11 @@ export const en = {
     support:
       'My work is grounded in psychological research and clinical training: attachment theory, relational systems thinking, emotional regulation, and current relationship science, including the Gottman Method. It stays practical and down to earth, with no therapy jargon, no blame, and no self-optimization talk. My approach is humanistic: you set the direction and I help you get there, with respect for your freedom and the choices that are yours to make. To keep the quality high, I work with regular supervision and continued training.',
     calling:
-      "This work is a calling for me. Already during my studies, at the Caritas marriage, family and life counselling service, I accompanied couples and individuals through conflict and crisis, and saw again and again how much eases once a person understands themselves better. That is what I hope to encourage: the more clearly we know ourselves, the more freely we can shape our lives.",
+      "This work is a calling for me. After studying business psychology, I completed my master's degree in Clinical Psychology with a focus on Psychotherapy, graduating with top marks. During my studies I already worked as a psychological counsellor at the Caritas marriage, family and life counselling service, accompanying couples and individuals through conflict and crisis, and saw again and again how much eases once a person understands themselves better. Afterwards I trained in the Gottman Method to support couples and individuals even more precisely. Because the more clearly we know ourselves, the more freely we can shape our lives.",
     credentials: [
-      ['M.Sc.', 'Psychology', 'Clinical Psychology & Psychotherapy focus'],
-      ['Method', 'Gottman-informed', 'Attachment & relational systems'],
+      ['M.Sc.', 'Clinical Psychology, Psychotherapy focus', 'Top marks'],
+      ['Caritas', 'Psychological counsellor', 'Marriage, family & life counselling'],
+      ['Gottman', 'Trained in the Gottman Method', 'Couples & individuals'],
       ['Practice', 'Paphos, Cyprus & online', 'Couples & individuals, EN & DE'],
     ] as [string, string, string][],
   },
@@ -397,7 +398,7 @@ export const en = {
   contact: {
     eyebrow: 'Contact',
     heading: 'Tell me what brings you here.',
-    intro: "Whether as a couple or on your own: write a few lines about your situation and I'll get back to you personally. If you'd rather pick a time straight away, book the free intro call directly.",
+    intro: "Whether as a couple or on your own: write a few lines about your situation and I'll get back to you personally, usually within 24 hours on weekdays. If you'd rather pick a time straight away, book the free intro call directly.",
     bookLabel: 'Book directly',
     bookText: 'Free intro call, 30 min',
     emailLabel: 'Email',
@@ -415,7 +416,7 @@ export const en = {
     sending: 'Sending…',
     trust: 'The intro call is free, 30 min, online. No obligation, and confidential from the very first message.',
     successTitle: "Thank you, I've received your message.",
-    successText: "I'll get back to you personally. Everything is confidential from the first contact.",
+    successText: "I'll get back to you personally, usually within 24 hours on weekdays. Everything is confidential from the first contact.",
     errName: 'Please add your name and a short message.',
     errEmail: 'Please enter a valid email address.',
     errSend: 'Something went wrong sending your message. Please email lb@louisabrandt.com directly.',
@@ -729,10 +730,11 @@ export const de: Content = {
     support:
       'Meine Arbeit gründet in psychologischer Forschung und klinischer Ausbildung: Bindungstheorie, systemischem Denken, Affektregulation und aktueller Paarforschung, darunter die Gottman-Methode. Sie bleibt konkret und alltagsnah, ohne Therapiejargon, ohne Schuldzuweisungen und ohne Selbstoptimierung. Mein Zugang ist humanistisch: Du gibst die Richtung vor, ich begleite dich dorthin, mit Respekt vor deiner Freiheit und den Entscheidungen, die bei dir liegen. Für gleichbleibende Qualität sorge ich mit regelmäßiger Supervision und Fortbildung.',
     calling:
-      'Dieser Beruf ist für mich Berufung. Schon während meines Studiums habe ich in der Ehe-, Familien- und Lebensberatung der Caritas Paare und Einzelpersonen durch Konflikte und Krisen begleitet und immer wieder erlebt, wie viel sich löst, wenn ein Mensch sich selbst besser versteht. Genau dazu möchte ich ermutigen: Je klarer wir uns kennen, desto freier können wir unser Leben gestalten.',
+      'Dieser Beruf ist für mich Berufung. Nach einem Studium der Wirtschaftspsychologie habe ich meinen Master in Klinischer Psychologie mit Schwerpunkt Psychotherapie gemacht und mit „sehr gut“ abgeschlossen. Schon während des Studiums habe ich als psychologische Beraterin in der Ehe-, Familien- und Lebensberatung der Caritas Paare und Einzelpersonen durch Konflikte und Krisen begleitet und immer wieder erlebt, wie viel sich löst, wenn ein Mensch sich selbst besser versteht. Danach habe ich mich in der Gottman-Methode ausbilden lassen, um Paare und Einzelne noch gezielter zu begleiten. Denn je klarer wir uns kennen, desto freier können wir unser Leben gestalten.',
     credentials: [
-      ['M.Sc.', 'Psychologie', 'Schwerpunkt Klinische Psychologie & Psychotherapie'],
-      ['Methode', 'Gottman-fundiert', 'Bindung & systemische Paararbeit'],
+      ['M.Sc.', 'Klinische Psychologie, Schwerpunkt Psychotherapie', 'Abschluss „sehr gut“'],
+      ['Caritas', 'Psychologische Beraterin', 'Ehe-, Familien- und Lebensberatung'],
+      ['Gottman', 'Ausbildung in der Gottman-Methode', 'für Paare & Einzelne'],
       ['Praxis', 'Paphos (Zypern) & online', 'Paare & Einzelne, DE & EN'],
     ],
   },
@@ -987,7 +989,7 @@ export const de: Content = {
   contact: {
     eyebrow: 'Kontakt',
     heading: 'Erzähl mir, was dich herbringt.',
-    intro: 'Ob als Paar oder für dich allein: Schreib mir ein paar Zeilen zu deiner Situation, und ich melde mich persönlich. Wenn du lieber gleich einen Termin wählst, buch direkt das kostenlose Kennenlernen.',
+    intro: 'Ob als Paar oder für dich allein: Schreib mir ein paar Zeilen zu deiner Situation, und ich melde mich persönlich, in der Regel innerhalb von 24 Stunden an Werktagen. Wenn du lieber gleich einen Termin wählst, buch direkt das kostenlose Kennenlernen.',
     bookLabel: 'Direkt buchen',
     bookText: 'Kostenloses Kennenlernen, 30 Min',
     emailLabel: 'E-Mail',
@@ -1005,7 +1007,7 @@ export const de: Content = {
     sending: 'Wird gesendet…',
     trust: 'Das Kennenlernen ist kostenlos, 30 Min., online. Unverbindlich, und vertraulich ab der allerersten Nachricht.',
     successTitle: 'Danke, deine Nachricht ist angekommen.',
-    successText: 'Ich melde mich persönlich bei dir. Alles ist vertraulich, ab dem ersten Kontakt.',
+    successText: 'Ich melde mich persönlich bei dir, in der Regel innerhalb von 24 Stunden an Werktagen. Alles ist vertraulich, ab dem ersten Kontakt.',
     errName: 'Bitte gib deinen Namen und eine kurze Nachricht an.',
     errEmail: 'Bitte gib eine gültige E-Mail-Adresse ein.',
     errSend: 'Beim Senden ist etwas schiefgelaufen. Bitte schreib direkt an lb@louisabrandt.com.',
