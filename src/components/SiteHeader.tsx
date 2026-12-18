@@ -29,7 +29,7 @@ export default function SiteHeader() {
         <nav className="hidden lg:flex items-center gap-7 text-sm whitespace-nowrap">
           {NAV.map((n) =>
             'menu' in n ? (
-              <OffersMenu key={n.to} label={label(n.key)} triggerClass="py-2 text-primary/70 hover:text-primary transition-colors" />
+              <OffersMenu key={n.to} kind={n.menu} label={label(n.key)} triggerClass="py-2 text-primary/70 hover:text-primary transition-colors" />
             ) : (
               <NavLink
                 key={n.to}
@@ -74,7 +74,7 @@ export default function SiteHeader() {
           <nav className="flex flex-col">
             {NAV.map((n) =>
               'menu' in n ? (
-                <OffersMobile key={n.to} label={label(n.key)} onNavigate={() => setOpen(false)} />
+                <OffersMobile key={n.to} kind={n.menu} to={n.to} label={label(n.key)} onNavigate={() => setOpen(false)} />
               ) : (
                 <NavLink
                   key={n.to}

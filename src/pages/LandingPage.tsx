@@ -7,6 +7,7 @@ import Reveal from '../components/Reveal'
 import CtaBand from '../sections/CtaBand'
 import Footer from '../sections/Footer'
 import { useLang } from '../i18n/lang'
+import { useContent } from '../i18n/content'
 import { LANDINGS, LANDING_RELATED, LANDING_SHARED, type LandingKey } from '../i18n/landings'
 import { ARTICLES } from '../i18n/articles'
 import { courseBySlug, courseText } from '../courses'
@@ -25,6 +26,7 @@ export default function LandingPage({ which }: { which: LandingKey }) {
   const { lang, l } = useLang()
   const c = LANDINGS[which][lang]
   const sh = LANDING_SHARED[lang]
+  const value = useContent().services.value
   const rel = LANDING_RELATED[which]
   const relArticles = rel.articles.map((slug) => ARTICLES.find((a) => a.slug === slug)).filter((a) => a !== undefined)
   const relCourse = courseBySlug(rel.course)
@@ -44,12 +46,7 @@ export default function LandingPage({ which }: { which: LandingKey }) {
     availableLanguage: ['de', 'en'],
     areaServed: c.service.areaServed.map((name) => ({ '@type': 'Place', name })),
     provider: { '@id': 'https://louisabrandt.com/#practice' },
-    offers: [
-      { '@type': 'Offer', name: c.prices[0].label, price: '0', priceCurrency: 'EUR' },
-      { '@type': 'Offer', name: c.prices[1].label, price: '140', priceCurrency: 'EUR' },
-      { '@type': 'Offer', name: c.prices[2].label, price: '180', priceCurrency: 'EUR' },
-      { '@type': 'Offer', name: c.prices[3].label, price: '820', priceCurrency: 'EUR' },
-    ],
+    offers: c.prices.map((p) => ({ '@type': 'Offer', name: p.label, price: p.amount, priceCurrency: 'EUR' })),
   })
   return (
     <>
@@ -64,17 +61,24 @@ export default function LandingPage({ which }: { which: LandingKey }) {
                 {c.heading} <span className="font-serif italic">{c.headingItalic}</span>
               </h1>
               <p className="mt-6 max-w-xl text-primary/70 text-sm md:text-base leading-[1.7]">{c.sub}</p>
-              <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
-                <PrimaryCTA className="self-start" />
+              <div className="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
+                <PrimaryCTA className="whitespace-nowrap" />
                 <a
                   href={`https://wa.me/${WA}?text=${encodeURIComponent(c.whatsappPrefill)}`}
                   rel="noopener"
-                  className="self-start inline-flex items-center gap-2 rounded-full border border-primary/30 px-5 py-3 text-sm sm:text-base text-primary hover:bg-primary/10 transition-colors"
+                  className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-primary/30 px-5 py-3 text-sm sm:text-base text-primary hover:bg-primary/10 transition-colors"
                 >
                   <MessageCircle className="h-4 w-4" strokeWidth={1.5} /> {c.whatsapp}
                 </a>
               </div>
               <p className="mt-4 text-primary/60 text-xs">{c.ctaNote}</p>
+              <Link to={l('/about')} className="group mt-6 flex items-center gap-3 max-w-md">
+                <img src="/louisa.webp" alt="Louisa Brandt" width={56} height={56} className="h-14 w-14 shrink-0 rounded-full object-cover ring-1 ring-primary/20" />
+                <span className="text-sm leading-[1.45]">
+                  <span className="block text-primary">Louisa Brandt · <span className="text-primary/70">{sh.authorRole}</span></span>
+                  <span className="block text-primary/60">{sh.authorText} <span className="underline underline-offset-2 group-hover:text-primary">{sh.authorLink}</span></span>
+                </span>
+              </Link>
               <p className="mt-6 flex items-start gap-2 text-primary/70 text-sm leading-[1.6]">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.5} /> {c.places}
               </p>
@@ -92,16 +96,19 @@ export default function LandingPage({ which }: { which: LandingKey }) {
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal text-[#1D211E] max-w-3xl leading-[1.05] mb-12">{c.topicsHeading}</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
               {c.topics.map((t, i) => (
-                <Reveal key={t.title} index={i} className="rounded-2xl bg-[#ECEAE2] border border-[#1D211E]/8 p-6 md:p-7">
-                  <h3 className="text-lg font-medium text-[#1D211E]">{t.title}</h3>
-                  <p className="mt-3 text-[#1D211E]/75 text-sm md:text-base leading-[1.6]">{t.text}</p>
-                </Reveal>
+                <div key={t.title} id={t.id} className="scroll-mt-24">
+                  <Reveal index={i} className="h-full rounded-2xl bg-[#ECEAE2] border border-[#1D211E]/8 p-6 md:p-7">
+                    <h3 className="text-lg font-medium text-[#1D211E]">{t.title}</h3>
+                    <p className="mt-3 text-[#1D211E]/75 text-sm md:text-base leading-[1.6]">{t.text}</p>
+                  </Reveal>
+                </div>
               ))}
             </div>
           </div>
         </section>
 
         {/* The hesitant partner: one of the most common reasons couples never start (see docs/research/best-practices-web.md) */}
+        {rel.partner !== false && (
         <section className={`bg-[#ECEAE2] ${PAD} py-14 sm:py-20`}>
           <div className="max-w-3xl mx-auto">
             <SectionLabel tone="ink" align="start" className="mb-5 sm:mb-6">{sh.partnerEyebrow}</SectionLabel>
@@ -112,6 +119,7 @@ export default function LandingPage({ which }: { which: LandingKey }) {
             <Link to={l('/ratgeber/paartherapie-allein')} className="mt-6 inline-block text-sm md:text-base font-medium text-[#A74F2B] underline underline-offset-4 hover:text-[#7C3A1E]">{sh.partnerLink} →</Link>
           </div>
         </section>
+        )}
 
         {/* How I work */}
         <section className={`bg-[#FBFAF6] ${PAD} py-14 sm:py-24`}>
@@ -136,6 +144,17 @@ export default function LandingPage({ which }: { which: LandingKey }) {
               ))}
             </dl>
             <p className="mt-3 text-[#1D211E]/60 text-xs leading-[1.6]">{c.pricesNote}</p>
+            {/* What the price includes: answers "why is it worth it" right next to the number */}
+            <div className="mt-8 rounded-2xl bg-[#F4F2EC] border border-[#1D211E]/8 p-6">
+              <h3 className="text-base md:text-lg font-medium text-[#1D211E]">{value.heading}</h3>
+              <ul className="mt-4 space-y-2.5">
+                {value.items.map((v) => (
+                  <li key={v} className="flex gap-3 text-[#1D211E]/80 text-sm md:text-base leading-[1.6]">
+                    <Check className="mt-1 h-4 w-4 shrink-0 text-[#5e6b4a]" strokeWidth={2} /> {v}
+                  </li>
+                ))}
+              </ul>
+            </div>
             <Link to={l('/coaching')} className="mt-8 inline-block text-sm md:text-base font-medium text-[#A74F2B] underline underline-offset-4 hover:text-[#7C3A1E]">{c.howLink} →</Link>
           </div>
         </section>

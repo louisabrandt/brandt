@@ -62,9 +62,9 @@ export default function Services() {
           {c.services.eyebrow}
         </SectionLabel>
 
-        <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal max-w-3xl mb-12">
+        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal max-w-3xl mb-12">
           <WordsPullUpMultiStyle segments={header} className="!justify-start text-left" />
-        </div>
+        </h1>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
           {/* Free intro call — featured dark accent card */}
@@ -131,6 +131,18 @@ export default function Services() {
             ))}
           </div>
           <p className="text-[#1D211E]/65 text-xs">{c.services.pricingNote}</p>
+        </div>
+
+        {/* What every package includes: why the price is worth it */}
+        <div className="mt-8 rounded-2xl bg-[#ECEAE2] border border-[#1D211E]/8 p-6 md:p-8 max-w-3xl">
+          <h2 className="text-lg md:text-xl font-medium text-[#1D211E]">{c.services.value.heading}</h2>
+          <ul className="mt-4 space-y-2.5">
+            {c.services.value.items.map((v) => (
+              <li key={v} className="flex gap-3 text-[#1D211E]/80 text-sm md:text-base leading-[1.6]">
+                <Check className="mt-1 h-4 w-4 shrink-0 text-[#5e6b4a]" strokeWidth={2} /> {v}
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Rhythm (deliberately non-binding) + "Which fits us?" */}

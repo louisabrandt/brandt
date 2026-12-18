@@ -6,7 +6,7 @@
  * Copy rules: no long dashes, warm and plain, never "Psychologin"/"psychologist" as a title,
  * always keep the "no diagnosis, no treatment of mental illness" line visible.
  */
-export type LandingKey = 'zypern' | 'online' | 'ehe' | 'ausland' | 'gottman' | 'intimitaet'
+export type LandingKey = 'zypern' | 'online' | 'einzel' | 'ehe' | 'ausland' | 'gottman' | 'intimitaet'
 
 export interface LandingContent {
   eyebrow: string
@@ -20,13 +20,15 @@ export interface LandingContent {
   image: string
   topicsEyebrow: string
   topicsHeading: string
-  topics: { title: string; text: string }[]
+  /** `id` makes a tile linkable (e.g. /einzelcoaching#trennung from the menu). */
+  topics: { title: string; text: string; id?: string }[]
   howEyebrow: string
   howHeading: string
   how: string[]
   howLink: string
   pricesHeading: string
-  prices: { label: string; value: string }[]
+  /** `amount` (EUR) feeds the Service JSON-LD offers. */
+  prices: { label: string; value: string; amount: string }[]
   pricesNote: string
   faqEyebrow: string
   faqHeading: string
@@ -36,16 +38,28 @@ export interface LandingContent {
 }
 
 const PRICES_DE = [
-  { label: 'Kennenlernen, 30 Min, online', value: 'kostenlos' },
-  { label: 'Einzelsitzung, 50 Min', value: '140 €' },
-  { label: 'Paarsitzung, 50 Min', value: '180 €' },
-  { label: '5er-Karte Einzel / Paar, 12 Monate gültig', value: '640 € / 820 €' },
+  { label: 'Kennenlernen, 30 Min, online', value: 'kostenlos', amount: '0' },
+  { label: 'Einzelsitzung, 50 Min', value: '140 €', amount: '140' },
+  { label: 'Paarsitzung, 50 Min', value: '180 €', amount: '180' },
+  { label: '5er-Karte Einzel / Paar, 12 Monate gültig', value: '640 € / 820 €', amount: '820' },
 ]
 const PRICES_EN = [
-  { label: 'Intro call, 30 min, online', value: 'free' },
-  { label: 'Individual session, 50 min', value: '€140' },
-  { label: 'Couple session, 50 min', value: '€180' },
-  { label: '5-session card, individual / couple, valid 12 months', value: '€640 / €820' },
+  { label: 'Intro call, 30 min, online', value: 'free', amount: '0' },
+  { label: 'Individual session, 50 min', value: '€140', amount: '140' },
+  { label: 'Couple session, 50 min', value: '€180', amount: '180' },
+  { label: '5-session card, individual / couple, valid 12 months', value: '€640 / €820', amount: '820' },
+]
+const PRICES_SOLO_DE = [
+  { label: 'Kennenlernen, 30 Min, online', value: 'kostenlos', amount: '0' },
+  { label: 'Einzelsitzung, 50 Min', value: '140 €', amount: '140' },
+  { label: '5er-Karte Einzel, 12 Monate gültig', value: '640 €', amount: '640' },
+  { label: 'Themenkurs einzeln, 90 Min live online', value: '150 €', amount: '150' },
+]
+const PRICES_SOLO_EN = [
+  { label: 'Intro call, 30 min, online', value: 'free', amount: '0' },
+  { label: 'Individual session, 50 min', value: '€140', amount: '140' },
+  { label: '5-session card, individual, valid 12 months', value: '€640', amount: '640' },
+  { label: 'Themed course, individual, 90 min live online', value: '€150', amount: '150' },
 ]
 const PRICES_NOTE_DE = 'Endpreise pro Sitzung, ohne Umsatzsteuer (Kleinunternehmerregelung, § 19 UStG). Ihr zahlt selbst, ohne Krankenkasse, ohne Diagnose und ohne Wartezeit.'
 const PRICES_NOTE_EN = 'Final prices per session, no VAT (small-business scheme, §19 German VAT Act). Private and self-paid: no insurance, no diagnosis, no waiting list.'
@@ -271,6 +285,114 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
         serviceType: 'Online couples counselling',
         areaServed: ['Worldwide (online)'],
         description: 'Couples therapy, counselling and relationship coaching online by video, in English and German, for couples and individuals worldwide. Gottman Method and approaches from sex therapy.',
+      },
+    },
+  },
+
+  /* ------------------------------------------------------------------ Einzelcoaching (individuals: patterns, breakup, self-worth, purpose) */
+  einzel: {
+    de: {
+      eyebrow: 'Online weltweit · persönlich in Paphos · Deutsch & Englisch',
+      heading: 'Einzelcoaching.',
+      headingItalic: 'Für deine Beziehungen, auch die zu dir selbst.',
+      sub: 'Für Menschen, die verstehen wollen, warum sich in ihren Beziehungen immer wieder dasselbe zeigt, die nach einer Trennung neuen Boden suchen oder sich selbst ein Stück verloren haben. Wir schauen auf deine Muster, deinen Selbstwert und darauf, was du wirklich willst. Per Video oder persönlich in Paphos, auf Deutsch oder Englisch.',
+      ctaNote: 'Kostenloses Kennenlernen · 30 Min · online · unverbindlich',
+      whatsapp: 'Per WhatsApp schreiben',
+      whatsappPrefill: 'Hallo Louisa, ich interessiere mich für Einzelcoaching und würde gern mehr erfahren.',
+      places: 'Per Video, weltweit, oder persönlich in Paphos auf Zypern. Termine auch abends nach Absprache.',
+      image: '/illustrations/the-ground-you-stand-on.webp',
+      topicsEyebrow: 'Womit Menschen allein zu mir kommen',
+      topicsHeading: 'Manchmal beginnt die Arbeit an einer Beziehung bei dir.',
+      topics: [
+        { id: 'muster', title: 'Immer wieder dasselbe Muster', text: 'Andere Menschen, ähnliche Geschichten: Du gerätst an Partner, die nicht verfügbar sind, kämpfst um Nähe oder ziehst dich zurück, sobald es ernst wird. Wir finden heraus, was sich wiederholt und woher es kommt.' },
+        { id: 'trennung', title: 'Nach der Trennung', text: 'Eine Trennung erschüttert mehr als den Alltag: das Bild von dir selbst, deine Pläne, dein Vertrauen. Hier ist Raum für den Schmerz und für die Frage, was du aus dieser Beziehung mitnimmst, damit die nächste nicht dieselbe wird.' },
+        { id: 'selbstwert', title: 'Selbstwert & Grenzen', text: 'Wenn dein Wert mit der Zustimmung anderer steigt und fällt, du zu viel gibst oder schwer Nein sagst. Du lernst, in der Nähe zu dir zu stehen, ohne dich zu verlieren.' },
+        { id: 'sinn', title: 'Sinn & Richtung', text: 'Nach einer Trennung, einem Umzug oder vielen Jahren, in denen andere Vorrang hatten, sortiert sich das Leben neu. Wir klären, was dir wichtig ist und wohin du willst, mit Blick auf die Menschen, mit denen du leben möchtest.' },
+        { title: 'Allein in einer Beziehung arbeiten', text: 'Dein Partner oder deine Partnerin will noch nicht mitkommen? Du kannst trotzdem anfangen. Wenn du anders reagierst, verändert sich oft auch etwas zwischen euch.' },
+        { title: 'Neu im Ausland', text: 'Ein neues Land, eine neue Sprache, weniger Netzwerk. Wer neu anfängt, stellt oft auch die eigenen Beziehungen und den eigenen Platz neu in Frage.' },
+      ],
+      howEyebrow: 'So arbeite ich im Einzelcoaching',
+      howHeading: 'Verstehen, was sich wiederholt. Dann anders wählen.',
+      how: [
+        'Am Anfang schauen wir auf das, was dich herbringt, und auf deine Geschichte: wie du Nähe, Vertrauen und Konflikt gelernt hast. Daraus entsteht ein klares Bild deiner Muster.',
+        'Danach arbeiten wir an konkreten Situationen aus deinem Leben, mit kleinen Übungen für die Zeit zwischen den Sitzungen. Wie oft du kommst, entscheidest du.',
+        'Ich arbeite mit Erkenntnissen aus der Bindungsforschung, der Emotionsregulation und der Paarforschung nach John Gottman. Konkret und alltagsnah, ohne Fachjargon.',
+        'Ich bin Louisa Brandt, M.Sc. Psychologie mit Schwerpunkt klinische Psychologie und Psychotherapie. Schon während des Studiums habe ich in der Ehe-, Familien- und Lebensberatung der Caritas Einzelne und Paare begleitet.',
+        'Einzelcoaching ist keine Psychotherapie. Ich stelle keine Diagnosen und behandle keine psychischen Erkrankungen. Wenn eine Psychotherapie der bessere Weg ist, sage ich das offen.',
+      ],
+      howLink: 'Ablauf und Preise ansehen',
+      pricesHeading: 'Was es kostet',
+      prices: PRICES_SOLO_DE,
+      pricesNote: 'Endpreise, ohne Umsatzsteuer (Kleinunternehmerregelung, § 19 UStG). Du zahlst selbst, ohne Krankenkasse, ohne Diagnose und ohne Wartezeit.',
+      faqEyebrow: 'Häufige Fragen',
+      faqHeading: 'Was Menschen vor dem ersten Einzelcoaching wissen möchten.',
+      faq: [
+        { q: 'Für wen ist Einzelcoaching geeignet?', a: 'Für Menschen, die etwas in ihren Beziehungen verstehen oder verändern wollen: in einer Partnerschaft, nach einer Trennung, als Single oder im Verhältnis zu Familie und Freunden. Und für alle, die wieder mehr bei sich ankommen möchten.' },
+        { q: 'Ich bin in einer Beziehung. Kann ich trotzdem allein kommen?', a: 'Ja. Viele beginnen allein, weil sie zuerst für sich klären möchten, was sie wollen, oder weil das Gegenüber noch zögert. Wenn ihr später gemeinsam weitermachen möchtet, ist das jederzeit möglich.' },
+        { q: 'Hilft Coaching bei Liebeskummer?', a: 'Coaching nimmt den Schmerz nicht weg, aber es gibt ihm einen Rahmen. Wir sortieren, was passiert ist, was du jetzt brauchst und was du mitnimmst. Wenn du über Wochen kaum schlafen, essen oder arbeiten kannst, ist eine ärztliche oder psychotherapeutische Abklärung wichtig. Das sage ich dir dann offen.' },
+        { q: 'Ist das Life-Coaching?', a: 'Nicht im klassischen Sinn. Es geht nicht um Zielpläne oder Motivation, sondern darum, wie du in Beziehung gehst, mit anderen und mit dir selbst. Fragen nach Sinn und Richtung haben hier Platz, weil sie fast immer mit den Menschen in deinem Leben verbunden sind.' },
+        { q: 'Was kostet Einzelcoaching?', a: 'Das Kennenlernen ist kostenlos (30 Minuten). Eine Einzelsitzung kostet 140 € (50 Minuten), mit der 5er-Karte 128 € pro Sitzung. Wer erst ein Thema vertiefen möchte, bucht einen Themenkurs: 90 Minuten live online für 150 €.' },
+        { q: 'Online oder vor Ort?', a: 'Beides. Per Video weltweit oder persönlich in Paphos auf Zypern, auf Deutsch oder Englisch.' },
+        { q: 'Ist das vertraulich?', a: 'Ja. Was du mir erzählst, bleibt vertraulich. Es wird nichts über eine Krankenkasse abgerechnet, es entsteht also auch keine Diagnose in einer Akte.' },
+        { q: 'Ist das Therapie?', a: 'Nein, Einzelcoaching ist keine Psychotherapie. Ich stelle keine Diagnosen und behandle keine psychischen Erkrankungen. In einer akuten Krise wende dich bitte an eine Ärztin, einen Arzt oder den Notruf (112).' },
+      ],
+      service: {
+        name: 'Einzelcoaching für Beziehungen und persönliche Entwicklung',
+        serviceType: 'Beziehungscoaching für Einzelne',
+        areaServed: ['Paphos, Zypern', 'Deutschland', 'Österreich', 'Schweiz', 'weltweit (online)'],
+        description: 'Einzelcoaching auf Deutsch und Englisch, online und in Paphos: Beziehungsmuster verstehen, nach einer Trennung neu Boden finden, Selbstwert, Grenzen, Sinn und Richtung.',
+      },
+    },
+    en: {
+      eyebrow: 'Online worldwide · in person in Paphos · English & German',
+      heading: 'Individual coaching.',
+      headingItalic: 'For your relationships, including the one with yourself.',
+      sub: 'For people who want to understand why the same things keep happening in their relationships, who are looking for solid ground after a breakup, or who have lost a part of themselves along the way. We look at your patterns, your self-worth and what you really want. By video or in person in Paphos, in English or German.',
+      ctaNote: 'Free intro call · 30 min · online · no obligation',
+      whatsapp: 'Message on WhatsApp',
+      whatsappPrefill: 'Hi Louisa, I am interested in individual coaching and would love to learn more.',
+      places: 'By video, worldwide, or in person in Paphos, Cyprus. Evenings by arrangement.',
+      image: '/illustrations/the-ground-you-stand-on.webp',
+      topicsEyebrow: 'What people bring on their own',
+      topicsHeading: 'Sometimes the work on a relationship starts with you.',
+      topics: [
+        { id: 'muster', title: 'The same pattern, again', text: 'Different people, similar stories: you end up with partners who are not available, fight for closeness, or pull away as soon as it gets serious. We find out what keeps repeating and where it comes from.' },
+        { id: 'trennung', title: 'After a breakup', text: 'A breakup shakes more than your routine: your image of yourself, your plans, your trust. Here there is room for the pain and for the question of what you take from this relationship, so the next one is not the same.' },
+        { id: 'selbstwert', title: 'Self-worth & boundaries', text: 'When your worth rises and falls with other people\'s approval, when you give too much or find it hard to say no. You learn to stand by yourself in closeness without losing yourself.' },
+        { id: 'sinn', title: 'Purpose & direction', text: 'After a breakup, a move or many years in which others came first, life rearranges itself. We clarify what matters to you and where you want to go, with an eye on the people you want to live with.' },
+        { title: 'Working on a relationship alone', text: 'Your partner does not want to come yet? You can still start. When you respond differently, something between you often shifts too.' },
+        { title: 'New abroad', text: 'A new country, a new language, a smaller network. Starting over often means questioning your relationships and your own place as well.' },
+      ],
+      howEyebrow: 'How individual coaching works',
+      howHeading: 'Understand what repeats. Then choose differently.',
+      how: [
+        'We start with what brings you and with your story: how you learned closeness, trust and conflict. From that, a clear picture of your patterns emerges.',
+        'Then we work on concrete situations from your life, with small exercises for the time between sessions. How often you come is up to you.',
+        'I draw on attachment research, emotional regulation and John Gottman\'s couples research. Concrete and practical, without jargon.',
+        'I am Louisa Brandt, M.Sc. Psychology with a focus on clinical psychology and psychotherapy. During my studies I already supported individuals and couples at Caritas marriage, family and life counselling.',
+        'Individual coaching is not psychotherapy. I do not diagnose or treat mental illness. If psychotherapy would be the better route, I will say so openly.',
+      ],
+      howLink: 'See process and prices',
+      pricesHeading: 'What it costs',
+      prices: PRICES_SOLO_EN,
+      pricesNote: 'Final prices, no VAT (small-business scheme). Private and self-paid: no insurance, no diagnosis, no waiting list.',
+      faqEyebrow: 'Common questions',
+      faqHeading: 'What people want to know before their first individual session.',
+      faq: [
+        { q: 'Who is individual coaching for?', a: 'For people who want to understand or change something in their relationships: in a partnership, after a breakup, as a single person or with family and friends. And for anyone who wants to feel more at home in themselves again.' },
+        { q: 'I am in a relationship. Can I still come on my own?', a: 'Yes. Many people start on their own because they want to get clear about what they want first, or because their partner is hesitant. If you later want to continue together, that is always possible.' },
+        { q: 'Does coaching help with heartbreak?', a: 'Coaching does not take the pain away, but it gives it a frame. We sort out what happened, what you need now and what you take with you. If for weeks you can barely sleep, eat or work, a check-up with a doctor or psychotherapist is important. I will tell you so openly.' },
+        { q: 'Is this life coaching?', a: 'Not in the classic sense. It is not about goal plans or motivation, but about how you relate, to others and to yourself. Questions of purpose and direction have a place here because they are almost always tied to the people in your life.' },
+        { q: 'How much does individual coaching cost?', a: 'The intro call is free (30 minutes). An individual session is €140 (50 minutes), or €128 with the 5-session card. If you want to explore one topic first, book a themed course: 90 minutes live online for €150.' },
+        { q: 'Online or in person?', a: 'Both. By video worldwide or in person in Paphos, Cyprus, in English or German.' },
+        { q: 'Is it confidential?', a: 'Yes. What you tell me stays confidential. Nothing is billed through health insurance, so no diagnosis ends up in an insurance file.' },
+        { q: 'Is this therapy?', a: 'No, individual coaching is not psychotherapy. I do not diagnose or treat mental illness. In an acute crisis, please contact a doctor or your local emergency number.' },
+      ],
+      service: {
+        name: 'Individual coaching for relationships and personal growth',
+        serviceType: 'Relationship coaching for individuals',
+        areaServed: ['Paphos, Cyprus', 'Worldwide (online)'],
+        description: 'Individual coaching in English and German, online and in Paphos: understand relationship patterns, find solid ground after a breakup, self-worth, boundaries, purpose and direction.',
       },
     },
   },
@@ -524,7 +646,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
         { q: 'Ist Eheberatung vor einer Scheidung noch sinnvoll?', a: 'Oft ja. Manche Paare finden wieder zueinander, andere merken, dass eine Trennung der richtige Weg ist. Beides ist leichter, wenn ihr vorher gut miteinander gesprochen habt, besonders wenn Kinder da sind.' },
         { q: 'Was, wenn nur einer von uns weitermachen will?', a: 'Das ist häufig. Dann klären wir zuerst, wo jeder von euch steht, ohne Druck in eine Richtung. Ihr könnt auch allein beginnen, wenn dein Partner oder deine Partnerin noch zögert.' },
         { q: 'Gibt es kostenlose Eheberatung?', a: 'Ja. Kirchliche und kommunale Ehe-, Familien- und Lebensberatungsstellen beraten oft kostenfrei oder gegen Spende, in Österreich die geförderten Familienberatungsstellen kostenlos. Häufig gibt es Wartezeiten. Bei mir bucht ihr direkt und wählt euren Termin selbst.' },
-        { q: 'Was kostet Eheberatung online bei dir?', a: 'Das Kennenlernen ist kostenlos (30 Minuten). Eine Paarsitzung kostet 180 €, mit der 5er-Karte 164 € pro Sitzung. Ein günstiger Einstieg ist ein Themenkurs: 90 Minuten live online für 220 € als Paar.' },
+        { q: 'Was kostet Eheberatung online bei dir?', a: 'Das Kennenlernen ist kostenlos (30 Minuten). Eine Paarsitzung kostet 180 €, mit der 5er-Karte 164 € pro Sitzung. Wer erst ein Thema vertiefen möchte, bucht einen Themenkurs: 90 Minuten live online für 220 € als Paar.' },
         { q: 'Ist das vertraulich?', a: 'Ja. Was ihr mir erzählt, bleibt vertraulich. Es wird nichts über eine Krankenkasse abgerechnet, es entsteht also auch keine Diagnose in einer Akte.' },
         { q: 'Ist das Therapie?', a: 'Es ist strukturiertes Beziehungscoaching und Paarberatung mit Methoden aus der Paartherapie. Ich stelle keine Diagnosen und behandle keine psychischen Erkrankungen. In einer akuten Krise wende dich bitte an eine Ärztin, einen Arzt oder den Notruf (112).' },
       ],
@@ -575,7 +697,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
         { q: 'Do we have to be married?', a: 'No. Marriage counselling is for every couple who has chosen a shared future, with or without a marriage certificate.' },
         { q: 'Is marriage counselling still worth it before a divorce?', a: 'Often, yes. Some couples find their way back to each other, others realise that separating is the right path. Both are easier once you have talked well, especially if there are children.' },
         { q: 'What if only one of us wants to continue?', a: 'That is common. We first clarify where each of you stands, without pushing in either direction. You can also start on your own if your partner is still hesitant.' },
-        { q: 'What does online marriage counselling cost with you?', a: 'The intro call is free (30 minutes). A couple session is €180, or €164 with the 5-session card. An affordable first step is a themed course: 90 minutes live online for €220 as a couple.' },
+        { q: 'What does online marriage counselling cost with you?', a: 'The intro call is free (30 minutes). A couple session is €180, or €164 with the 5-session card. If you want to explore one topic first, book a themed course: 90 minutes live online for €220 as a couple.' },
         { q: 'Which language are sessions in?', a: 'English, German or both, whatever works best for the two of you. This is especially helpful for binational couples.' },
         { q: 'Is it confidential?', a: 'Yes. What you tell me stays confidential. Nothing is billed through health insurance, so no diagnosis ends up in an insurance file.' },
         { q: 'Is this therapy?', a: 'It is structured relationship coaching and counselling using methods from couples therapy. I do not diagnose or treat mental illness. In an acute crisis, please contact a doctor or your local emergency number.' },
@@ -632,7 +754,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
         { q: 'Wir leben gerade in verschiedenen Ländern. Geht das?', a: 'Ja. Jede und jeder schaltet sich vom eigenen Ort aus zu. Bei verschiedenen Zeitzonen finden wir einen Termin, der für beide passt.' },
         { q: 'Wir überlegen, zurückzugehen. Hilft Paarberatung bei der Entscheidung?', a: 'Ja, das ist ein häufiges Thema. Wir schauen, was jeder von euch braucht und befürchtet, damit ihr eine Entscheidung trefft, die ihr beide tragen könnt.' },
         { q: 'Zahlt eine Krankenversicherung?', a: 'In der Regel nicht. Paarberatung ohne Krankheitsbezug ist üblicherweise keine Versicherungsleistung. Ob eine Auslands- oder Expat-Versicherung etwas übernimmt, hängt vom Tarif ab; fragt im Zweifel nach.' },
-        { q: 'Was kostet das?', a: 'Das Kennenlernen ist kostenlos (30 Minuten). Eine Paarsitzung kostet 180 €, mit der 5er-Karte 164 € pro Sitzung. Ein günstiger Einstieg ist ein Themenkurs: 90 Minuten live online für 220 € als Paar.' },
+        { q: 'Was kostet das?', a: 'Das Kennenlernen ist kostenlos (30 Minuten). Eine Paarsitzung kostet 180 €, mit der 5er-Karte 164 € pro Sitzung. Wer erst ein Thema vertiefen möchte, bucht einen Themenkurs: 90 Minuten live online für 220 € als Paar.' },
         { q: 'Ist das Therapie?', a: 'Es ist strukturiertes Beziehungscoaching und Paarberatung mit Methoden aus der Paartherapie. Ich stelle keine Diagnosen und behandle keine psychischen Erkrankungen. In einer akuten Krise wende dich bitte an eine Ärztin, einen Arzt oder den Notruf in deinem Land.' },
       ],
       service: {
@@ -682,7 +804,7 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
         { q: 'We currently live in different countries. Does that work?', a: 'Yes. Each of you joins from where you are. Across time zones we find a slot that works for both.' },
         { q: 'We are thinking about moving back. Can counselling help us decide?', a: 'Yes, this is a common topic. We look at what each of you needs and fears, so you can reach a decision you can both live with.' },
         { q: 'Will health insurance pay?', a: 'Usually not. Couples counselling without an illness is generally not an insurance benefit. Whether an international or expat policy covers anything depends on the plan, so check with your insurer.' },
-        { q: 'How much does it cost?', a: 'The intro call is free (30 minutes). A couple session is €180, or €164 with the 5-session card. An affordable first step is a themed course: 90 minutes live online for €220 as a couple.' },
+        { q: 'How much does it cost?', a: 'The intro call is free (30 minutes). A couple session is €180, or €164 with the 5-session card. If you want to explore one topic first, book a themed course: 90 minutes live online for €220 as a couple.' },
         { q: 'Do you also see couples in person?', a: 'Yes, in Paphos, Cyprus. Everywhere else we work by video.' },
         { q: 'Is this therapy?', a: 'It is structured relationship coaching and counselling using methods from couples therapy. I do not diagnose or treat mental illness. In an acute crisis, please contact a doctor or your local emergency number.' },
       ],
@@ -697,9 +819,10 @@ export const LANDINGS: Record<LandingKey, Record<'de' | 'en', LandingContent>> =
 }
 
 /** Matching guide articles (2-3) and one themed course per landing page: offers link to knowledge and back. */
-export const LANDING_RELATED: Record<LandingKey, { articles: string[]; course: string }> = {
+export const LANDING_RELATED: Record<LandingKey, { articles: string[]; course: string; partner?: false }> = {
   zypern: { articles: ['erste-sitzung-paartherapie', 'wann-ist-paartherapie-sinnvoll', 'paartherapie-kosten'], course: 'beneath-the-argument' },
   online: { articles: ['paartherapie-online-wirkt-das', 'immer-derselbe-streit', 'paartherapie-kosten'], course: 'say-what-you-need' },
+  einzel: { articles: ['paartherapie-allein', 'beziehungscoaching-oder-paartherapie', 'paartherapie-oder-trennung'], course: 'the-ground-you-stand-on', partner: false },
   ehe: { articles: ['paartherapie-oder-trennung', 'wann-ist-es-fuer-paartherapie-zu-spaet', 'vertrauen-wieder-aufbauen'], course: 'where-it-began' },
   ausland: { articles: ['paartherapie-auswandern-binationale-paare', 'paartherapie-online-wirkt-das', 'immer-derselbe-streit'], course: 'into-their-world' },
   gottman: { articles: ['vier-apokalyptische-reiter-beziehung', 'immer-derselbe-streit', 'beziehungscoaching-oder-paartherapie'], course: 'beneath-the-argument' },
@@ -709,6 +832,9 @@ export const LANDING_RELATED: Record<LandingKey, { articles: string[]; course: s
 /** Shared copy for every landing page: the hesitant partner, and the reading list heading. */
 export const LANDING_SHARED = {
   de: {
+    authorRole: 'M.Sc. Psychologie · Beziehungscoach',
+    authorText: 'Paare und Einzelne, auf Deutsch und Englisch, online und in Paphos.',
+    authorLink: 'Mehr über mich',
     partnerEyebrow: 'Allein anfangen',
     partnerHeading: 'Wenn dein Partner noch nicht mitkommen will',
     partnerText: [
@@ -721,6 +847,9 @@ export const LANDING_SHARED = {
     courseTag: 'Themenkurs · 90 Min · live online',
   },
   en: {
+    authorRole: 'M.Sc. Psychology · Relationship coach',
+    authorText: 'Couples and individuals, in English and German, online and in Paphos.',
+    authorLink: 'More about me',
     partnerEyebrow: 'Starting on your own',
     partnerHeading: 'If your partner does not want to come yet',
     partnerText: [

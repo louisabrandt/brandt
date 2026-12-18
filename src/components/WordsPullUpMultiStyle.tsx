@@ -22,7 +22,7 @@ export default function WordsPullUpMultiStyle({
   className = '',
   staggerDelay = 0.08,
 }: WordsPullUpMultiStyleProps) {
-  const ref = useRef<HTMLDivElement>(null)
+  const ref = useRef<HTMLSpanElement>(null)
   const isInView = useInView(ref, { once: true })
 
   // Flatten segments into a single ordered list of words, each carrying its
@@ -34,8 +34,9 @@ export default function WordsPullUpMultiStyle({
       .map((word) => ({ word, className: segment.className ?? '' })),
   )
 
+  // A <span>, so it can sit inside a heading (<h1>/<h2>) without invalid markup.
   return (
-    <div
+    <span
       ref={ref}
       className={`inline-flex flex-wrap justify-center ${className}`}
     >
@@ -55,6 +56,6 @@ export default function WordsPullUpMultiStyle({
           {word}
         </m.span>
       ))}
-    </div>
+    </span>
   )
 }

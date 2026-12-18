@@ -51,7 +51,7 @@ const META = {
       desc: 'Louisa Brandt, M.Sc. Psychologie: wie ich mit Paaren und Einzelnen arbeite, mit Gottman-Methode und Ansätzen aus der Sexualtherapie. Online und in Paphos.',
     },
     '/coaching': {
-      title: 'Coaching mit Louisa Brandt: Preise & Ablauf',
+      title: 'Paarberatung & Einzelcoaching: Preise & Ablauf | Brandt',
       desc: 'Beziehungscoaching für Paare und Einzelne: Paarsitzung 180 €, Einzelsitzung 140 €, 5er-Karte. Online oder in Paphos. Das Kennenlernen ist kostenlos.',
     },
     '/courses': {
@@ -65,6 +65,10 @@ const META = {
     '/paartherapie-zypern': {
       title: 'Paartherapie in Paphos, Zypern, auf Deutsch | Brandt',
       desc: 'Paartherapie und Paarberatung in Paphos auf Deutsch und Englisch mit Louisa Brandt, M.Sc. Psychologie. Persönlich oder online, auch abends.',
+    },
+    '/einzelcoaching': {
+      title: 'Einzelcoaching: Trennung, Selbstwert, Beziehungen | Brandt',
+      desc: 'Einzelcoaching mit Louisa Brandt: Beziehungsmuster verstehen, nach einer Trennung neuen Boden finden, Selbstwert und Richtung. Online und in Paphos.',
     },
     '/paartherapie-online': {
       title: 'Paartherapie & Paarberatung online auf Deutsch | Brandt',
@@ -102,7 +106,7 @@ const META = {
       desc: 'Louisa Brandt, M.Sc. Psychology: how I work with couples and individuals, with the Gottman Method and sex therapy approaches. Online and in Paphos, Cyprus.',
     },
     '/coaching': {
-      title: 'Coaching with Louisa Brandt: Prices & Process',
+      title: 'Couples & Individual Coaching: Prices & Process | Brandt',
       desc: 'Relationship coaching for couples and individuals: couple session €180, individual €140, 5-session card. Online or in Paphos. The intro call is free.',
     },
     '/courses': {
@@ -116,6 +120,10 @@ const META = {
     '/paartherapie-zypern': {
       title: 'Couples Therapy in Paphos, Cyprus (English & German)',
       desc: 'Couples therapy and counselling in Paphos in English and German with Louisa Brandt, M.Sc. Psychology. In person or online, evenings too. Free intro call.',
+    },
+    '/einzelcoaching': {
+      title: 'Individual Coaching: Breakups, Self-Worth | Brandt',
+      desc: 'Individual coaching with Louisa Brandt: understand your relationship patterns, recover after a breakup, build self-worth and direction. Online and Paphos.',
     },
     '/paartherapie-online': {
       title: 'Online Couples Therapy & Counselling, EN & DE | Brandt',
@@ -209,8 +217,8 @@ const writePage = (routePath, html) => {
   console.log(`Prerendered ${routePath}`)
 }
 
-const PAGE_BASES = ['/', '/paartherapie-online', '/eheberatung-online', '/paartherapie-auswanderer', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet', '/about', '/coaching', '/courses', '/rela', '/contact']
-const LANDING_BASES = ['/paartherapie-online', '/eheberatung-online', '/paartherapie-auswanderer', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet']
+const PAGE_BASES = ['/', '/paartherapie-online', '/einzelcoaching', '/eheberatung-online', '/paartherapie-auswanderer', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet', '/about', '/coaching', '/courses', '/rela', '/contact']
+const LANDING_BASES = ['/paartherapie-online', '/einzelcoaching', '/eheberatung-online', '/paartherapie-auswanderer', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet']
 const urls = []
 
 for (const lang of LANGS) {

@@ -22,9 +22,9 @@ export default function About() {
         </SectionLabel>
 
         {/* Heading */}
-        <div className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl mx-auto leading-[0.98] sm:leading-[0.92] text-[#1D211E]">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal mx-auto leading-[0.98] sm:leading-[0.92] text-[#1D211E]">
           <WordsPullUpMultiStyle segments={headingSegments} />
-        </div>
+        </h1>
 
         {/* Portrait */}
         <m.img

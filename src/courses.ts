@@ -107,7 +107,7 @@ export const COURSES: Course[] = [
       ],
       format: 'Online · reflective work at your own pace',
       forWhom:
-        'Anyone who loses themselves in relationships, or whose confidence rises and falls with their partner.',
+        'Anyone who loses themselves in relationships, whose confidence rises and falls with another person, or who is looking for solid ground again after a breakup.',
       audience: 'For individuals & couples',
     },
     de: {
@@ -127,7 +127,7 @@ export const COURSES: Course[] = [
       ],
       format: 'Online · reflektierende Arbeit in deinem Tempo',
       forWhom:
-        'Für alle, die sich in Beziehungen verlieren oder deren Selbstvertrauen mit dem Partner steigt und fällt.',
+        'Für alle, die sich in Beziehungen verlieren, deren Selbstvertrauen mit einem anderen Menschen steigt und fällt, oder die nach einer Trennung wieder Boden unter den Füßen suchen.',
       audience: 'Für Einzelne & Paare',
     },
   },
@@ -139,36 +139,36 @@ export const COURSES: Course[] = [
       title: 'Finding Your Purpose',
       tag: 'Purpose & direction',
       description:
-        'Discovering who you are and what you want the relationship to be for, moving from drifting to choosing.',
+        'Discovering who you are and what you want, in a relationship or on your own: moving from drifting to choosing.',
       intro:
-        "It's easy to lose your sense of direction inside a long relationship. You organise around the other person, or around keeping the peace, until you're not quite sure what you want any more. This course is about reconnecting with your own purpose: what you value, what you're building, and what you want this relationship to serve, so it becomes something you actively choose rather than something that simply happens to you.",
+        "In a long relationship, after a breakup or in a phase of upheaval, it's easy to lose your sense of direction. You organise around other people, or around keeping the peace, until you're not quite sure what you want any more. This course is about reconnecting with your own purpose: what you value, what you want to build, and what you want your relationships to stand for, so your life becomes something you actively choose rather than something that simply happens to you.",
       learn: [
         'Reconnecting with what you actually value and want',
         "Telling the difference between the relationship's needs and your own",
         'Moving from drifting to consciously choosing',
-        'Bringing your direction into the relationship without losing it',
-        'Building a shared sense of purpose, together',
+        'Bringing your direction into a relationship without losing it',
+        'As a couple: building a shared sense of purpose',
       ],
       format: 'Online · reflective work at your own pace',
-      forWhom: "Anyone who feels they've lost their direction inside the relationship.",
+      forWhom: 'Anyone who has lost their direction: in a relationship, after a breakup or in a phase of upheaval.',
       audience: 'For individuals & couples',
     },
     de: {
       title: 'Deinen Sinn finden',
       tag: 'Sinn & Richtung',
       description:
-        'Entdecken, wer du bist und wofür die Beziehung da sein soll, vom Sich-treiben-Lassen zum bewussten Wählen.',
+        'Entdecken, wer du bist und was du willst, in einer Beziehung oder für dich allein: vom Sich-treiben-Lassen zum bewussten Wählen.',
       intro:
-        'In einer langen Beziehung verliert man leicht die Richtung. Man richtet sich nach dem anderen, oder danach, den Frieden zu wahren, bis man nicht mehr genau weiß, was man eigentlich will. In diesem Kurs verbindest du dich wieder mit deinem eigenen Sinn: was dir wichtig ist, was du aufbaust und wofür diese Beziehung stehen soll, damit sie etwas wird, das du bewusst wählst, statt etwas, das dir einfach zustößt.',
+        'In einer langen Beziehung, nach einer Trennung oder in einer Phase des Umbruchs verliert man leicht die Richtung. Man richtet sich nach anderen, oder danach, den Frieden zu wahren, bis man nicht mehr genau weiß, was man eigentlich will. In diesem Kurs verbindest du dich wieder mit deinem eigenen Sinn: was dir wichtig ist, was du aufbauen willst und wofür deine Beziehungen stehen sollen, damit dein Leben etwas wird, das du bewusst wählst, statt etwas, das dir einfach zustößt.',
       learn: [
         'Dich wieder mit dem verbinden, was dir wirklich wichtig ist',
         'Den Unterschied zwischen den Bedürfnissen der Beziehung und deinen eigenen erkennen',
         'Vom Treiben zum bewussten Wählen kommen',
-        'Deine Richtung in die Beziehung bringen, ohne sie zu verlieren',
-        'Gemeinsam einen geteilten Sinn aufbauen',
+        'Deine Richtung in eine Beziehung bringen, ohne sie zu verlieren',
+        'Als Paar: einen gemeinsamen Sinn aufbauen',
       ],
       format: 'Online · reflektierende Arbeit in deinem Tempo',
-      forWhom: 'Für alle, die das Gefühl haben, ihre Richtung in der Beziehung verloren zu haben.',
+      forWhom: 'Für alle, die ihre Richtung verloren haben: in einer Beziehung, nach einer Trennung oder in einer Phase des Umbruchs.',
       audience: 'Für Einzelne & Paare',
     },
   },

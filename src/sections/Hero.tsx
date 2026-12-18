@@ -3,12 +3,15 @@ import Navbar from '../components/Navbar'
 import LazyVideo from '../components/LazyVideo'
 import PrimaryCTA from '../components/PrimaryCTA'
 import { HERO_VIDEO_URL, HERO_POSTER_URL, TEXT_COLOR } from '../constants'
+import { Link } from 'react-router-dom'
 import { useContent } from '../i18n/content'
+import { useLang } from '../i18n/lang'
 
 const EASE = [0.16, 1, 0.3, 1] as const
 
 export default function Hero() {
   const c = useContent()
+  const { l } = useLang()
   return (
     <section className="h-hero w-full p-4 md:p-6 bg-[#2E3A33]">
       <div className="relative h-full w-full overflow-hidden rounded-2xl md:rounded-[2rem]">
@@ -75,6 +78,15 @@ export default function Hero() {
             >
               <PrimaryCTA />
               <p className="mt-3 text-primary/60 text-xs">{c.hero.ctaNote}</p>
+              {/* Two doors: couples and individuals find their page straight away */}
+              <p className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-primary/75">
+                <span className="text-primary/55">{c.hero.entriesLabel}</span>
+                {[c.hero.entryCouple, c.hero.entrySolo].map((e) => (
+                  <Link key={e.to} to={l(e.to)} className="underline underline-offset-4 decoration-primary/40 hover:text-primary hover:decoration-primary">
+                    {e.label} →
+                  </Link>
+                ))}
+              </p>
             </m.div>
           </div>
         </div>

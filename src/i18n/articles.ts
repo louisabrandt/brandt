@@ -551,7 +551,7 @@ export const ARTICLES: Article[] = [
           ],
           list: [
             { t: 'Kennenlernen: kostenlos', d: '30 Minuten online, unverbindlich. Wir klären, worum es euch geht und ob die Zusammenarbeit passt.' },
-            { t: 'Themenkurs: 220 € als Paar / 150 € einzeln', d: '90 Minuten live online zu einem Thema wie Streit, Nähe oder Begehren. Der günstigste Einstieg, ohne sich festzulegen.' },
+            { t: 'Themenkurs: 220 € als Paar / 150 € einzeln', d: '90 Minuten live online zu einem Thema wie Streit, Nähe oder Begehren. Ein Einstieg mit festem Rahmen: ein Thema, eine Sitzung, Unterlagen inklusive, ohne sich festzulegen.' },
             { t: '5er-Karte: 820 € als Paar / 640 € einzeln', d: 'Fünf Sitzungen, also 164 € pro Paarsitzung. Flexibel in eurem Rhythmus einlösbar und 12 Monate gültig. Nicht genutzte Sitzungen werden erstattet.' },
             { t: 'Einzelne Paarsitzung: 180 €', d: '50 Minuten, online per Video auf Deutsch oder Englisch oder persönlich in Paphos auf Zypern.' },
             { t: 'Einzelsitzung: 140 €', d: '50 Minuten, zum Beispiel wenn dein Partner oder deine Partnerin noch nicht mitkommen möchte.' },
@@ -672,7 +672,7 @@ export const ARTICLES: Article[] = [
           ],
           list: [
             { t: 'Intro call: free', d: '30 minutes online, no obligation. We clarify what brings you and whether working together is a good fit.' },
-            { t: 'Themed course: €220 couple / €150 individual', d: '90 minutes live online on one topic such as conflict, closeness or desire. The most affordable first step, without committing.' },
+            { t: 'Themed course: €220 couple / €150 individual', d: '90 minutes live online on one topic such as conflict, closeness or desire. A first step with a fixed scope: one topic, one session, materials included, without committing.' },
             { t: '5-session card: €820 couple / €640 individual', d: 'Five sessions, so €164 per couple session. Use them at your own rhythm within 12 months. Unused sessions are refunded.' },
             { t: 'Single couple session: €180', d: '50 minutes, online by video in English or German, or in person in Paphos, Cyprus.' },
             { t: 'Individual session: €140', d: '50 minutes, for example if your partner is not ready to join yet.' },

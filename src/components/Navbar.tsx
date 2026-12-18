@@ -41,15 +41,20 @@ export default function Navbar() {
             'menu' in n ? (
               <span key={n.to} className="text-xs sm:text-sm font-light">
                 <span className="md:hidden">
-                  <NavLink label={c.nav[n.key]} to={l(n.to)} />
+                  <NavLink label={c.navShort[n.key]} to={l(n.to)} />
                 </span>
                 <span className="hidden md:inline-block">
-                  <OffersMenu pill label={c.nav[n.key]} triggerClass="py-2 text-[rgba(225,224,204,0.8)] hover:text-[#F1EFE7] transition-colors duration-300" />
+                  <OffersMenu pill kind={n.menu} label={c.nav[n.key]} triggerClass="py-2 text-[rgba(225,224,204,0.8)] hover:text-[#F1EFE7] transition-colors duration-300" />
                 </span>
               </span>
             ) : (
               <span key={n.to} className="text-xs sm:text-sm font-light">
-                <NavLink label={c.nav[n.key]} to={l(n.to)} />
+                <span className="md:hidden">
+                  <NavLink label={c.navShort[n.key]} to={l(n.to)} />
+                </span>
+                <span className="hidden md:inline">
+                  <NavLink label={c.nav[n.key]} to={l(n.to)} />
+                </span>
               </span>
             ),
           )}

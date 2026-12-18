@@ -21,6 +21,7 @@ const Ctx = createContext<LangCtx>({ lang: 'de', l: (p) => p, other: { lang: 'en
 export const EN_SLUGS: Record<string, string> = {
   '/paartherapie-zypern': '/couples-therapy-paphos',
   '/paartherapie-online': '/online-couples-therapy',
+  '/einzelcoaching': '/individual-coaching',
   '/eheberatung-online': '/online-marriage-counselling',
   '/paartherapie-auswanderer': '/couples-therapy-expats',
   '/paartherapie-gottman-methode': '/gottman-method-couples-therapy',
@@ -48,7 +49,8 @@ export function langFromPath(pathname: string): Lang {
 export function localize(path: string, lang: Lang): string {
   if (lang === 'de') return path
   if (path === '/') return '/en'
-  return `/en${EN_SLUGS[path] ?? path}`
+  const [base, hash] = path.split('#')
+  return `/en${EN_SLUGS[base] ?? base}${hash ? `#${hash}` : ''}`
 }
 
 export function LanguageProvider({ children }: { children: ReactNode }) {

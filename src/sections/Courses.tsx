@@ -23,7 +23,7 @@ export default function Courses() {
           {c.coursesSection.eyebrow}
         </SectionLabel>
 
-        <m.h2
+        <m.h1
           initial={{ y: 20, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true, margin: '-80px' }}
@@ -32,7 +32,7 @@ export default function Courses() {
         >
           {c.coursesSection.heading}{' '}
           <span className="font-serif italic">{c.coursesSection.headingItalic}</span>
-        </m.h2>
+        </m.h1>
 
         <p className="mt-6 max-w-2xl text-sm md:text-base leading-[1.6] text-[#1D211E]/75">
           {c.coursesSection.intro}

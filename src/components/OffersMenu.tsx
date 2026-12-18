@@ -4,9 +4,13 @@ import { ChevronDown } from 'lucide-react'
 import { useLang } from '../i18n/lang'
 import { useContent } from '../i18n/content'
 
-/** Menu columns: how I work (process & prices + approach), where, concerns. */
-function useColumns() {
+export type MenuKind = 'couple' | 'solo'
+
+/** Menu columns. Couples: how I work (process & prices + approach), where, concerns.
+ *  Individuals: the Einzelcoaching page + prices, its concerns (anchors), starter courses. */
+function useColumns(kind: MenuKind) {
   const o = useContent().offers
+  if (kind === 'solo') return o.solo
   const [where, concerns, approach] = o.groups
   return [
     { heading: o.menuHow, items: [o.menuPrices, ...approach.items] },
@@ -19,12 +23,12 @@ function useColumns() {
  *  toggles it shut, since hover already opened it),
  *  closes on Escape, outside click and navigation. `pill` centres the panel on the
  *  hero navbar (the wrapper is then not the positioning parent). */
-export function OffersMenu({ label, triggerClass, pill = false }: { label: string; triggerClass: string; pill?: boolean }) {
+export function OffersMenu({ kind, label, triggerClass, pill = false }: { kind: MenuKind; label: string; triggerClass: string; pill?: boolean }) {
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
   const { pathname } = useLocation()
   const { l } = useLang()
-  const cols = useColumns()
+  const cols = useColumns(kind)
 
   useEffect(() => setOpen(false), [pathname])
   useEffect(() => {
@@ -42,7 +46,8 @@ export function OffersMenu({ label, triggerClass, pill = false }: { label: strin
   }, [open])
 
   const strip = (p: string) => p.replace(/\/$/, '')
-  const active = cols.some((c) => c.items.some((it) => strip(l(it.to)) === strip(pathname)))
+  // Only real pages count (not '#anchors' or shared pages like /coaching in the solo menu).
+  const active = cols.some((c) => c.items.some((it) => !it.to.includes('#') && !(kind === 'solo' && it.to === '/coaching') && strip(l(it.to)) === strip(pathname)))
 
   return (
     <div ref={ref} className={pill ? '' : 'relative'} onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
@@ -81,15 +86,15 @@ export function OffersMenu({ label, triggerClass, pill = false }: { label: strin
   )
 }
 
-/** Mobile menu entry: the label links to the process page, the chevron reveals every offer page. */
-export function OffersMobile({ label, onNavigate }: { label: string; onNavigate: () => void }) {
+/** Mobile menu entry: the label links to the main page, the chevron reveals every offer page. */
+export function OffersMobile({ kind, to, label, onNavigate }: { kind: MenuKind; to: string; label: string; onNavigate: () => void }) {
   const [open, setOpen] = useState(false)
   const { l } = useLang()
-  const cols = useColumns()
+  const cols = useColumns(kind)
   return (
     <div>
       <div className="flex items-center justify-between">
-        <NavLink to={l('/coaching')} end onClick={onNavigate} className={({ isActive }) => `py-3 text-base ${isActive ? 'text-primary' : 'text-primary/80'}`}>
+        <NavLink to={l(to)} end onClick={onNavigate} className={({ isActive }) => `py-3 text-base ${isActive ? 'text-primary' : 'text-primary/80'}`}>
           {label}
         </NavLink>
         <button
