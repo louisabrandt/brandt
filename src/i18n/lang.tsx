@@ -23,6 +23,7 @@ export const EN_SLUGS: Record<string, string> = {
   '/paartherapie-online': '/online-couples-therapy',
   '/paarberatung-online': '/online-couples-counselling',
   '/eheberatung-online': '/online-marriage-counselling',
+  '/paartherapie-auswanderer': '/couples-therapy-expats',
   '/paartherapie-gottman-methode': '/gottman-method-couples-therapy',
   '/paartherapie-lust-sexualitaet': '/couples-counselling-desire-sex',
   '/ratgeber': '/guide',

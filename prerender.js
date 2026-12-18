@@ -78,6 +78,10 @@ const META = {
       title: 'Eheberatung online auf Deutsch, per Video | Brandt',
       desc: 'Eheberatung online per Video für Ehepaare und langjährige Paare in Deutschland, Österreich, der Schweiz und im Ausland. Kennenlernen kostenlos.',
     },
+    '/paartherapie-auswanderer': {
+      title: 'Paartherapie für Auswanderer & binationale Paare | Brandt',
+      desc: 'Paartherapie auf Deutsch für Auswanderer und binationale Paare: per Video weltweit, auf Deutsch und Englisch, über Zeitzonen hinweg. Kennenlernen gratis.',
+    },
     '/paartherapie-gottman-methode': {
       title: 'Paartherapie nach Gottman, online & in Paphos | Brandt',
       desc: 'Paartherapie mit der Gottman-Methode, online auf Deutsch und persönlich in Paphos, Zypern. Auch abends. Kostenloses Kennenlernen, 30 Minuten.',
@@ -128,6 +132,10 @@ const META = {
     '/eheberatung-online': {
       title: 'Online Marriage Counselling, English & German | Brandt',
       desc: 'Online marriage counselling by video for married and long-term couples worldwide, with the Gottman Method. English or German. Free intro call.',
+    },
+    '/paartherapie-auswanderer': {
+      title: 'Couples Therapy for Expats & Binational Couples | Brandt',
+      desc: 'Online couples therapy for expats and binational couples: by video in English or German, across time zones, wherever you live. Free intro call.',
     },
     '/paartherapie-gottman-methode': {
       title: 'Gottman Method Couples Therapy, Online & Paphos | Brandt',
@@ -209,8 +217,8 @@ const writePage = (routePath, html) => {
   console.log(`Prerendered ${routePath}`)
 }
 
-const PAGE_BASES = ['/', '/paartherapie-online', '/paarberatung-online', '/eheberatung-online', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet', '/about', '/coaching', '/courses', '/rela', '/contact']
-const LANDING_BASES = ['/paartherapie-online', '/paarberatung-online', '/eheberatung-online', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet']
+const PAGE_BASES = ['/', '/paartherapie-online', '/paarberatung-online', '/eheberatung-online', '/paartherapie-auswanderer', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet', '/about', '/coaching', '/courses', '/rela', '/contact']
+const LANDING_BASES = ['/paartherapie-online', '/paarberatung-online', '/eheberatung-online', '/paartherapie-auswanderer', '/paartherapie-zypern', '/paartherapie-gottman-methode', '/paartherapie-lust-sexualitaet']
 const urls = []
 
 for (const lang of LANGS) {

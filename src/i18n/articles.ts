@@ -732,7 +732,7 @@ export const ARTICLES: Article[] = [
     image: '/illustrations/the-ground-you-stand-on.webp',
     de: {
       title: 'Auswandern als Paar: Paartherapie für Expats und binationale Paare',
-      metaTitle: 'Paartherapie für Auswanderer & binationale Paare | Brandt',
+      metaTitle: 'Auswandern als Paar: typische Konflikte & was hilft | Brandt',
       metaDesc: 'Ein Umzug ins Ausland verschiebt Rollen, Sprache und Nähe. Typische Konflikte von Expat- und binationalen Paaren und wie Paartherapie online hilft.',
       lead: 'Auswandern stellt eine Beziehung auf die Probe, weil sich auf einen Schlag Rollen, Netzwerk, Sprache und oft auch das Machtgefüge verschieben. Deutschsprachige Paartherapie online hilft Expat-Paaren und binationalen Paaren, diese Verschiebungen zu verstehen und neu auszuhandeln, in der Sprache, in der sie ihre Gefühle am genauesten ausdrücken können.',
       readMin: 7,
@@ -785,13 +785,13 @@ export const ARTICLES: Article[] = [
       cta: {
         heading: 'Paartherapie auf Deutsch, wo immer ihr lebt',
         text: 'Online per Video oder persönlich in Paphos auf Zypern. Auf Deutsch und Englisch.',
-        to: '/paartherapie-online',
-        label: 'Mehr über Paartherapie online',
+        to: '/paartherapie-auswanderer',
+        label: 'Paartherapie für Auswanderer und binationale Paare',
       },
     },
     en: {
       title: 'Moving abroad as a couple: couples therapy for expats and international couples',
-      metaTitle: 'Couples Therapy for Expats & International Couples | Brandt',
+      metaTitle: 'Moving Abroad as a Couple: Common Conflicts | Brandt',
       metaDesc: 'Moving abroad shifts roles, language and closeness. Typical conflicts of expat and binational couples, and how online couples therapy can help.',
       lead: 'Moving abroad tests a relationship because roles, social networks, language and often the balance of power all shift at once. Couples therapy for expats and international couples helps you understand those shifts and renegotiate them, in the language in which each of you can express feelings most precisely.',
       readMin: 7,
@@ -844,8 +844,8 @@ export const ARTICLES: Article[] = [
       cta: {
         heading: 'Couples therapy for international couples',
         text: 'Online by video or in person in Paphos, Cyprus. In English and German.',
-        to: '/paartherapie-online',
-        label: 'More about online couples therapy',
+        to: '/paartherapie-auswanderer',
+        label: 'Couples therapy for expats and binational couples',
       },
     },
   },
