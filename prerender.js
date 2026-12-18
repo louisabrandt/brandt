@@ -118,8 +118,8 @@ const META = {
       desc: 'RELA is the app that goes with my work: short questionnaires and small exercises based on Gottman research. For individuals and couples, free to start.',
     },
     '/paartherapie-zypern': {
-      title: 'Couples Therapy in Paphos, Cyprus (English & German)',
-      desc: 'Couples therapy and counselling in Paphos in English and German with Louisa Brandt, M.Sc. Psychology. In person or online, evenings too. Free intro call.',
+      title: 'Couples Therapy in Paphos, Cyprus | Louisa Brandt',
+      desc: 'Couples counselling in Paphos for expat and international couples, in English and German. Gottman Method, in person or online. Free intro call.',
     },
     '/einzelcoaching': {
       title: 'Individual Coaching: Breakups, Self-Worth | Brandt',
