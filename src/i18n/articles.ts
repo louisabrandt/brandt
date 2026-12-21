@@ -1569,8 +1569,8 @@ export const ARTICLES: Article[] = [
     },
     en: {
       title: 'What happens in the first couples therapy session? Process, questions, preparation',
-      metaTitle: 'First Couples Therapy Session: What Happens | Brandt',
-      metaDesc: 'What happens in a first couples therapy session? From the free intro call to the Gottman-style assessment, common worries and how to prepare as a couple.',
+      metaTitle: 'First Couples Therapy Session: What to Expect | Brandt',
+      metaDesc: 'What to expect in your first couples therapy session: what you will be asked, how the assessment works, common worries and how to prepare together.',
       lead: 'In a first couples therapy session you get to know each other and the counsellor, describe what brings you and agree on first goals together; nobody is blamed and nobody has to share more than they are ready to. With me, everything starts with a free 30-minute intro call online, followed by a first 50-minute session and a short assessment based on the Gottman Method.',
       readMin: 7,
       sections: [
